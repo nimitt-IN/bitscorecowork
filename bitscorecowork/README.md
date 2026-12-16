@@ -582,9 +582,8 @@ we compare?" is the board's first question.
    server starts automatically — no environment variable or other configuration is required.
 
 3. **Recommended — set the token in the plugin's settings.** Claude Code asks for an optional
-   *Bitsight API token* when the plugin is enabled. It is stored in your OS keychain (macOS; other
-   platforms fall back to `~/.claude/.credentials.json`) and passed straight to the `bitsight`
-   server, so **it never enters the conversation** and you aren't asked again. Leave it blank to use
+   *Bitsight API token* when the plugin is enabled. Claude Code stores it as a sensitive setting
+   (in the OS keychain where one is available) and passes it straight to the `bitsight` server, so **it never enters the conversation** and you aren't asked again. Leave it blank to use
    the paste-in flow below. Clients that don't support plugin settings skip this step.
 
 4. **Otherwise, provide your token when asked.** The first time you use any BitScoreCoWork skill in a session,
@@ -593,14 +592,9 @@ we compare?" is the board's first question.
    (token as username, blank password). **You are asked again every time the plugin starts** — the
    token is never saved.
 
-> **Optional — unattended / scheduled runs, and the more private path.** To skip the prompt for
-> headless automation, set both `BITSIGHT_ALLOW_ENV_TOKEN=1` and `BITSIGHT_API_TOKEN=<your-token>`
-> in the environment the MCP server runs in. The server then uses the env token as a fallback.
->
-> This is not only a convenience. The credential never passes through the conversation, so it never
-> reaches a transcript — which makes it the better choice for any token you use repeatedly, not just
-> for headless runs. The trade is that it now lives wherever you set environment variables, so put it
-> somewhere with file permissions you are happy with rather than in a shell profile.
+> **Unattended / scheduled runs.** Use the plugin setting (step 3). It is also the more private
+> path for any token you use repeatedly, because the credential never passes through the
+> conversation and so never reaches a transcript.
 
 > **Plugin manifest location:** the manifest lives at `.claude-plugin/plugin.json` (the standard,
 > installable location Claude looks for). The logical layout is still exactly as documented:
@@ -624,11 +618,10 @@ we compare?" is the board's first question.
   commonly keep transcripts — Claude Code writes them under `~/.claude`. Nothing in this plugin can
   reach back and redact that. So treat a pasted token as disclosed to whatever retains the
   transcript: **use a short-lived, least-entitled Bitsight token and rotate it when you are done.**
-  The plugin setting, or the environment-variable flow for headless runs, avoids the problem
-  entirely, because the credential never enters the conversation at all.
+  The plugin setting avoids the problem entirely, because the credential never enters the conversation at all.
 - Because the token is entered in chat, treat that message as sensitive per your own data-handling
   policy. If you prefer the token never appears in the conversation at all, use the plugin setting
-  or the unattended environment-variable mode above instead.
+  instead.
 - Rotate the token in Bitsight if you suspect exposure.
 
 ---
@@ -685,7 +678,7 @@ out separately by BitScore's licensed testers under the signed RoE.
 
 | Symptom | Likely cause & fix |
 | --- | --- |
-| **It keeps asking for my token** | Expected with paste-in — the token is held in memory only and requested once per session. Set it in the plugin's settings instead (Setup, step 3) and it won't ask; for headless runs, use the `BITSIGHT_ALLOW_ENV_TOKEN` mode. |
+| **It keeps asking for my token** | Expected with paste-in — the token is held in memory only and requested once per session. Set it in the plugin's settings instead (Setup, step 3) and it won't ask, in headless runs too. |
 | **"No Bitsight API token is set"** | Paste your token when asked; Claude stores it via `bitsight_set_token`. If it was rejected, the token is invalid/expired — get a fresh one from Bitsight. |
 | **Authentication error (401)** | The token is invalid, expired, or revoked. Paste a valid token when prompted (re-check it in Bitsight → Settings → Account → User Preferences). |
 | **"Not available to this token's subscription" (403)** | **Your token is fine.** That endpoint isn't included in your Bitsight subscription — commonly `findings/summaries`, `assets` or `insights`. The skills carry on without it and tell you which part of the analysis is unavailable; re-pasting the token will not help. If you need that data, it's an entitlement question for your Bitsight account team. |

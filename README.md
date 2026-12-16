@@ -49,18 +49,17 @@ usage and troubleshooting).
 | Path | What it is |
 | --- | --- |
 | [`bitscorecowork/`](bitscorecowork/) | The plugin source tree — edit here |
-| `bitscorecowork-0.9.0.plugin` | The current built, installable plugin (a zip of `bitscorecowork/`) |
 | [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) | Marketplace manifest, so the repo URL installs the plugin |
 | [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) | Root plugin manifest for tools that read only the repo root, such as the Claude directory. Points into `bitscorecowork/`; `check-version` keeps it identical to the inner one |
 | [`LICENSE`](LICENSE) | MIT License |
 
-Only the current bundle is kept at the repo root. Earlier bundles remain downloadable from their
-[GitHub releases](https://github.com/nimitt-IN/bitscorecowork/releases).
+The built `.plugin` bundle is not committed: each version's bundle is attached to its
+[GitHub release](https://github.com/nimitt-IN/bitscorecowork/releases).
 
 ## Install
 
 Download **[`bitscorecowork-0.7.0.plugin` from the v0.7.0 release](https://github.com/nimitt-IN/bitscorecowork/releases/tag/v0.7.0)**
-(it's also committed at the repo root) and add it in Claude, or point at the `bitscorecowork/`
+and add it in Claude, or point at the `bitscorecowork/`
 directory as a local plugin. The `bitsight` MCP server starts automatically — no `npm install` and
 no configuration required.
 
@@ -228,7 +227,8 @@ step does not exist** in the 2026 Guidelines; **CSCRF is three filings**; and `e
 ## Building the `.plugin` from source
 
 The `.plugin` file is just a zip of the `bitscorecowork/` directory. After changing anything under
-`bitscorecowork/`, rebuild it so the shipped artifact matches:
+`bitscorecowork/`, build it for the release and attach it there. Don't commit it: the Claude
+directory refuses a plugin that ships a file it can't inspect, and `check-version` fails on one.
 
 ```bash
 rm -f bitscorecowork-0.7.0.plugin
@@ -265,12 +265,10 @@ It cannot tell you whether a reference is *correct* — only whether anyone has 
 recently. **Bumping a date without re-reading turns a useful failure into a false pass**, and is
 worse than deleting the check.
 
-Two further checks run alongside it. `scripts/check-version.mjs` fails when `plugin.json`,
-`server/package.json`, every skill and the committed bundle's filename do not all state the
-same version — during the 0.6.0 release `server/package.json` was left behind and caught by a grep
-run for an unrelated reason. And the workflow unpacks the committed bundle and diffs it against
-`bitscorecowork/`, because the bundle is a build output that is committed, and a *content* change
-that never made it into a rebuild is invisible to a filename comparison.
+A further check runs alongside it. `scripts/check-version.mjs` fails when `plugin.json`,
+`server/package.json` and every skill do not all state the same version (during the 0.6.0 release
+`server/package.json` was left behind and caught by a grep run for an unrelated reason), and when a
+built `.plugin` bundle is committed: bundles are release assets only.
 
 The working rule:
 

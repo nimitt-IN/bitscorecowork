@@ -4,9 +4,9 @@
  *
  * ## Why this exists
  *
- * A release bump touches four kinds of file: `.claude-plugin/plugin.json`,
- * `server/package.json`, the `metadata.version` of every skill, and the name of the
- * built bundle at the repo root. Nothing connects them, so they are kept in step by hand.
+ * A release bump touches three kinds of file: `.claude-plugin/plugin.json`,
+ * `server/package.json` and the `metadata.version` of every skill. Nothing connects them,
+ * so they are kept in step by hand. The built bundle is a release asset, never committed.
  *
  * During the 0.6.0 release `server/package.json` was left at 0.5.0 and caught by a grep run
  * for an unrelated reason. That is the whole argument for this file: the failure is silent,
@@ -78,26 +78,21 @@ if (JSON.stringify(rootMcp) !== JSON.stringify(innerMcp)) {
   problems.push('.claude-plugin/plugin.json: mcpServers differs from bitscorecowork/.mcp.json');
 }
 
-// The bundle is a build output, but it is committed, and its filename is the version a
-// reader downloading it will believe. Exactly one may be present.
+// The bundle is a build output attached to each GitHub release, never committed: the Claude
+// directory refuses a plugin that ships a file it can't inspect (BINARIES_NOT_INSPECTED).
 const bundles = readdirSync('.').filter((f) => f.endsWith('.plugin')).sort();
-if (bundles.length === 0) {
-  problems.push(`no .plugin bundle at the repo root — expected bitscorecowork-${expected}.plugin`);
-} else if (bundles.length > 1) {
+if (bundles.length > 0) {
   problems.push(
-    `${bundles.length} bundles at the repo root (${bundles.join(', ')}). ` +
-      'Only the current one is kept; earlier ones live on their GitHub releases.',
+    `${bundles.join(', ')} committed at the repo root. Bundles are release assets only; ` +
+      'the Claude directory refuses a plugin that ships one.',
   );
-} else if (bundles[0] !== `bitscorecowork-${expected}.plugin`) {
-  problems.push(`${bundles[0]}: expected bitscorecowork-${expected}.plugin`);
 }
 
 if (problems.length > 0) {
   const noun = problems.length === 1 ? 'file disagrees' : 'files disagree';
   console.error(`${NAME} — ${problems.length} ${noun} with plugin.json (${expected})\n`);
   for (const problem of problems) console.error(`  ✗ ${problem}`);
-  console.error('\n  Rebuild the bundle after bumping: see README.md, "Building the `.plugin` from source".');
   process.exit(1);
 }
 
-console.log(`${NAME}: ${expected} in both plugin.json files, server/package.json, ${skills.length} skills and the bundle.`);
+console.log(`${NAME}: ${expected} in both plugin.json files, server/package.json, ${skills.length} skills; no bundle committed.`);

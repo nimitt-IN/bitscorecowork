@@ -39,9 +39,8 @@ first and runs this flow only when the user wants the Bitsight exposure check.
 If any later data call still returns an authentication error (see §4) or the "No Bitsight API token
 is set" message, re-run this flow — do not proceed with fabricated or partial data.
 
-**Optional unattended mode (operators only):** a scheduled/headless run can skip the prompt by
-setting `BITSIGHT_ALLOW_ENV_TOKEN=1` **and** `BITSIGHT_API_TOKEN` in the environment; the server
-then falls back to the env token. Interactive Cowork/Claude sessions should use the prompt flow above.
+**Unattended runs:** a scheduled or headless run skips the prompt when the token is set in the
+plugin's configuration. The server reads no token from the environment or any file.
 
 ## 2. Never persist the API token
 
@@ -54,8 +53,8 @@ authenticate Bitsight calls.
   conversation, and the client may persist the transcript — so if a user asks whether the token
   is safe, say what is true: **this plugin never stores it, and the transcript is outside the
   plugin's control.** Recommend the plugin-configuration token (keychain-stored, never in the
-  conversation), a short-lived, least-entitled token, and `BITSIGHT_ALLOW_ENV_TOKEN` for headless
-  recurring use. Never claim the token is
+  conversation), and a short-lived, least-entitled token; the plugin configuration also
+  serves headless recurring use. Never claim the token is
   unrecoverable once pasted.
 - Never paste it back into the conversation or echo it in a tool call other than `bitsight_set_token`.
 - It lives only in the server's memory and is **discarded when the session ends** — which is exactly
