@@ -45,14 +45,9 @@
  * Clients that don't implement userConfig simply leave the variable unset, and the paste-in flow
  * above applies unchanged.
  *
- * Precedence: a token set this session > the plugin-config token > unattended env mode. A
- * session token wins so a user can switch tokens mid-session without editing configuration.
- *
- * Optional unattended mode: if BITSIGHT_ALLOW_ENV_TOKEN is set to "1"/"true" AND
- * BITSIGHT_API_TOKEN is present in the environment, that env token is used as a
- * fallback so scheduled/headless runs don't need the interactive prompt. For anything
- * recurring this is also the more private path, not merely the more convenient one:
- * the credential never enters the conversation at all.
+ * Precedence: a token set this session > the plugin-config token. A session token wins so a
+ * user can switch tokens mid-session without editing configuration. The server reads no other
+ * credential from the user's machine: scheduled and headless runs use the plugin setting.
  *
  * Data sensitivity: Bitsight data is confidential per Bitsight's Terms of Service
  * and often concerns third parties' security posture. Do not forward raw findings
@@ -76,14 +71,9 @@ let sessionToken = null;
 // Set by the client from the plugin's sensitive userConfig option; unset where unsupported.
 const PLUGIN_CONFIG_TOKEN = (process.env.CLAUDE_PLUGIN_OPTION_BITSIGHT_API_TOKEN || "").trim() || null;
 
-// Optional escape hatch for unattended/scheduled runs only.
-const ALLOW_ENV_TOKEN =
-  process.env.BITSIGHT_ALLOW_ENV_TOKEN === "1" || process.env.BITSIGHT_ALLOW_ENV_TOKEN === "true";
-
 function tokenSource() {
   if (sessionToken) return "session";
   if (PLUGIN_CONFIG_TOKEN) return "plugin_config";
-  if (ALLOW_ENV_TOKEN && process.env.BITSIGHT_API_TOKEN) return "environment";
   return "none";
 }
 
@@ -93,8 +83,6 @@ function currentToken() {
       return sessionToken;
     case "plugin_config":
       return PLUGIN_CONFIG_TOKEN;
-    case "environment":
-      return process.env.BITSIGHT_API_TOKEN;
     default:
       return null;
   }

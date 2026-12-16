@@ -38,8 +38,8 @@ its band is not news. Treat it as such, and say so.
 1. **Ensure a Bitsight API token is set (prompt every session).** Call `bitsight_auth_status`; if
    not authenticated, ask the user to paste their Bitsight API token and call `bitsight_set_token`
    (never echo it back). Proceed only once a token is set. (See global rules §1.)
-   For scheduled or headless runs, the `BITSIGHT_ALLOW_ENV_TOKEN` unattended mode in global rules §1
-   applies — that is the intended way to run this skill on a cadence.
+   For scheduled or headless runs, set the token in the plugin's configuration (global rules §1):
+   that is the intended way to run this skill on a cadence.
 
 2. **Find the baseline.** This plugin holds no state between sessions, so the delta needs a previous
    snapshot:
