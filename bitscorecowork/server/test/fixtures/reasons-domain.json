@@ -1,0 +1,10 @@
+[
+ {
+  "reasons": [],
+  "source": "Primary Domain",
+  "cidr": null,
+  "domain": "example-co.example",
+  "as_number": null,
+  "whois_url": null
+ }
+]

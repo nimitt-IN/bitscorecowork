@@ -5,13 +5,13 @@
     "url": "https://www.bitscore.in"
   },
   "metadata": {
-    "description": "BitScoreCoWork — Bitsight Security Ratings inside Claude. An asset by BitScore Cybertech LLP."
+    "description": "BitScoreCoWork: Bitsight Security Ratings inside Claude. By BitScore Cybertech LLP, an authorised Bitsight partner."
   },
   "plugins": [
     {
       "name": "bitscorecowork",
       "source": "./bitscorecowork",
-      "description": "Pull and analyse Bitsight Security Ratings inside Claude — board packs, vendor briefs, remediation roadmaps, CVE sweeps, framework evidence and regulatory incident notifications for India, the US and the EU.",
+      "description": "Bitsight Security Ratings inside Claude: examiner and underwriter views, incident clocks and regulation mapping across nine markets, vendor breach response, concentration risk, board packs and remediation plans, each closed with an evidence appendix. Read-only. By BitScore Cybertech LLP.",
       "category": "security",
       "homepage": "https://www.bitscore.in/ai",
       "repository": "https://github.com/nimitt-IN/bitscorecowork",

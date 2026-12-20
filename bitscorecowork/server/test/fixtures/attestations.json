@@ -1,0 +1,54 @@
+{
+ "links": {
+  "next": "https://api.bitsighttech.com/ratings/v1/threats/attestations/?limit=3&offset=3",
+  "previous": null
+ },
+ "count": 15,
+ "results": [
+  {
+   "threat": {
+    "guid": "b8808d25-409c-11ed-b005-0eea2ad9d1f7",
+    "name": "CVE-2001-1556"
+   },
+   "attestation": {
+    "slug": "UNREVIEWED",
+    "name": "Unreviewed"
+   },
+   "company": {
+    "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+    "name": "Example Co, Inc."
+   },
+   "created_time": "2025-07-03T15:33:15.555667Z"
+  },
+  {
+   "threat": {
+    "guid": "500cb26b-9c26-403f-8e9f-6daf1716f35e",
+    "name": "CVE-2025-20333"
+   },
+   "attestation": {
+    "slug": "UNDER_REVIEW",
+    "name": "Under Review"
+   },
+   "company": {
+    "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+    "name": "Example Co, Inc."
+   },
+   "created_time": "2025-10-16T13:16:52.013606Z"
+  },
+  {
+   "threat": {
+    "guid": "b886a98f-409c-11ed-b005-0eea2ad9d1f7",
+    "name": "CVE-2010-3972"
+   },
+   "attestation": {
+    "slug": "UNDER_REVIEW",
+    "name": "Under Review"
+   },
+   "company": {
+    "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+    "name": "Example Co, Inc."
+   },
+   "created_time": "2025-10-16T13:18:24.174190Z"
+  }
+ ]
+}

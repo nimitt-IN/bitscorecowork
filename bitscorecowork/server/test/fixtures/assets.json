@@ -1,0 +1,461 @@
+{
+ "links": {
+  "next": "https://api.bitsighttech.com/ratings/v1/companies/a940bb61-33c4-42c9-9231-c8194c305db3/assets?limit=3&offset=3",
+  "previous": null
+ },
+ "count": 23229,
+ "results": [
+  {
+   "temporary_id": "tN0i7cUlKZcf32bcbbe04cec134c6c183f8c76bed9e7ab8c0b30e4d77613e600c592938b87",
+   "asset": "203.0.113.31",
+   "asset_type": "IP",
+   "identifier": null,
+   "app_grade": null,
+   "ip_addresses": [
+    "203.0.113.31"
+   ],
+   "country_code": "PT",
+   "country": "Portugal",
+   "hosted_by": {
+    "guid": "27b0477f-cb01-4dcc-88a6-b79a5d8b371d",
+    "name": "Example Hosting 1"
+   },
+   "importance": 1.0,
+   "importance_category": "critical",
+   "is_ip": true,
+   "services": [
+    "FTP with AUTH TLS",
+    "HTTP",
+    "HTTPS",
+    "IMAP with STARTTLS",
+    "IMAPS",
+    "MySQL",
+    "POP3 with STARTTLS",
+    "POP3S",
+    "SMTP with STARTTLS",
+    "SMTPS"
+   ],
+   "origin_subsidiary": {
+    "guid": "25a91ecd-4af6-4a6b-8227-b6c8be8f9411",
+    "name": "Example Co Guest network"
+   },
+   "findings": {
+    "total_count": 30,
+    "counts_by_severity": {
+     "severe": 4,
+     "material": 0,
+     "moderate": 1,
+     "minor": 25
+    }
+   },
+   "threats": {
+    "rolledup_observation_ids": [
+     "me3MdMo40v0wjQG88dl1hg==",
+     "Im-iXDqu51GoTdmpE7TFbw==",
+     "iybzfkzy1APF3C-16v6rIA=="
+    ],
+    "evidence_keys": [
+     "203.0.113.31:443"
+    ]
+   },
+   "tags": [
+    "PURE 2.0"
+   ],
+   "overrides": {
+    "importance": "high"
+   },
+   "combined_overrides": {
+    "importance": "high"
+   },
+   "products": [
+    {
+     "type": "application",
+     "vendor": "openresty",
+     "product": "openresty",
+     "version": "203.0.113.2",
+     "support": "unknown",
+     "first_seen": "2026-01-08",
+     "last_seen": "2026-02-12"
+    },
+    {
+     "type": "application",
+     "vendor": "nginx",
+     "product": "nginx",
+     "version": "1.31.9",
+     "support": "possible-backports",
+     "first_seen": "2026-12-18",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "application",
+     "vendor": "oracle",
+     "product": "mysql",
+     "version": "8.0.46-cll-lve",
+     "support": "unknown",
+     "first_seen": "2026-08-30",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "application",
+     "vendor": "openresty",
+     "product": "lua-nginx-module",
+     "version": "203.0.113.2",
+     "support": "unknown",
+     "first_seen": "2026-12-16",
+     "last_seen": "2026-12-16"
+    },
+    {
+     "type": "application",
+     "vendor": "dovecot",
+     "product": "dovecot",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2026-02-20",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "application",
+     "vendor": "openresty",
+     "product": "openresty",
+     "version": "203.0.113.2",
+     "support": "unknown",
+     "first_seen": "2026-07-09",
+     "last_seen": "2026-12-15"
+    },
+    {
+     "type": "application",
+     "vendor": "f5",
+     "product": "nginx",
+     "version": "1.31.9",
+     "support": "unknown",
+     "first_seen": "2026-12-18",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "application",
+     "vendor": "f5",
+     "product": "nginx",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2026-12-18",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "application",
+     "vendor": "f5",
+     "product": "nginx",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2026-12-16",
+     "last_seen": "2026-12-16"
+    },
+    {
+     "type": "application",
+     "vendor": "openresty",
+     "product": "openresty",
+     "version": "203.0.113.2",
+     "support": "unknown",
+     "first_seen": "2026-12-16",
+     "last_seen": "2026-12-16"
+    }
+   ],
+   "is_monitored": false,
+   "grace_period_end_date": null,
+   "is_in_grace_period": false,
+   "guest_network_end_date": null,
+   "is_in_guest_network": false
+  },
+  {
+   "temporary_id": "tN0i7cUlKZ0bfe0207c47d9391760c8631db319a4966ec5d6ef79556100bb89b3341ff15e2",
+   "asset": "203.0.113.32",
+   "asset_type": "IP",
+   "identifier": null,
+   "app_grade": null,
+   "ip_addresses": [
+    "203.0.113.32"
+   ],
+   "country_code": "PT",
+   "country": "Portugal",
+   "hosted_by": {
+    "guid": "27b0477f-cb01-4dcc-88a6-b79a5d8b371d",
+    "name": "Example Hosting 2"
+   },
+   "importance": 1.0,
+   "importance_category": "critical",
+   "is_ip": true,
+   "services": [
+    "FTP with AUTH TLS",
+    "HTTP",
+    "HTTPS",
+    "IMAP with STARTTLS",
+    "IMAPS",
+    "MySQL",
+    "POP3 with STARTTLS",
+    "POP3S",
+    "SMTP with STARTTLS",
+    "SMTPS"
+   ],
+   "origin_subsidiary": {
+    "guid": "25a91ecd-4af6-4a6b-8227-b6c8be8f9411",
+    "name": "Example Co Guest network"
+   },
+   "findings": {
+    "total_count": 30,
+    "counts_by_severity": {
+     "severe": 4,
+     "material": 0,
+     "moderate": 1,
+     "minor": 25
+    }
+   },
+   "threats": {
+    "rolledup_observation_ids": [
+     "rrVluq9qYTJpdBSn9EdYjA==",
+     "_knSPrrRVnT3yBrsW6NQWA==",
+     "pPbUnvX3beqlUynu7svvnw=="
+    ],
+    "evidence_keys": []
+   },
+   "tags": [
+    "PURE 2.0"
+   ],
+   "overrides": {
+    "importance": "medium"
+   },
+   "combined_overrides": {
+    "importance": "medium"
+   },
+   "products": [
+    {
+     "type": "application",
+     "vendor": "php",
+     "product": "php",
+     "version": "7.4.33",
+     "support": "unknown",
+     "first_seen": "2026-09-25",
+     "last_seen": "2026-09-25"
+    },
+    {
+     "type": "application",
+     "vendor": "oracle",
+     "product": "mysql",
+     "version": "8.0.43",
+     "support": "unknown",
+     "first_seen": "2025-12-23",
+     "last_seen": "2025-12-23"
+    },
+    {
+     "type": "application",
+     "vendor": "openresty",
+     "product": "lua-nginx-module",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2026-01-23",
+     "last_seen": "2026-12-16"
+    },
+    {
+     "type": "application",
+     "vendor": "oracle",
+     "product": "mysql",
+     "version": "8.0.46-cll-lve",
+     "support": "unknown",
+     "first_seen": "2026-08-30",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "application",
+     "vendor": "openresty",
+     "product": "openresty",
+     "version": "203.0.113.2",
+     "support": "unknown",
+     "first_seen": "2026-07-10",
+     "last_seen": "2026-12-16"
+    },
+    {
+     "type": "application",
+     "vendor": "f5",
+     "product": "nginx",
+     "version": "1.31.9",
+     "support": "unknown",
+     "first_seen": "2026-12-17",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "application",
+     "vendor": "dovecot",
+     "product": "dovecot",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2025-12-04",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "application",
+     "vendor": "openresty",
+     "product": "openresty",
+     "version": "203.0.113.2",
+     "support": "unknown",
+     "first_seen": "2026-12-16",
+     "last_seen": "2026-12-16"
+    },
+    {
+     "type": "application",
+     "vendor": "roundcube",
+     "product": "webmail",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2026-08-10",
+     "last_seen": "2026-08-10"
+    },
+    {
+     "type": "application",
+     "vendor": "apache",
+     "product": "http_server",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2026-09-13",
+     "last_seen": "2026-09-13"
+    }
+   ],
+   "is_monitored": false,
+   "grace_period_end_date": null,
+   "is_in_grace_period": false,
+   "guest_network_end_date": null,
+   "is_in_guest_network": false
+  },
+  {
+   "temporary_id": "tN0i7cUlKZd579af08cd313d91c45dcba20fcbe384462f1bd2777736c79c68862ed977267a",
+   "asset": "203.0.113.168",
+   "asset_type": "IP",
+   "identifier": null,
+   "app_grade": null,
+   "ip_addresses": [
+    "203.0.113.168"
+   ],
+   "country_code": "PT",
+   "country": "Portugal",
+   "hosted_by": {
+    "guid": "27b0477f-cb01-4dcc-88a6-b79a5d8b371d",
+    "name": "Example Hosting 3"
+   },
+   "importance": 1.0,
+   "importance_category": "critical",
+   "is_ip": true,
+   "services": [
+    "DNS",
+    "HTTP",
+    "HTTPS",
+    "IMAP with STARTTLS",
+    "IMAPS",
+    "MySQL (connection refused)",
+    "POP3 with STARTTLS",
+    "POP3S",
+    "SMTP with STARTTLS",
+    "SMTPS",
+    "SSH "
+   ],
+   "origin_subsidiary": {
+    "guid": "25a91ecd-4af6-4a6b-8227-b6c8be8f9411",
+    "name": "Example Co Guest network"
+   },
+   "findings": {
+    "total_count": 26,
+    "counts_by_severity": {
+     "severe": 0,
+     "material": 0,
+     "moderate": 0,
+     "minor": 26
+    }
+   },
+   "threats": {
+    "rolledup_observation_ids": [
+     "VFkkNWUVN7UzMWIw-xew8A==",
+     "EhTRbQRE6SbEqTWguQgOgA==",
+     "mnxh-Q5bF8b_7X-3X7_wmA=="
+    ],
+    "evidence_keys": []
+   },
+   "tags": [
+    "PURE 2.0",
+    "Works",
+    "asvascasdbdwafs"
+   ],
+   "overrides": {
+    "importance": "critical"
+   },
+   "combined_overrides": {
+    "importance": "critical"
+   },
+   "products": [
+    {
+     "type": "application",
+     "vendor": "cpanel",
+     "product": "whm",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2026-12-18",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "operating system",
+     "vendor": "tenda",
+     "product": "router_firmware",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2026-12-18",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "application",
+     "vendor": "oracle",
+     "product": "mysql",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2026-12-18",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "application",
+     "vendor": "roundcube",
+     "product": "webmail",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2026-12-18",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "hardware",
+     "vendor": "tenda",
+     "product": "router",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2026-12-18",
+     "last_seen": "2026-12-18"
+    },
+    {
+     "type": "application",
+     "vendor": "exim",
+     "product": "exim",
+     "version": "4.100.1",
+     "support": "unknown",
+     "first_seen": "2026-09-30",
+     "last_seen": "2026-09-30"
+    },
+    {
+     "type": "application",
+     "vendor": "apache",
+     "product": "http_server",
+     "version": null,
+     "support": "unknown",
+     "first_seen": "2026-07-05",
+     "last_seen": "2026-07-05"
+    }
+   ],
+   "is_monitored": false,
+   "grace_period_end_date": null,
+   "is_in_grace_period": false,
+   "guest_network_end_date": null,
+   "is_in_guest_network": false
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "findings_count": 98346,
+ "findings_risk_vector_counts": [
+  {
+   "risk_vector": {
+    "slug": "open_ports"
+   },
+   "count": 45187
+  },
+  {
+   "risk_vector": {
+    "slug": "ssl_configurations"
+   },
+   "count": 25170
+  },
+  {
+   "risk_vector": {
+    "slug": "ssl_certificates"
+   },
+   "count": 23749
+  },
+  {
+   "risk_vector": {
+    "slug": "server_software"
+   },
+   "count": 2607
+  },
+  {
+   "risk_vector": {
+    "slug": "application_security"
+   },
+   "count": 452
+  },
+  {
+   "risk_vector": {
+    "slug": "mobile_software"
+   },
+   "count": 279
+  },
+  {
+   "risk_vector": {
+    "slug": "desktop_software"
+   },
+   "count": 267
+  },
+  {
+   "risk_vector": {
+    "slug": "web_appsec"
+   },
+   "count": 200
+  },
+  {
+   "risk_vector": {
+    "slug": "patching_cadence"
+   },
+   "count": 188
+  },
+  {
+   "risk_vector": {
+    "slug": "file_sharing"
+   },
+   "count": 88
+  },
+  {
+   "risk_vector": {
+    "slug": "spam_propagation"
+   },
+   "count": 34
+  },
+  {
+   "risk_vector": {
+    "slug": "insecure_systems"
+   },
+   "count": 30
+  },
+  {
+   "risk_vector": {
+    "slug": "botnet_infections"
+   },
+   "count": 25
+  },
+  {
+   "risk_vector": {
+    "slug": "potentially_exploited"
+   },
+   "count": 24
+  },
+  {
+   "risk_vector": {
+    "slug": "dnssec"
+   },
+   "count": 17
+  },
+  {
+   "risk_vector": {
+    "slug": "dmarc"
+   },
+   "count": 12
+  },
+  {
+   "risk_vector": {
+    "slug": "spf"
+   },
+   "count": 11
+  },
+  {
+   "risk_vector": {
+    "slug": "dkim"
+   },
+   "count": 5
+  },
+  {
+   "risk_vector": {
+    "slug": "unsolicited_comm"
+   },
+   "count": 1
+  }
+ ],
+ "findings_severity_counts": [
+  {
+   "category": "severe",
+   "count": 9369
+  },
+  {
+   "category": "material",
+   "count": 2407
+  },
+  {
+   "category": "moderate",
+   "count": 6415
+  },
+  {
+   "category": "minor",
+   "count": 80155
+  }
+ ],
+ "ttps": []
+}

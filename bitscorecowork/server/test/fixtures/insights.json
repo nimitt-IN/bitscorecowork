@@ -1,0 +1,213 @@
+[
+ {
+  "date": "2026-12-13",
+  "guid": "e8cebf58-1247-4e98-baab-d5c485e183ba",
+  "start_score": 420,
+  "end_score": 430,
+  "reasons": [
+   {
+    "start_percentile": 47.0,
+    "risk_vector": "endpoint_pc",
+    "risk_vector_name": "Desktop Software",
+    "evidence": [
+     {
+      "end_grade": "B",
+      "start_grade": "C"
+     }
+    ],
+    "start_score": 680,
+    "end_percentile": 70.0,
+    "end_score": 740
+   },
+   {
+    "start_percentile": 16.0,
+    "risk_vector": "certificate",
+    "risk_vector_name": "SSL Certificates",
+    "evidence": [
+     {
+      "end_grade": "F",
+      "start_grade": "F"
+     }
+    ],
+    "start_score": 550,
+    "end_percentile": 17.0,
+    "end_score": 560
+   },
+   {
+    "start_percentile": 100.0,
+    "risk_vector": "unexp_comm",
+    "risk_vector_name": "Unsolicited Communications",
+    "evidence": [
+     {
+      "type": "infection",
+      "name": "Unidentified",
+      "kbid": 134
+     }
+    ],
+    "start_score": 820,
+    "end_percentile": 90.0,
+    "end_score": 790
+   }
+  ],
+  "type": "rating-change",
+  "entity": "a940bb61-33c4-42c9-9231-c8194c305db3"
+ },
+ {
+  "date": "2026-12-11",
+  "guid": "997ba388-fc7b-43bd-a428-10ef339f3fbb",
+  "start_score": 430,
+  "end_score": 420,
+  "reasons": [
+   {
+    "start_percentile": 25.0,
+    "risk_vector": "web_appsec",
+    "risk_vector_name": "Web Application Security",
+    "evidence": [
+     {
+      "end_grade": "D",
+      "start_grade": "D"
+     }
+    ],
+    "start_score": 600,
+    "end_percentile": 23.0,
+    "end_score": 590
+   },
+   {
+    "start_percentile": 40.0,
+    "risk_vector": "botnet",
+    "risk_vector_name": "Botnet Infections",
+    "evidence": [
+     {
+      "type": "infection",
+      "name": "Triada",
+      "kbid": 471
+     }
+    ],
+    "start_score": 650,
+    "end_percentile": 35.0,
+    "end_score": 640
+   },
+   {
+    "start_percentile": 57.0,
+    "risk_vector": "spf",
+    "risk_vector_name": "SPF",
+    "evidence": [
+     {
+      "end_grade": "C",
+      "start_grade": "C"
+     }
+    ],
+    "start_score": 710,
+    "end_percentile": 64.0,
+    "end_score": 730
+   },
+   {
+    "start_percentile": 16.0,
+    "risk_vector": "event",
+    "risk_vector_name": null,
+    "evidence": [
+     {
+      "end_grade": "F",
+      "start_grade": "F"
+     }
+    ],
+    "start_score": 550,
+    "end_percentile": 14.0,
+    "end_score": 540
+   },
+   {
+    "start_percentile": 72.0,
+    "risk_vector": "dmarc",
+    "risk_vector_name": "DMARC",
+    "evidence": [
+     {
+      "end_grade": "B",
+      "start_grade": "B"
+     }
+    ],
+    "start_score": 750,
+    "end_percentile": 76.0,
+    "end_score": 760
+   }
+  ],
+  "type": "rating-change",
+  "entity": "a940bb61-33c4-42c9-9231-c8194c305db3"
+ },
+ {
+  "date": "2026-11-22",
+  "guid": "1a740d5e-b680-4942-b552-6f5464a34b04",
+  "start_score": 440,
+  "end_score": 430,
+  "reasons": [
+   {
+    "start_percentile": 28.0,
+    "risk_vector": "pot_exploited",
+    "risk_vector_name": "Potentially Exploited",
+    "evidence": [
+     {
+      "type": "infection",
+      "name": "ProxyServices",
+      "kbid": 729
+     }
+    ],
+    "start_score": 610,
+    "end_percentile": 25.0,
+    "end_score": 600
+   },
+   {
+    "start_percentile": 17.0,
+    "risk_vector": "event",
+    "risk_vector_name": null,
+    "evidence": [
+     {
+      "end_grade": "F",
+      "start_grade": "F"
+     }
+    ],
+    "start_score": 560,
+    "end_percentile": 16.0,
+    "end_score": 550
+   },
+   {
+    "start_percentile": 64.0,
+    "risk_vector": "endpoint_mobile",
+    "risk_vector_name": "Mobile Software",
+    "evidence": [
+     {
+      "end_grade": "C",
+      "start_grade": "C"
+     }
+    ],
+    "start_score": 730,
+    "end_percentile": 61.0,
+    "end_score": 720
+   }
+  ],
+  "type": "rating-change",
+  "entity": "a940bb61-33c4-42c9-9231-c8194c305db3"
+ },
+ {
+  "date": "2026-11-02",
+  "guid": "3ba95268-e362-4f6a-9e76-383ef22576ad",
+  "start_score": 430,
+  "end_score": 440,
+  "reasons": [
+   {
+    "start_percentile": 16.0,
+    "risk_vector": "event",
+    "risk_vector_name": null,
+    "evidence": [
+     {
+      "end_grade": "F",
+      "start_grade": "F"
+     }
+    ],
+    "start_score": 550,
+    "end_percentile": 17.0,
+    "end_score": 560
+   }
+  ],
+  "type": "rating-change",
+  "entity": "a940bb61-33c4-42c9-9231-c8194c305db3"
+ }
+]

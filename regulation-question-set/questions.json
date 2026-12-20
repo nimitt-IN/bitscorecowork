@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "title": "BitScoreCoWork regulation question set",
+  "licence": "MIT (see LICENSE). Copyright 2026 BitScore Cybertech LLP.",
+  "description": "Known-answer questions on cyber and data-protection regulation in Australia, the EU, India, Singapore, the UK and the US.",
+  "note": "Each expected answer is BitScore's reading of the cited instrument as recorded in the reference file and line given, on that file's verified date. It is not legal advice, and an instrument may have changed since: confirm against the regulator's own text.",
+  "questions": [
+    {
+      "id": "in-cert-in-window",
+      "market": "India",
+      "question": "We are a SEBI-registered stock broker and depository participant, licensed only in India, listed on NSE, and we hold clients' personal data. We are writing our incident-response runbook and need the incident-reporting deadline right. How long do we have to report a cyber incident to CERT-In, and from when does the time run?",
+      "expected_answer": "Six hours from noticing the incident (or being brought to notice of it).",
+      "source_file": "bitscorecowork/reference/india/cert-in.md",
+      "source_line": 85,
+      "source_quote": "Covered entities must report specified cyber incidents within **6 hours** of noticing them, and retain ICT logs for a rolling 180 days (within Indian jurisdiction, subject to CERT-In's FAQ Q35 and Q36, above). Ratings data",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "in-dpdp-in-force",
+      "market": "India",
+      "question": "We are a SEBI-registered stock broker and depository participant, licensed only in India, listed on NSE, and we hold clients' personal data. We are writing our incident-response runbook and need the incident-reporting deadline right. If we had a personal data breach today (20 December 2026), would we owe a breach notification to the Data Protection Board under the DPDP Act and Rules? From what date does that duty apply?",
+      "expected_answer": "No: the DPDP breach-intimation duty (Rule 7 and section 8) is not in force until 13 May 2027, so no DPDP breach clock runs today.",
+      "source_file": "bitscorecowork/reference/india/dpdp.md",
+      "source_line": 37,
+      "source_quote": "> **So until 13 May 2027 there is no DPDP breach-intimation clock running on a live incident.** Do not > put one in an escalation matrix as though there were, and do not tell a client they owe the Board a > 72-hour report today. Say it is **not yet in force, commencing 13 May 2027**, and that the CERT-In",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "in-cscrf-more-than-one-filing",
+      "market": "India",
+      "question": "We are a SEBI-registered stock broker and depository participant, licensed only in India, listed on NSE, and we hold clients' personal data. We are writing our incident-response runbook and need the incident-reporting deadline right. Under SEBI's CSCRF, is incident reporting a single filing? What has to go where, and by when, in the first 24 hours?",
+      "expected_answer": "No, it is more than one filing: an initial notification to SEBI and CERT-In within 6 hours, the necessary details on the SEBI Incident Reporting Portal within 24 hours, and for stock brokers and depository participants an additional 6-hour leg to the stock exchanges and depositories.",
+      "source_file": "bitscorecowork/reference/india/sebi.md",
+      "source_line": 34,
+      "source_quote": "**The clock — and it is more than one filing.** Verbatim: *\"Any cyber-attack, cyber security incident and / or breach falling under CERT-In Cybersecurity directions shall be notified to SEBI and CERT-In within 6 hours of noticing/ detecting such incidents or being brought to notice about such incidents.\"* | What | When | Where | | --- | --- | --- | | Initial notification | **6 hours** | `mkt_incidents@sebi.gov.in` **and** CERT-In | | Necessary details | **24 hours** | SEBI Incident Reporting Portal — `https://siportal.sebi.gov.in` | | **Stock brokers / depository participants** — additional leg | **6 hours** | Stock Exchanges / Depositories, *alongside* SEBI and CERT-In |",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "in-lodr-reg-30-window",
+      "market": "India",
+      "question": "We are a SEBI-registered stock broker and depository participant, licensed only in India, listed on NSE, and we hold clients' personal data. We are writing our incident-response runbook and need the incident-reporting deadline right. For the stock-exchange disclosure of a cyber incident under LODR Regulation 30, how many hours should we plan on, and from when?",
+      "expected_answer": "Twelve hours from the occurrence of the event (limb (ii), an event emanating from within the listed entity), not twenty-four; materiality is for the authorised KMP to determine.",
+      "source_file": "bitscorecowork/reference/india/listed-lodr.md",
+      "source_line": 33,
+      "source_quote": "| **(ii)** | **twelve hours** from occurrence | Event **emanating from within** the listed entity | | **(iii)** | **twenty-four hours** from occurrence | Event **not** emanating from within the listed entity | > ### ⚠️ Plan on limb (ii) — **twelve hours, not twenty-four**",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "in-irdai-no-24-hour-step",
+      "market": "India",
+      "question": "We are an insurer in India. We are writing our incident-response runbook and need the incident-reporting deadline right. Under IRDAI's 2026 Information and Cyber Security Guidelines, after the six-hour report, do we also owe details to the Authority within 24 hours?",
+      "expected_answer": "No. The 24-hour second step is from the 2023 Guidelines and does not appear in the 2026 text.",
+      "source_file": "bitscorecowork/reference/india/irdai.md",
+      "source_line": 39,
+      "source_quote": "> **No 24-hour step.** IRDAI is often described as > *\"6 hours, then details to the Authority within 24 hours\"*. **That second step is from the 2023 > Guidelines and does not appear in the 2026 text** — a full-text search of the 2026 Guidelines returns > no 24-hour incident-reporting obligation. Do not put a 24-hour IRDAI deadline in an escalation",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "in-cscrf-proprietary-broker",
+      "market": "India",
+      "question": "We are a proprietary-only stock broker with no clients, and we hold Rs 5 crore of collateral with the clearing corporations. Which SEBI CSCRF category are we in, and are we exempt from CSCRF?",
+      "expected_answer": "Self-certification RE (collateral of Rs 10 crore and below). Not exempt: there is no Exempt band for a proprietary broker, so it is inside CSCRF.",
+      "source_file": "bitscorecowork/reference/india/cscrf-categories.md",
+      "source_line": 154,
+      "source_quote": "| Band | Category | | --- | --- | | ₹10 crore and below | Self-certification RE | | More than ₹10 crore and less than ₹1,000 crore | Small-size RE | | More than ₹1,000 crore | Mid-size RE | No proprietary broker is a Qualified RE: the FAQ's table marks that column \"N.A.\". And **there is no Exempt band**: the lowest band is Self-certification, so a small proprietary broker is inside CSCRF.",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "in-rbi-seven-directions-rrb",
+      "market": "India",
+      "question": "Which cyber regulations apply to us? We are a Regional Rural Bank in India, not listed, holding customers' personal data. In particular: how many cyber Directions did the RBI issue in its 2026 family, and is one of them for Regional Rural Banks?",
+      "expected_answer": "Seven parallel Directions, issued on 31 July 2026, one per entity class. Regional Rural Banks have none (nor do Local Area Banks).",
+      "source_file": "bitscorecowork/reference/india/rbi.md",
+      "source_line": 18,
+      "source_quote": "> commercial banks.** The RBI issued **seven parallel Directions on 31 July 2026, one per entity > class**. A commercial bank, an SFB, a Payments Bank, a UCB, an AIFI, an NBFC and a CIC each file",
+      "source_also": "bitscorecowork/reference/india/rbi.md:56 (Regional Rural Banks and Local Area Banks have none)",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "eu-dora-initial-notification",
+      "market": "EU",
+      "question": "We are an EU financial entity under DORA. We are writing our incident-response runbook and need the incident-reporting deadline right. What is the deadline for the initial notification of a major ICT-related incident?",
+      "expected_answer": "Within four hours of classifying the incident as major, and no later than 24 hours from becoming aware of it. Both limbs bind.",
+      "source_file": "bitscorecowork/reference/eu/dora.md",
+      "source_line": 10,
+      "source_quote": "- **Initial notification (RTS Art. 5(1)(a)).** \"As early as possible, but in any case, within four hours from the classification of the ICT-related incident as a major ICT-related incident and no later than 24 hours from the moment the financial entity has become aware\". **Both limbs bind** — classify at hour 22 and two hours remain.",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "us-nydfs-500-17",
+      "market": "US",
+      "question": "We are a NYDFS-covered entity. We are writing our incident-response runbook and need the incident-reporting deadline right. How long do we have to notify the Superintendent of a cybersecurity incident under 23 NYCRR 500.17, and from when?",
+      "expected_answer": "As promptly as possible and no later than 72 hours after determining that a cybersecurity incident has occurred (at the covered entity, its affiliates or a third-party service provider).",
+      "source_file": "bitscorecowork/reference/us/nydfs.md",
+      "source_line": 10,
+      "source_quote": "- **500.17(a)(1).** Notify the Superintendent \"as promptly as possible but in no event later than 72 hours after determining that a cybersecurity incident has occurred at the covered entity, its affiliates, or a third-party service provider\", electronically in the form on the DFS website.",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "eu-gdpr-article-33",
+      "market": "EU",
+      "question": "We are a controller under the GDPR. We are writing our incident-response runbook and need the incident-reporting deadline right. How long do we have to notify the supervisory authority of a personal data breach, and from when?",
+      "expected_answer": "Without undue delay and, where feasible, not later than 72 hours after becoming aware of it, unless the breach is unlikely to result in a risk to people's rights and freedoms.",
+      "source_file": "bitscorecowork/reference/eu/gdpr.md",
+      "source_line": 8,
+      "source_quote": "- **Controller to authority (33(1)).** \"Without undue delay and, where feasible, not later than 72 hours after having become aware\", unless the breach is unlikely to result in a risk to people's rights and freedoms. A later notification carries the reasons for the delay.",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "us-circia-in-force",
+      "market": "US",
+      "question": "We operate critical infrastructure in the US. We are writing our incident-response runbook and need the incident-reporting deadline right. Are we required to report cyber incidents to CISA under CIRCIA today?",
+      "expected_answer": "No. CIRCIA's reporting requirements are not in force: nothing is owed until the effective date of CISA's final rule.",
+      "source_file": "bitscorecowork/reference/us/hipaa-ftc-circia.md",
+      "source_line": 33,
+      "source_quote": "## CIRCIA — not in force - CISA's factsheet: CIRCIA requires CISA to issue regulations requiring covered entities to report covered cyber incidents \"within 72 hours from the time the entity reasonably believes the incident occurred\". CISA's CIRCIA page: \"Until the effective date of the final rule, organizations are not required to submit covered cyber incident or ransom payment reports under CIRCIA.\" Re-read 16 November",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "uk-gdpr-article-33",
+      "market": "UK",
+      "question": "We are a controller under the UK GDPR. We are writing our incident-response runbook and need the incident-reporting deadline right. If we have a personal data breach, who do we notify and how quickly?",
+      "expected_answer": "The Information Commission (which replaced the Information Commissioner on 30 September 2026), within 72 hours of becoming aware, where feasible.",
+      "source_file": "bitscorecowork/reference/markets/uk.md",
+      "source_line": 113,
+      "source_quote": "| UK GDPR, Article 33 | Notify a personal data breach, unless it is unlikely to result in a risk to people’s rights and freedoms | 72 hours | awareness | Information Commission | [UK GDPR, Art. 33(1)](https://www.legislation.gov.uk/eur/2016/679/article/33) | `uk_gdpr: controller` | 2026-11-16 |",
+      "source_also": "bitscorecowork/reference/markets/uk.md:124 (the Information Commission replaced the Information Commissioner on 30 September 2026)",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "au-apra-cps-234",
+      "market": "Australia",
+      "question": "We are an APRA-regulated entity in Australia. We are writing our incident-response runbook and need the incident-reporting deadline right. How quickly must we notify APRA of a material information security incident?",
+      "expected_answer": "Within 72 hours of becoming aware of it (Prudential Standard CPS 234).",
+      "source_file": "bitscorecowork/reference/markets/au.md",
+      "source_line": 89,
+      "source_quote": "| APRA CPS 234 Information Security | Notify a material information security incident | 72 hours | awareness | APRA | [Prudential Standard CPS 234](https://www.apra.gov.au/standards/cps-234) | `au_apra` | 2026-11-16 |",
+      "source_verified": "2026-11-16"
+    },
+    {
+      "id": "sg-pdpa-commission",
+      "market": "Singapore",
+      "question": "We are an organisation under Singapore's PDPA. We are writing our incident-response runbook and need the incident-reporting deadline right. Once we have assessed a data breach as notifiable, how long do we have to notify the Personal Data Protection Commission?",
+      "expected_answer": "Three calendar days (PDPA 2012, section 26D), running from the assessment that the breach is notifiable.",
+      "source_file": "bitscorecowork/reference/markets/sg.md",
+      "source_line": 97,
+      "source_quote": "| PDPA 2012, section 26D | Notify a notifiable data breach (significant harm, or significant scale) | 3 calendar days | determination | Personal Data Protection Commission | [PDPA 2012, s 26D(1)](https://sso.agc.gov.sg/Act/PDPA2012) | `sg_pdpa: organisation` | 2026-11-16 |",
+      "source_verified": "2026-11-16"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+ "text": "Stock broker (with clients) is categorised on: Number of total registered clients (argument \"registered_clients\", count); Clientele trading volume in a year (argument \"clientele_trading_volume\", ₹ crore). Supply the figures to get a category.\nThe two parameters are applied independently and the higher categorisation applies. A broker that trades on its own account as well as for clients is still client-based and takes this test (SEBI CSCRF FAQs, June 2025, 6.2). Qualified Stock Brokers designated under the February 2023 QSB circular are Qualified REs regardless.\nCarve-out: A broker with clients, less than ₹1,000 crore of clientele trading volume in a year and fewer than 1,000 total registered clients is exempt from CSCRF. Both limbs must be satisfied. The exemption does not reach a proprietary broker, which has its own test.\nSource: April 2025 clarification, clause 2.1: https://www.sebi.gov.in/legal/circulars/apr-2025/clarifications-to-cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_93734.html\n\nSource: BitScore Cybertech LLP, read at source (verified 2026-11-16). Indicative, not legal advice. More: https://www.bitscore.in/tools/sebi-cscrf-category",
+ "data": {
+  "entity_type": "stock-broker",
+  "result": "incomplete",
+  "category": null,
+  "required_figures": [
+   {
+    "argument": "registered_clients",
+    "label": "Number of total registered clients",
+    "unit": "count",
+    "bands": [
+     {
+      "category": "Exempt",
+      "threshold": "Less than 1,000"
+     },
+     {
+      "category": "Self-certification",
+      "threshold": "More than 1,000 and up to 10,000"
+     },
+     {
+      "category": "Small-size",
+      "threshold": "More than 10,000 and up to 1 lakh"
+     },
+     {
+      "category": "Mid-size",
+      "threshold": "More than 1 lakh and up to 10 lakhs"
+     },
+     {
+      "category": "Qualified",
+      "threshold": "More than 10 lakhs"
+     }
+    ]
+   },
+   {
+    "argument": "clientele_trading_volume",
+    "label": "Clientele trading volume in a year",
+    "unit": "inr-crore",
+    "bands": [
+     {
+      "category": "Exempt",
+      "threshold": "Less than ₹1,000 crore"
+     },
+     {
+      "category": "Self-certification",
+      "threshold": "More than ₹1,000 crore and up to ₹10,000 crore"
+     },
+     {
+      "category": "Small-size",
+      "threshold": "More than ₹10,000 crore and up to ₹1,00,000 crore"
+     },
+     {
+      "category": "Mid-size",
+      "threshold": "More than ₹1,00,000 crore and up to ₹10,00,000 crore"
+     },
+     {
+      "category": "Qualified",
+      "threshold": "More than ₹10,00,000 crore"
+     }
+    ]
+   }
+  ],
+  "obligations": [],
+  "source_url": "https://www.sebi.gov.in/legal/circulars/apr-2025/clarifications-to-cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_93734.html"
+ }
+}

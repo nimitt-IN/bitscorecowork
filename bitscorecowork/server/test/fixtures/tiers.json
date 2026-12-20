@@ -1,0 +1,51 @@
+[
+ {
+  "rank": 1,
+  "guid": "e182570d-9019-4f06-8fb6-5f90ec40d962",
+  "name": "Tier 1",
+  "description": "",
+  "companies": [
+   "a940bb61-33c4-42c9-9231-c8194c305db3",
+   "8e935de6-a7dc-4183-a9b5-fdb8710d1ad5"
+  ],
+  "email_enabled": false,
+  "content_subscription_types": [
+   "continuous_monitoring",
+   "my_company"
+  ]
+ },
+ {
+  "rank": 2,
+  "guid": "de949240-9035-4362-917d-d99de01f0ab7",
+  "name": "Tier 2",
+  "description": "",
+  "companies": [
+   "331d73bd-11cc-4eca-a92e-87beacec50ff",
+   "feeccea4-e062-4cf5-9a3d-7034addb12d1",
+   "71466c18-a27d-46f1-898b-a1f95dbe0447",
+   "a5e23bf0-38d4-4cea-aa50-19ee75da481d",
+   "3abbba22-62b7-492e-aeac-b1d67a2f45b3",
+   "7c3728c2-7713-44b3-88ec-06a87e1c2a6b"
+  ],
+  "email_enabled": false,
+  "content_subscription_types": [
+   "continuous_monitoring"
+  ]
+ },
+ {
+  "rank": 3,
+  "guid": "06196973-1873-4194-854a-9635c8b342f6",
+  "name": "Tier 3",
+  "description": "",
+  "companies": [
+   "b0cf77ea-cd4f-43b7-9f00-6be657b2a192",
+   "d3f98ffc-184c-4298-b259-35ce09d39704",
+   "19d16bf5-11a6-467b-b7b1-f5563daece69"
+  ],
+  "email_enabled": false,
+  "content_subscription_types": [
+   "continuous_monitoring",
+   "alerts-only"
+  ]
+ }
+]

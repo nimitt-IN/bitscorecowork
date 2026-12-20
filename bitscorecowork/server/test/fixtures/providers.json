@@ -1,0 +1,75 @@
+{
+ "count": 266,
+ "results": [
+  {
+   "provider_guid": "d02db525-023d-4957-9d5d-5a1d38240408",
+   "provider_name": "Example Systems Group",
+   "provider_industry": "Technology",
+   "product_types": [
+    "Hosting",
+    "Operating Systems and Languages",
+    "Server Technologies",
+    "Software Services"
+   ],
+   "company_count": 2,
+   "product_count": 2,
+   "domain_count": 12,
+   "relative_importance": 0.0794313083821567,
+   "percent_dependent": 11.0,
+   "percent_dependent_company": 100.0,
+   "relative_criticality": "high",
+   "is_high_confidence": true,
+   "provider_rating": 620,
+   "provider_rating_date": "2026-12-17",
+   "provider_hq_country_code": "US",
+   "provider_is_csp": false,
+   "relationship_source": "bitsight",
+   "last_seen_date": "2026-12-17"
+  },
+  {
+   "provider_guid": "2769c86b-eac2-40ff-8e4c-b753f1a37342",
+   "provider_name": "Example Payments Group",
+   "provider_industry": "Technology",
+   "product_types": [
+    "Software Services"
+   ],
+   "company_count": 1,
+   "product_count": 1,
+   "domain_count": 1,
+   "relative_importance": 0.0,
+   "percent_dependent": 1.0,
+   "percent_dependent_company": 50.0,
+   "relative_criticality": "low",
+   "is_high_confidence": true,
+   "provider_rating": 700,
+   "provider_rating_date": "2026-12-17",
+   "provider_hq_country_code": "US",
+   "provider_is_csp": false,
+   "relationship_source": "bitsight",
+   "last_seen_date": "2026-11-06"
+  },
+  {
+   "provider_guid": "036ba6ad-655b-442e-bf86-dd5bae249856",
+   "provider_name": "Example Files, Inc.",
+   "provider_industry": "Technology",
+   "product_types": [
+    "CMS (Content Management System)",
+    "Software Services"
+   ],
+   "company_count": 1,
+   "product_count": 1,
+   "domain_count": 4,
+   "relative_importance": 0.03460297105691719,
+   "percent_dependent": 3.8,
+   "percent_dependent_company": 50.0,
+   "relative_criticality": "medium",
+   "is_high_confidence": true,
+   "provider_rating": 770,
+   "provider_rating_date": "2026-12-17",
+   "provider_hq_country_code": "US",
+   "provider_is_csp": false,
+   "relationship_source": "bitsight",
+   "last_seen_date": "2026-05-30"
+  }
+ ]
+}

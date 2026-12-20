@@ -1,0 +1,71 @@
+{
+ "count": 2433,
+ "results": [
+  {
+   "product_guid": "2d50972f-cecd-3761-a954-5507f1062089",
+   "product_name": ".net",
+   "product_types": [
+    "Hosting"
+   ],
+   "business_functions": [
+    "IT"
+   ],
+   "provider_guid": "5ebe8c20-0235-4300-82cb-2e0d6a5174af",
+   "provider_name": "Example Software Group",
+   "provider_industry": "Technology",
+   "company_count": 1,
+   "domain_count": 0,
+   "percent_dependent": 0.0,
+   "percent_dependent_company": 5.9,
+   "relative_importance": 0.0014315640793492095,
+   "relative_criticality": "low",
+   "is_high_confidence": false,
+   "relationship_source": "bitsight",
+   "last_seen_date": "2026-11-07"
+  },
+  {
+   "product_guid": "fa3703d5-6c2d-34dc-b2fa-180ff4a6ad07",
+   "product_name": ".net Core",
+   "product_types": [
+    "IT Management"
+   ],
+   "business_functions": [
+    "IT"
+   ],
+   "provider_guid": "5ebe8c20-0235-4300-82cb-2e0d6a5174af",
+   "provider_name": "Example Software Group",
+   "provider_industry": "Technology",
+   "company_count": 2,
+   "domain_count": 0,
+   "percent_dependent": 0.0,
+   "percent_dependent_company": 11.8,
+   "relative_importance": 0.002863128158698419,
+   "relative_criticality": "low",
+   "is_high_confidence": false,
+   "relationship_source": "bitsight",
+   "last_seen_date": "2026-10-25"
+  },
+  {
+   "product_guid": "958125f0-0a65-335e-8da7-caeac7b48058",
+   "product_name": ".net Framework",
+   "product_types": [
+    "IT Operations"
+   ],
+   "business_functions": [
+    "IT"
+   ],
+   "provider_guid": "5ebe8c20-0235-4300-82cb-2e0d6a5174af",
+   "provider_name": "Example Software Group",
+   "provider_industry": "Technology",
+   "company_count": 1,
+   "domain_count": 0,
+   "percent_dependent": 0.0,
+   "percent_dependent_company": 5.9,
+   "relative_importance": 0.0014315640793492095,
+   "relative_criticality": "low",
+   "is_high_confidence": false,
+   "relationship_source": "bitsight",
+   "last_seen_date": "2026-11-07"
+  }
+ ]
+}

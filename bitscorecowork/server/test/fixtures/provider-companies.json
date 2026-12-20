@@ -1,0 +1,26 @@
+{
+ "count": 2,
+ "results": [
+  {
+   "company_guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+   "company_name": "Example Co, Inc.",
+   "domain_count": 10,
+   "percent_dependent": 9.6,
+   "is_high_confidence": true,
+   "company_rating": 430,
+   "company_rating_date": "2026-12-17",
+   "relationship_source": "bitsight"
+  },
+  {
+   "company_guid": "8e935de6-a7dc-4183-a9b5-fdb8710d1ad5",
+   "company_name": "Example Motors",
+   "domain_count": 2,
+   "percent_dependent": 40.0,
+   "is_high_confidence": true,
+   "company_rating": 380,
+   "company_rating_date": "2026-12-17",
+   "company_hq_country_code": "US",
+   "relationship_source": "bitsight"
+  }
+ ]
+}

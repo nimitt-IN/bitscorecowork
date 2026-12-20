@@ -1,0 +1,73 @@
+{
+ "text": "9 of 40 instruments match (showing 3).\n\n- **RBI outsourcing Directions, 2025** (RBI, RBI/DOR/2025-26/171, issued 2025-11-28, in-force): binds Scheduled commercial banks (banking companies other than Small Finance Banks, Local Area Banks, Payments Banks and Regional Rural Banks), with the corresponding new banks and SBI. Immediate effect, with existing IT outsourcing agreements to comply by 10 April 2026. Repeals the 2023 Master Direction on Outsourcing of IT Services for the banks covered. id: `rbi-outsourcing-2025`\n- **RBI NBFC outsourcing Directions, 2025** (RBI, RBI/DOR/2025-26/363, issued 2025-11-28, in-force): binds NBFCs across the scale-based layers, together with HFCs, Core Investment Companies, standalone primary dealers and the account aggregator and P2P categories; NOFHCs excluded. Base Layer takes the general provisions only. Existing IT outsourcing agreements to comply by 10 April 2026. id: `rbi-outsourcing-nbfc-2025`\n- **RBI SFB outsourcing Directions, 2025** (RBI, RBI/DOR/2025-26/202, issued 2025-11-28, in-force): binds Small Finance Banks. Covers outsourcing of financial services and of IT services. Immediate effect, with existing IT outsourcing agreements to comply at renewal or by 10 April 2026, whichever is earlier. id: `rbi-outsourcing-sfb-2025`\n\nSource: BitScore Cybertech LLP, read at source (verified 2026-11-16). Indicative, not legal advice. More: https://www.bitscore.in/resources/india-cyber-regulation-register",
+ "data": {
+  "total": 9,
+  "count": 3,
+  "has_more": true,
+  "instruments": [
+   {
+    "id": "rbi-outsourcing-2025",
+    "name": "Reserve Bank of India (Commercial Banks – Managing Risks in Outsourcing) Directions, 2025",
+    "short_name": "RBI outsourcing Directions, 2025",
+    "issuer": "RBI",
+    "instrument_type": "Directions",
+    "ref": "RBI/DOR/2025-26/171",
+    "issued": "2025-11-28",
+    "status": "in-force",
+    "binds": "Scheduled commercial banks (banking companies other than Small Finance Banks, Local Area Banks, Payments Banks and Regional Rural Banks), with the corresponding new banks and SBI. Immediate effect, with existing IT outsourcing agreements to comply by 10 April 2026. Repeals the 2023 Master Direction on Outsourcing of IT Services for the banks covered.",
+    "deadlines": [
+     {
+      "label": "Existing IT outsourcing agreements to comply.",
+      "date": "2026-04-10",
+      "kind": "transition-end"
+     }
+    ],
+    "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139",
+    "bitscore_page": "https://www.bitscore.in/instruments/rbi-commercial-banks-outsourcing-directions-2025",
+    "verified_on": "2026-11-16"
+   },
+   {
+    "id": "rbi-outsourcing-nbfc-2025",
+    "name": "Reserve Bank of India (Non-Banking Financial Companies – Managing Risks in Outsourcing) Directions, 2025",
+    "short_name": "RBI NBFC outsourcing Directions, 2025",
+    "issuer": "RBI",
+    "instrument_type": "Directions",
+    "ref": "RBI/DOR/2025-26/363",
+    "issued": "2025-11-28",
+    "status": "in-force",
+    "binds": "NBFCs across the scale-based layers, together with HFCs, Core Investment Companies, standalone primary dealers and the account aggregator and P2P categories; NOFHCs excluded. Base Layer takes the general provisions only. Existing IT outsourcing agreements to comply by 10 April 2026.",
+    "deadlines": [
+     {
+      "label": "Existing IT outsourcing agreements to comply.",
+      "date": "2026-04-10",
+      "kind": "transition-end"
+     }
+    ],
+    "source_url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12941",
+    "bitscore_page": "https://www.bitscore.in/instruments/rbi-nbfc-outsourcing-directions-2025",
+    "verified_on": "2026-11-16"
+   },
+   {
+    "id": "rbi-outsourcing-sfb-2025",
+    "name": "Reserve Bank of India (Small Finance Banks – Managing Risks in Outsourcing) Directions, 2025",
+    "short_name": "RBI SFB outsourcing Directions, 2025",
+    "issuer": "RBI",
+    "instrument_type": "Directions",
+    "ref": "RBI/DOR/2025-26/202",
+    "issued": "2025-11-28",
+    "status": "in-force",
+    "binds": "Small Finance Banks. Covers outsourcing of financial services and of IT services. Immediate effect, with existing IT outsourcing agreements to comply at renewal or by 10 April 2026, whichever is earlier.",
+    "deadlines": [
+     {
+      "label": "Existing IT outsourcing agreements to comply, at renewal or by this date, whichever is earlier.",
+      "date": "2026-04-10",
+      "kind": "transition-end"
+     }
+    ],
+    "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13107",
+    "bitscore_page": "https://www.bitscore.in/instruments/rbi-small-finance-banks-outsourcing-directions-2025",
+    "verified_on": "2026-11-16"
+   }
+  ]
+ }
+}

@@ -1,0 +1,349 @@
+{
+ "statuses": [
+  {
+   "status": "Open",
+   "remediation_counts": {
+    "total": {
+     "count": 0
+    },
+    "since_previous_login": {
+     "count": 0,
+     "from_date": null
+    },
+    "7_day": {
+     "count": 0,
+     "from_date": "2026-12-12"
+    },
+    "30_day": {
+     "count": 0,
+     "from_date": "2026-11-19"
+    },
+    "60_day": {
+     "count": 0,
+     "from_date": "2026-10-20"
+    },
+    "90_day": {
+     "count": 0,
+     "from_date": "2026-09-20"
+    },
+    "180_day": {
+     "count": 0,
+     "from_date": "2026-06-22"
+    },
+    "365_day": {
+     "count": 0,
+     "from_date": "2025-12-19"
+    }
+   },
+   "finding_counts": {
+    "total": {
+     "count": 0
+    },
+    "since_previous_login": {
+     "count": 0,
+     "from_date": null
+    },
+    "7_day": {
+     "count": 0,
+     "from_date": "2026-12-12"
+    },
+    "30_day": {
+     "count": 0,
+     "from_date": "2026-11-19"
+    },
+    "60_day": {
+     "count": 0,
+     "from_date": "2026-10-20"
+    },
+    "90_day": {
+     "count": 0,
+     "from_date": "2026-09-20"
+    },
+    "180_day": {
+     "count": 0,
+     "from_date": "2026-06-22"
+    },
+    "365_day": {
+     "count": 0,
+     "from_date": "2025-12-19"
+    }
+   }
+  },
+  {
+   "status": "To Do",
+   "remediation_counts": {
+    "total": {
+     "count": 21
+    },
+    "since_previous_login": {
+     "count": 0,
+     "from_date": null
+    },
+    "7_day": {
+     "count": 0,
+     "from_date": "2026-12-12"
+    },
+    "30_day": {
+     "count": 0,
+     "from_date": "2026-11-19"
+    },
+    "60_day": {
+     "count": 0,
+     "from_date": "2026-10-20"
+    },
+    "90_day": {
+     "count": 0,
+     "from_date": "2026-09-20"
+    },
+    "180_day": {
+     "count": 0,
+     "from_date": "2026-06-22"
+    },
+    "365_day": {
+     "count": 0,
+     "from_date": "2025-12-19"
+    }
+   },
+   "finding_counts": {
+    "total": {
+     "count": 3
+    },
+    "since_previous_login": {
+     "count": 0,
+     "from_date": null
+    },
+    "7_day": {
+     "count": 0,
+     "from_date": "2026-12-12"
+    },
+    "30_day": {
+     "count": 0,
+     "from_date": "2026-11-19"
+    },
+    "60_day": {
+     "count": 0,
+     "from_date": "2026-10-20"
+    },
+    "90_day": {
+     "count": 0,
+     "from_date": "2026-09-20"
+    },
+    "180_day": {
+     "count": 0,
+     "from_date": "2026-06-22"
+    },
+    "365_day": {
+     "count": 0,
+     "from_date": "2025-12-19"
+    }
+   }
+  },
+  {
+   "status": "Work In Progress",
+   "remediation_counts": {
+    "total": {
+     "count": 28
+    },
+    "since_previous_login": {
+     "count": 0,
+     "from_date": null
+    },
+    "7_day": {
+     "count": 0,
+     "from_date": "2026-12-12"
+    },
+    "30_day": {
+     "count": 0,
+     "from_date": "2026-11-19"
+    },
+    "60_day": {
+     "count": 0,
+     "from_date": "2026-10-20"
+    },
+    "90_day": {
+     "count": 0,
+     "from_date": "2026-09-20"
+    },
+    "180_day": {
+     "count": 0,
+     "from_date": "2026-06-22"
+    },
+    "365_day": {
+     "count": 1,
+     "from_date": "2025-12-19"
+    }
+   },
+   "finding_counts": {
+    "total": {
+     "count": 2
+    },
+    "since_previous_login": {
+     "count": 0,
+     "from_date": null
+    },
+    "7_day": {
+     "count": 0,
+     "from_date": "2026-12-12"
+    },
+    "30_day": {
+     "count": 0,
+     "from_date": "2026-11-19"
+    },
+    "60_day": {
+     "count": 0,
+     "from_date": "2026-10-20"
+    },
+    "90_day": {
+     "count": 0,
+     "from_date": "2026-09-20"
+    },
+    "180_day": {
+     "count": 0,
+     "from_date": "2026-06-22"
+    },
+    "365_day": {
+     "count": 0,
+     "from_date": "2025-12-19"
+    }
+   }
+  },
+  {
+   "status": "Resolved",
+   "remediation_counts": {
+    "total": {
+     "count": 3
+    },
+    "since_previous_login": {
+     "count": 0,
+     "from_date": null
+    },
+    "7_day": {
+     "count": 0,
+     "from_date": "2026-12-12"
+    },
+    "30_day": {
+     "count": 0,
+     "from_date": "2026-11-19"
+    },
+    "60_day": {
+     "count": 0,
+     "from_date": "2026-10-20"
+    },
+    "90_day": {
+     "count": 0,
+     "from_date": "2026-09-20"
+    },
+    "180_day": {
+     "count": 0,
+     "from_date": "2026-06-22"
+    },
+    "365_day": {
+     "count": 0,
+     "from_date": "2025-12-19"
+    }
+   },
+   "finding_counts": {
+    "total": {
+     "count": 1
+    },
+    "since_previous_login": {
+     "count": 0,
+     "from_date": null
+    },
+    "7_day": {
+     "count": 0,
+     "from_date": "2026-12-12"
+    },
+    "30_day": {
+     "count": 0,
+     "from_date": "2026-11-19"
+    },
+    "60_day": {
+     "count": 0,
+     "from_date": "2026-10-20"
+    },
+    "90_day": {
+     "count": 0,
+     "from_date": "2026-09-20"
+    },
+    "180_day": {
+     "count": 0,
+     "from_date": "2026-06-22"
+    },
+    "365_day": {
+     "count": 0,
+     "from_date": "2025-12-19"
+    }
+   }
+  },
+  {
+   "status": "Risk Accepted",
+   "remediation_counts": {
+    "total": {
+     "count": 0
+    },
+    "since_previous_login": {
+     "count": 0,
+     "from_date": null
+    },
+    "7_day": {
+     "count": 0,
+     "from_date": "2026-12-12"
+    },
+    "30_day": {
+     "count": 0,
+     "from_date": "2026-11-19"
+    },
+    "60_day": {
+     "count": 0,
+     "from_date": "2026-10-20"
+    },
+    "90_day": {
+     "count": 0,
+     "from_date": "2026-09-20"
+    },
+    "180_day": {
+     "count": 0,
+     "from_date": "2026-06-22"
+    },
+    "365_day": {
+     "count": 0,
+     "from_date": "2025-12-19"
+    }
+   },
+   "finding_counts": {
+    "total": {
+     "count": 0
+    },
+    "since_previous_login": {
+     "count": 0,
+     "from_date": null
+    },
+    "7_day": {
+     "count": 0,
+     "from_date": "2026-12-12"
+    },
+    "30_day": {
+     "count": 0,
+     "from_date": "2026-11-19"
+    },
+    "60_day": {
+     "count": 0,
+     "from_date": "2026-10-20"
+    },
+    "90_day": {
+     "count": 0,
+     "from_date": "2026-09-20"
+    },
+    "180_day": {
+     "count": 0,
+     "from_date": "2026-06-22"
+    },
+    "365_day": {
+     "count": 0,
+     "from_date": "2025-12-19"
+    }
+   }
+  }
+ ]
+}

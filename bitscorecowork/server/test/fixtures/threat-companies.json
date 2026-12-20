@@ -1,0 +1,70 @@
+{
+ "links": {
+  "previous": null,
+  "next": "https://api.bitsighttech.com/ratings/v2/threats/f1f7d8e0-0cfc-456d-8568-813788f83c96/companies?limit=2&offset=2"
+ },
+ "count": 19,
+ "summaries": {
+  "exposed_count": 19,
+  "mitigated_count": 0,
+  "total_count": 19,
+  "entity_group_size": 28
+ },
+ "results": [
+  {
+   "company_name": "Example Co Lab",
+   "evidence_certainty": "LIKELY",
+   "exposure_detection": "EXPOSED",
+   "first_seen_date": "2026-05-10",
+   "last_seen_date": "2026-05-10",
+   "company_guid": "ff841727-20b0-4dbc-9657-9f14a25326f0",
+   "tier": null,
+   "tier_name": null,
+   "logo": "https://portal.i.prd.bsku.be/customer-api/ratings/v1/companies/ff841727-20b0-4dbc-9657-9f14a25326f0/logo-image",
+   "detection_types": [
+    "standard",
+    "early_detection"
+   ],
+   "evidence_tags": [
+    {
+     "name": "Long time since last detection",
+     "slug": "LONG_TIME_SINCE_LAST_DETECTION"
+    },
+    {
+     "name": "Software from vulnerable provider in use",
+     "slug": "SOFTWARE_FROM_VULNERABLE_PROVIDER_IN_USE"
+    }
+   ],
+   "rating": 760,
+   "industry": {
+    "name": "Technology",
+    "slug": "technology"
+   }
+  },
+  {
+   "company_name": "Example Co Service Provider",
+   "evidence_certainty": "POSSIBLE",
+   "exposure_detection": "EXPOSED",
+   "first_seen_date": "2026-08-22",
+   "last_seen_date": "2026-08-22",
+   "company_guid": "3e58dbb7-4718-47d2-9ca3-8dc650f512ee",
+   "tier": null,
+   "tier_name": null,
+   "logo": "https://portal.i.prd.bsku.be/customer-api/ratings/v1/companies/3e58dbb7-4718-47d2-9ca3-8dc650f512ee/logo-image",
+   "detection_types": [
+    "early_detection"
+   ],
+   "evidence_tags": [
+    {
+     "name": "Software from vulnerable provider in use",
+     "slug": "SOFTWARE_FROM_VULNERABLE_PROVIDER_IN_USE"
+    }
+   ],
+   "rating": 730,
+   "industry": {
+    "name": "Technology",
+    "slug": "technology"
+   }
+  }
+ ]
+}

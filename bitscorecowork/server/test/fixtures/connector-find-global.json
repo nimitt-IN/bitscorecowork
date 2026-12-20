@@ -1,0 +1,37 @@
+{
+ "text": "- **CERT-In Directions, 2022** (India, applies): The Directions bind service providers, intermediaries, data centres, body corporates and Government organisations, which reaches almost every entity operating IT systems in India. Caution: Six hours from noticing an incident, or being brought to notice of it. A sectoral filing never discharges it.\n- **Digital Personal Data Protection Act, 2023 and DPDP Rules, 2025** (India, applies): Section 3 reaches digital personal data processed in India, and processing outside India connected with offering goods or services to people in India. Caution: Phased. The breach-intimation duty in Rule 7 and section 8 of the Act commence on 13 May 2027, so no DPDP breach clock runs today.\n- **General Data Protection Regulation** (European Union, applies): Article 3 reaches processing by an establishment in the EU, and processing by a non-EU business that offers goods or services to people in the EU or monitors their behaviour there. Caution: 72 hours from becoming aware of a personal data breach, where feasible.\n\nSource: BitScore Cybertech LLP, read at source (verified 2026-11-16). Indicative, not legal advice. More: https://www.bitscore.in/tools/which-cyber-regulations-apply",
+ "data": {
+  "findings": [
+   {
+    "id": "cert-in",
+    "jurisdiction": "India",
+    "name": "CERT-In Directions, 2022",
+    "ref": "No. 20(3)/2022-CERT-In",
+    "status": "applies",
+    "because": "The Directions bind service providers, intermediaries, data centres, body corporates and Government organisations, which reaches almost every entity operating IT systems in India.",
+    "caution": "Six hours from noticing an incident, or being brought to notice of it. A sectoral filing never discharges it.",
+    "source_url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf"
+   },
+   {
+    "id": "dpdp",
+    "jurisdiction": "India",
+    "name": "Digital Personal Data Protection Act, 2023 and DPDP Rules, 2025",
+    "ref": "G.S.R. 846(E)",
+    "status": "applies",
+    "because": "Section 3 reaches digital personal data processed in India, and processing outside India connected with offering goods or services to people in India.",
+    "caution": "Phased. The breach-intimation duty in Rule 7 and section 8 of the Act commence on 13 May 2027, so no DPDP breach clock runs today.",
+    "source_url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
+   },
+   {
+    "id": "gdpr",
+    "jurisdiction": "European Union",
+    "name": "General Data Protection Regulation",
+    "ref": "Regulation (EU) 2016/679",
+    "status": "applies",
+    "because": "Article 3 reaches processing by an establishment in the EU, and processing by a non-EU business that offers goods or services to people in the EU or monitors their behaviour there.",
+    "caution": "72 hours from becoming aware of a personal data breach, where feasible.",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679"
+   }
+  ]
+ }
+}

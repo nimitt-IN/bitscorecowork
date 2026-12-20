@@ -1,0 +1,183 @@
+{
+ "risk_vector_averages": [
+  {
+   "risk_vector_id": "botnet",
+   "risk_vector_slug": "botnet_infections",
+   "risk_vector": "Botnet Infections",
+   "average_grade": "A",
+   "companies_below_average": 5,
+   "percent_companies_below_average": 17.86
+  },
+  {
+   "risk_vector_id": "spam",
+   "risk_vector_slug": "spam_propagation",
+   "risk_vector": "Spam Propagation",
+   "average_grade": "A",
+   "companies_below_average": 3,
+   "percent_companies_below_average": 10.71
+  },
+  {
+   "risk_vector_id": "mal_server",
+   "risk_vector_slug": "malware_servers",
+   "risk_vector": "Malware Servers",
+   "average_grade": "A",
+   "companies_below_average": 0,
+   "percent_companies_below_average": 0.0
+  },
+  {
+   "risk_vector_id": "unexp_comm",
+   "risk_vector_slug": "unsolicited_comm",
+   "risk_vector": "Unsolicited Communications",
+   "average_grade": "A",
+   "companies_below_average": 1,
+   "percent_companies_below_average": 3.57
+  },
+  {
+   "risk_vector_id": "pot_exploited",
+   "risk_vector_slug": "potentially_exploited",
+   "risk_vector": "Potentially Exploited",
+   "average_grade": "B",
+   "companies_below_average": 7,
+   "percent_companies_below_average": 25.0
+  },
+  {
+   "risk_vector_id": "spf",
+   "risk_vector_slug": "spf",
+   "risk_vector": "SPF",
+   "average_grade": "B",
+   "companies_below_average": 8,
+   "percent_companies_below_average": 28.57
+  },
+  {
+   "risk_vector_id": "dkim",
+   "risk_vector_slug": "dkim",
+   "risk_vector": "DKIM",
+   "average_grade": "C",
+   "companies_below_average": 0,
+   "percent_companies_below_average": 0.0
+  },
+  {
+   "risk_vector_id": "dmarc",
+   "risk_vector_slug": "dmarc",
+   "risk_vector": "DMARC",
+   "average_grade": "C",
+   "companies_below_average": 9,
+   "percent_companies_below_average": 32.14
+  },
+  {
+   "risk_vector_id": "certificate",
+   "risk_vector_slug": "ssl_certificates",
+   "risk_vector": "SSL Certificates",
+   "average_grade": "C",
+   "companies_below_average": 13,
+   "percent_companies_below_average": 46.43
+  },
+  {
+   "risk_vector_id": "ssl",
+   "risk_vector_slug": "ssl_configurations",
+   "risk_vector": "SSL Configurations",
+   "average_grade": "C",
+   "companies_below_average": 10,
+   "percent_companies_below_average": 35.71
+  },
+  {
+   "risk_vector_id": "open_port",
+   "risk_vector_slug": "open_ports",
+   "risk_vector": "Open Ports",
+   "average_grade": "B",
+   "companies_below_average": 8,
+   "percent_companies_below_average": 28.57
+  },
+  {
+   "risk_vector_id": "web_appsec",
+   "risk_vector_slug": "web_appsec",
+   "risk_vector": "Web Application Security",
+   "average_grade": "A",
+   "companies_below_average": 1,
+   "percent_companies_below_average": 3.57
+  },
+  {
+   "risk_vector_id": "pc",
+   "risk_vector_slug": "patching_cadence",
+   "risk_vector": "Critical Vulnerability Management",
+   "average_grade": "B",
+   "companies_below_average": 7,
+   "percent_companies_below_average": 25.0
+  },
+  {
+   "risk_vector_id": "torrent",
+   "risk_vector_slug": "file_sharing",
+   "risk_vector": "File Sharing",
+   "average_grade": "B",
+   "companies_below_average": 4,
+   "percent_companies_below_average": 14.29
+  },
+  {
+   "risk_vector_id": "insecure_sys",
+   "risk_vector_slug": "insecure_systems",
+   "risk_vector": "Insecure Systems",
+   "average_grade": "B",
+   "companies_below_average": 4,
+   "percent_companies_below_average": 14.29
+  },
+  {
+   "risk_vector_id": "dnssec",
+   "risk_vector_slug": "dnssec",
+   "risk_vector": "DNSSEC",
+   "average_grade": "C",
+   "companies_below_average": 1,
+   "percent_companies_below_average": 3.57
+  },
+  {
+   "risk_vector_id": "server_software",
+   "risk_vector_slug": "server_software",
+   "risk_vector": "Server Software",
+   "average_grade": "B",
+   "companies_below_average": 3,
+   "percent_companies_below_average": 10.71
+  },
+  {
+   "risk_vector_id": "endpoint_pc",
+   "risk_vector_slug": "desktop_software",
+   "risk_vector": "Desktop Software",
+   "average_grade": "B",
+   "companies_below_average": 6,
+   "percent_companies_below_average": 21.43
+  },
+  {
+   "risk_vector_id": "endpoint_mobile",
+   "risk_vector_slug": "mobile_software",
+   "risk_vector": "Mobile Software",
+   "average_grade": "B",
+   "companies_below_average": 3,
+   "percent_companies_below_average": 10.71
+  },
+  {
+   "risk_vector_id": "breach",
+   "risk_vector_slug": "data_breaches",
+   "risk_vector": "Security Incidents",
+   "average_grade": "A",
+   "companies_below_average": 0,
+   "percent_companies_below_average": 0.0
+  },
+  {
+   "risk_vector_id": "http_headers",
+   "risk_vector_slug": "application_security",
+   "risk_vector": "Web Application Headers",
+   "average_grade": "C",
+   "companies_below_average": 0,
+   "percent_companies_below_average": 0.0
+  }
+ ],
+ "ratings": {
+  "min_rating": 380,
+  "max_rating": 800,
+  "median_rating": 700,
+  "mean_rating": 640,
+  "entity_count_by_bucket": {
+   "advanced": 8,
+   "intermediate": 12,
+   "basic": 10
+  }
+ }
+}
