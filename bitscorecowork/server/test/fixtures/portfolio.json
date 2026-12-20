@@ -1,0 +1,123 @@
+{
+ "links": {
+  "next": "https://api.bitsighttech.com/ratings/v2/portfolio?limit=3&offset=3",
+  "previous": null
+ },
+ "count": 30,
+ "summaries": {
+  "my-company": "a940bb61-33c4-42c9-9231-c8194c305db3"
+ },
+ "results": [
+  {
+   "guid": "1b3d260c-9e23-4e19-b3a5-a0bcf67d74d9",
+   "custom_id": null,
+   "name": "Example Films",
+   "shortname": "Example Films",
+   "network_size_v4": 512,
+   "rating": 760,
+   "rating_date": "2026-12-18",
+   "added_date": "2020-11-12",
+   "industry": {
+    "name": "Media/Entertainment",
+    "slug": "mediaentertainment"
+   },
+   "sub_industry": {
+    "name": "Motion Pictures and Film",
+    "slug": "motion_pictures_and_film"
+   },
+   "type": [
+    "CURATED",
+    "PRIVATE"
+   ],
+   "subscription_type": {
+    "name": "Risk Monitoring",
+    "slug": "alerts-only"
+   },
+   "primary_domain": "actorsfilms.example",
+   "tier": null,
+   "tier_name": null,
+   "life_cycle": null,
+   "relationship": {
+    "name": "Vendor",
+    "slug": "vendor"
+   },
+   "details": {
+    "confidence": "HIGH",
+    "is_primary": false,
+    "primary_company": null
+   }
+  },
+  {
+   "guid": "a5e23bf0-38d4-4cea-aa50-19ee75da481d",
+   "custom_id": null,
+   "name": "Example Hills Technologies",
+   "shortname": "Example Hills Technologies",
+   "network_size_v4": 1535,
+   "rating": 550,
+   "rating_date": "2026-12-18",
+   "added_date": "2019-03-04",
+   "industry": {
+    "name": "Technology",
+    "slug": "technology"
+   },
+   "sub_industry": {
+    "name": "Computer Software",
+    "slug": "computer_software"
+   },
+   "type": [
+    "CURATED",
+    "PRIVATE"
+   ],
+   "subscription_type": {
+    "name": "Continuous Monitoring",
+    "slug": "continuous_monitoring"
+   },
+   "primary_domain": "blackhills.example",
+   "tier": "de949240-9035-4362-917d-d99de01f0ab7",
+   "tier_name": "Tier 2",
+   "life_cycle": null,
+   "relationship": null,
+   "details": {
+    "confidence": "HIGH",
+    "is_primary": false,
+    "primary_company": null
+   }
+  },
+  {
+   "guid": "feeccea4-e062-4cf5-9a3d-7034addb12d1",
+   "custom_id": null,
+   "name": "Example Seas International",
+   "shortname": "Example Seas International",
+   "network_size_v4": 3072,
+   "rating": 480,
+   "rating_date": "2026-12-18",
+   "added_date": "2019-03-04",
+   "industry": {
+    "name": "Finance",
+    "slug": "finance"
+   },
+   "sub_industry": {
+    "name": "Financial Services",
+    "slug": "financial_services"
+   },
+   "type": [
+    "CURATED",
+    "PRIVATE"
+   ],
+   "subscription_type": {
+    "name": "Continuous Monitoring",
+    "slug": "continuous_monitoring"
+   },
+   "primary_domain": "blueseas.example",
+   "tier": "de949240-9035-4362-917d-d99de01f0ab7",
+   "tier_name": "Tier 2",
+   "life_cycle": null,
+   "relationship": null,
+   "details": {
+    "confidence": "HIGH",
+    "is_primary": false,
+    "primary_company": null
+   }
+  }
+ ]
+}

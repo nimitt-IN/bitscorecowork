@@ -1,0 +1,21 @@
+{
+ "links": {
+  "previous": null,
+  "next": null
+ },
+ "count": 1,
+ "results": [
+  {
+   "identifier": "Nginx @ 203.0.113.192",
+   "certainty": "POSSIBLE",
+   "exposure_detection": "EXPOSED",
+   "detection_type": "early_detection",
+   "first_seen_date": "2026-09-19",
+   "last_seen_date": "2026-09-19",
+   "evidence_tag": {
+    "name": "Software from vulnerable provider in use",
+    "slug": "SOFTWARE_FROM_VULNERABLE_PROVIDER_IN_USE"
+   }
+  }
+ ]
+}

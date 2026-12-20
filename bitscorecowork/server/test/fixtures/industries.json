@@ -1,0 +1,68 @@
+{
+ "rating_date": "2026-12-17",
+ "industries": [
+  {
+   "name": "Business Services",
+   "slug": "business_services",
+   "rating": 710,
+   "href": "https://api.bitsighttech.com/ratings/v1/industries/Business%20Services",
+   "id": 12
+  },
+  {
+   "name": "Education",
+   "slug": "education",
+   "rating": 700,
+   "href": "https://api.bitsighttech.com/ratings/v1/industries/Education",
+   "id": 2
+  },
+  {
+   "name": "Finance",
+   "slug": "finance",
+   "rating": 710,
+   "href": "https://api.bitsighttech.com/ratings/v1/industries/Finance",
+   "id": 4
+  },
+  {
+   "name": "Insurance",
+   "slug": "insurance",
+   "rating": 720,
+   "href": "https://api.bitsighttech.com/ratings/v1/industries/Insurance",
+   "id": 6
+  },
+  {
+   "name": "Media/Entertainment",
+   "slug": "mediaentertainment",
+   "rating": 690,
+   "href": "https://api.bitsighttech.com/ratings/v1/industries/Media%2FEntertainment",
+   "id": 18
+  },
+  {
+   "name": "Technology",
+   "slug": "technology",
+   "rating": 700,
+   "href": "https://api.bitsighttech.com/ratings/v1/industries/Technology",
+   "id": 9
+  },
+  {
+   "name": "Telecommunications",
+   "slug": "telecommunications",
+   "rating": 670,
+   "href": "https://api.bitsighttech.com/ratings/v1/industries/Telecommunications",
+   "id": 24
+  },
+  {
+   "name": "Tourism/Hospitality",
+   "slug": "tourismhospitality",
+   "rating": 700,
+   "href": "https://api.bitsighttech.com/ratings/v1/industries/Tourism%2FHospitality",
+   "id": 21
+  },
+  {
+   "name": "Transportation",
+   "slug": "transportation",
+   "rating": 700,
+   "href": "https://api.bitsighttech.com/ratings/v1/industries/Transportation",
+   "id": 22
+  }
+ ]
+}

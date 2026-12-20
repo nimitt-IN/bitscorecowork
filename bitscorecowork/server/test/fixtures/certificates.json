@@ -1,0 +1,198 @@
+{
+ "links": {
+  "next": "https://api.bitsighttech.com/ratings/v1/companies/a940bb61-33c4-42c9-9231-c8194c305db3/findings?earliest_cert_expiration_date_gte=2026-12-20&expand=attributed_companies&last_seen_gte=2026-12-10&limit=5&offset=5&risk_vector=ssl_certificates&sort=earliest_cert_expiration_date",
+  "previous": null
+ },
+ "count": 3249,
+ "results": [
+  {
+   "affects_rating": false,
+   "details": {
+    "diligence_annotations": {
+     "sampleName": "203.0.113.202:443",
+     "certchain": [
+      {
+       "dnsName": [
+        "host1.example.com",
+        "www1.example.com",
+        "alt1-0.example.com",
+        "alt1-1.example.com"
+       ],
+       "endDate": "2026-12-20 23:59:59",
+       "issuerName": "C=US,O=Example CA,CN=Example TLS CA 1",
+       "keyAlgorithm": "EC",
+       "keyLength": 256,
+       "serialNumber": "100000000000000007919",
+       "signatureAlgorithm": "SHA384WITHECDSA",
+       "startDate": "2026-06-05 00:00:00",
+       "subjectName": "C=US,ST=Example State,O=Example Org 1\\, Inc.,CN=host1.example.com"
+      }
+     ],
+     "certificate_attribution_reason": "OBSERVED_ASSET"
+    },
+    "grade": "GOOD",
+    "observed_ips": [
+     "[2001:db8::1]:443",
+     "203.0.113.244:443",
+     "203.0.113.102:443"
+    ],
+    "dest_port": 0
+   },
+   "evidence_key": "100000000000000007919",
+   "first_seen": "2026-07-24",
+   "last_seen": "2026-12-13",
+   "severity_category": "minor",
+   "earliest_cert_expiration_date": "2026-12-20"
+  },
+  {
+   "affects_rating": true,
+   "details": {
+    "diligence_annotations": {
+     "sampleName": "203.0.113.231:443",
+     "certchain": [
+      {
+       "dnsName": [
+        "host2.example.com",
+        "www2.example.com"
+       ],
+       "endDate": "2026-12-21 23:59:59",
+       "issuerName": "C=US,O=Example CA,CN=Example TLS CA 1",
+       "keyAlgorithm": "RSA",
+       "keyLength": 2048,
+       "serialNumber": "100000000000000015838",
+       "signatureAlgorithm": "SHA256WITHRSA",
+       "startDate": "2025-12-22 00:00:00",
+       "subjectName": "C=US,ST=Example State,O=Example Org 2\\, Inc.,CN=host2.example.com"
+      }
+     ],
+     "certificate_attribution_reason": "OBSERVED_ASSET"
+    },
+    "grade": "GOOD",
+    "observed_ips": [
+     "[2001:db8::1]:443",
+     "203.0.113.125:443",
+     "203.0.113.225:443"
+    ],
+    "dest_port": 0
+   },
+   "evidence_key": "100000000000000015838",
+   "first_seen": "2026-01-28",
+   "last_seen": "2026-12-18",
+   "severity_category": "minor",
+   "earliest_cert_expiration_date": "2026-12-21"
+  },
+  {
+   "affects_rating": false,
+   "details": {
+    "diligence_annotations": {
+     "sampleName": "203.0.113.186:443",
+     "certchain": [
+      {
+       "dnsName": [
+        "host3.example.com",
+        "www3.example.com"
+       ],
+       "endDate": "2026-12-22 23:59:59",
+       "issuerName": "C=US,O=Example CA,CN=Example TLS CA 1",
+       "keyAlgorithm": "EC",
+       "keyLength": 256,
+       "serialNumber": "100000000000000023757",
+       "signatureAlgorithm": "SHA384WITHECDSA",
+       "startDate": "2025-12-23 00:00:00",
+       "subjectName": "C=US,ST=Example State,O=Example Org 3\\, Inc.,CN=host3.example.com"
+      }
+     ],
+     "certificate_attribution_reason": "OBSERVED_ASSET"
+    },
+    "grade": "GOOD",
+    "observed_ips": [
+     "203.0.113.5:443",
+     "203.0.113.237:443",
+     "203.0.113.207:443"
+    ],
+    "dest_port": 0
+   },
+   "evidence_key": "100000000000000023757",
+   "first_seen": "2026-06-26",
+   "last_seen": "2026-12-11",
+   "severity_category": "minor",
+   "earliest_cert_expiration_date": "2026-12-22"
+  },
+  {
+   "affects_rating": true,
+   "details": {
+    "diligence_annotations": {
+     "sampleName": "203.0.113.147:443",
+     "certchain": [
+      {
+       "dnsName": [
+        "host4.example.com",
+        "www4.example.com",
+        "alt4-0.example.com",
+        "alt4-1.example.com"
+       ],
+       "endDate": "2026-12-22 23:59:59",
+       "issuerName": "C=US,O=Example CA,CN=Example TLS CA 1",
+       "keyAlgorithm": "RSA",
+       "keyLength": 2048,
+       "serialNumber": "100000000000000031676",
+       "signatureAlgorithm": "SHA256WITHRSA",
+       "startDate": "2025-12-23 00:00:00",
+       "subjectName": "C=US,ST=Example State,O=Example Org 4\\, Inc.,CN=host4.example.com"
+      }
+     ],
+     "certificate_attribution_reason": "OBSERVED_ASSET"
+    },
+    "grade": "GOOD",
+    "observed_ips": [
+     "203.0.113.32:443",
+     "203.0.113.80:443",
+     "203.0.113.177:443"
+    ],
+    "dest_port": 0
+   },
+   "evidence_key": "100000000000000031676",
+   "first_seen": "2026-08-25",
+   "last_seen": "2026-12-14",
+   "severity_category": "minor",
+   "earliest_cert_expiration_date": "2026-12-22"
+  },
+  {
+   "affects_rating": true,
+   "details": {
+    "diligence_annotations": {
+     "sampleName": "203.0.113.119:443",
+     "certchain": [
+      {
+       "dnsName": [
+        "host5.example.com",
+        "www5.example.com"
+       ],
+       "endDate": "2026-12-22 23:59:59",
+       "issuerName": "C=US,O=Example CA,CN=Example TLS CA 1",
+       "keyAlgorithm": "EC",
+       "keyLength": 256,
+       "serialNumber": "100000000000000039595",
+       "signatureAlgorithm": "SHA384WITHECDSA",
+       "startDate": "2025-12-21 00:00:00",
+       "subjectName": "C=US,ST=Example State,O=Example Org 5\\, Inc.,CN=host5.example.com"
+      }
+     ],
+     "certificate_attribution_reason": "OBSERVED_ASSET"
+    },
+    "grade": "GOOD",
+    "observed_ips": [
+     "203.0.113.6:443",
+     "203.0.113.3:443",
+     "203.0.113.53:443"
+    ],
+    "dest_port": 0
+   },
+   "evidence_key": "100000000000000039595",
+   "first_seen": "2026-02-21",
+   "last_seen": "2026-12-14",
+   "severity_category": "minor",
+   "earliest_cert_expiration_date": "2026-12-22"
+  }
+ ]
+}

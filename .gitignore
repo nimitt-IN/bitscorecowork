@@ -1,0 +1,9 @@
+# Build output: the bundle is attached to a GitHub release, never committed.
+dist/
+*.plugin
+
+# Local
+.DS_Store
+node_modules/
+SERVER_NOTES.md
+evals/

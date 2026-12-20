@@ -1,0 +1,57 @@
+{
+ "text": "**Non-Banking Financial Company**, listed, handles personal data: 5 instruments:\n- **CERT-In Directions, 2022** (No. 20(3)/2022-CERT-In): The CERT-In Directions bind service providers, intermediaries, data centres, body corporates and Government organisations, which reaches almost every Indian entity operating IT systems. Caution: A sectoral filing never discharges the CERT-In obligation. They are separate filings on separate channels.\n- **Non-Banking Financial Companies** (RBI/DoS/2026-27/461): One of the seven Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions issued on 31 July 2026. This is the one for a non-banking financial company. Caution: The chapters are graded. A Base Layer NBFC below ₹500 crore sits under Chapter III, which carries no six-hour DAKSH reporting clause, but CERT-In’s six hours still binds it.\n- **RBI NBFC outsourcing Directions, 2025** (RBI/DOR/2025-26/363): Vendor and outsourcing governance sits in its own instrument, one of nine issued on 28 November 2025, one per entity class. The 2026 cyber Directions expressly preserve it instead of absorbing it. Caution: Obligations scale by layer: Base Layer NBFCs follow the general outsourcing provisions only; Middle Layer and above pick up the IT-specific ones.\n- **SEBI LODR**: Listed entities owe market disclosure regardless of sector. A listed manufacturer with no financial-sector regulator still owes this one. Caution: A cyber incident reaches Reg. 30 through the materiality test, not by being listed in Schedule III, and Reg. 27(2)(ba) requires disclosure in the quarterly governance report with no materiality test at all.\n- **DPDP Rules, 2025** (G.S.R. 846(E)): A Data Fiduciary is anyone determining the purpose and means of processing digital personal data, which is orthogonal to sector and can bind alongside any of the above. Caution: Phased. The breach-intimation duty in Rule 7, and section 8 of the Act, commence on 13 May 2027. Plan against them, but there is no DPDP breach clock running today. Next: 2027-05-13, Full compliance with the Rules.\n\nSource: BitScore Cybertech LLP, read at source (verified 2026-11-16). Indicative, not legal advice. More: https://www.bitscore.in/tools/which-regulation-applies",
+ "data": {
+  "entity_class": "Non-Banking Financial Company",
+  "gap": null,
+  "instruments": [
+   {
+    "id": "cert-in-2022",
+    "name": "CERT-In Directions, 2022",
+    "ref": "No. 20(3)/2022-CERT-In",
+    "because": "The CERT-In Directions bind service providers, intermediaries, data centres, body corporates and Government organisations, which reaches almost every Indian entity operating IT systems.",
+    "caution": "A sectoral filing never discharges the CERT-In obligation. They are separate filings on separate channels.",
+    "next_deadline": null,
+    "source_url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf"
+   },
+   {
+    "id": "rbi-cyber-2026-nbfc",
+    "name": "Non-Banking Financial Companies",
+    "ref": "RBI/DoS/2026-27/461",
+    "because": "One of the seven Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions issued on 31 July 2026. This is the one for a non-banking financial company.",
+    "caution": "The chapters are graded. A Base Layer NBFC below ₹500 crore sits under Chapter III, which carries no six-hour DAKSH reporting clause, but CERT-In’s six hours still binds it.",
+    "next_deadline": null,
+    "source_url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13592"
+   },
+   {
+    "id": "rbi-outsourcing-nbfc-2025",
+    "name": "RBI NBFC outsourcing Directions, 2025",
+    "ref": "RBI/DOR/2025-26/363",
+    "because": "Vendor and outsourcing governance sits in its own instrument, one of nine issued on 28 November 2025, one per entity class. The 2026 cyber Directions expressly preserve it instead of absorbing it.",
+    "caution": "Obligations scale by layer: Base Layer NBFCs follow the general outsourcing provisions only; Middle Layer and above pick up the IT-specific ones.",
+    "next_deadline": null,
+    "source_url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12941"
+   },
+   {
+    "id": "sebi-lodr-2015",
+    "name": "SEBI LODR",
+    "ref": null,
+    "because": "Listed entities owe market disclosure regardless of sector. A listed manufacturer with no financial-sector regulator still owes this one.",
+    "caution": "A cyber incident reaches Reg. 30 through the materiality test, not by being listed in Schedule III, and Reg. 27(2)(ba) requires disclosure in the quarterly governance report with no materiality test at all.",
+    "next_deadline": null,
+    "source_url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792664915776.pdf"
+   },
+   {
+    "id": "dpdp-rules-2025",
+    "name": "DPDP Rules, 2025",
+    "ref": "G.S.R. 846(E)",
+    "because": "A Data Fiduciary is anyone determining the purpose and means of processing digital personal data, which is orthogonal to sector and can bind alongside any of the above.",
+    "caution": "Phased. The breach-intimation duty in Rule 7, and section 8 of the Act, commence on 13 May 2027. Plan against them, but there is no DPDP breach clock running today.",
+    "next_deadline": {
+     "label": "Full compliance with the Rules.",
+     "date": "2027-05-13"
+    },
+    "source_url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+   }
+  ]
+ }
+}

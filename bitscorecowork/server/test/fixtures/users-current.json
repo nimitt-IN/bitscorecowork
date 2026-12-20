@@ -1,0 +1,17 @@
+{
+ "customer": {
+  "type": "Enterprise",
+  "guid": "c397d775-7b31-46b0-8364-0b93b8514ebd",
+  "name": "Example Customer Account",
+  "my_company_guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+  "my_company_subsidiaries": [
+   "e76e5c69-86ce-465d-9973-e432a0e0e0a6",
+   "7d2f347c-f32b-4406-b66a-c59904835c4f",
+   "4d90fa70-fa41-4814-8b20-c46f24b0ef7b"
+  ],
+  "sales_manager": {
+   "name": "A Person",
+   "email": "person@example.com"
+  }
+ }
+}

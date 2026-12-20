@@ -1,156 +1,215 @@
 ---
 name: quantify
 description: >
-  Translate Bitsight posture into an indicative financial exposure estimate — a
-  transparent, assumption-driven range in the user's currency, with every input
-  shown. Use when the user asks "what's this worth in rupees", "quantify our
-  cyber risk", "financial exposure from our security posture", "build the
-  business case for security spend", or wants a rating expressed as money for a
-  board, budget or insurance conversation.
-model: opus
-effort: high
+  Turns Bitsight posture plus figures the user supplies into an indicative
+  financial exposure estimate: three scenarios, each a range in the user's
+  currency, with every input, assumption and sensitivity shown, and any regulatory
+  cost checked for whether the provision is in force today. Use for "quantify our
+  cyber risk", "what is this worth in money", "financial exposure from our
+  security posture", "business case for security spend". It is a transparent
+  model, not Bitsight Financial Quantification. Not for a cyber insurance proposal
+  form or renewal: use `underwriter-view`. Not for a funded fix plan: use
+  `remediation-roadmap`. Not for board slides: use `boardpack`.
 metadata:
-  version: "0.9.0"
+  version: "1.0.0"
 ---
 
-# quantify — indicative financial exposure from Bitsight posture
+# quantify: an indicative financial exposure estimate from Bitsight posture
 
-Boards fund money, not scores. This skill turns Bitsight posture into a **defensible, fully
-transparent estimate of financial exposure** — a range, with every assumption on the page.
+Boards fund money, not scores. This skill produces a defensible, fully transparent estimate of
+financial exposure: ranges, never a point forecast, with every assumption on the page so a reader
+can change one input and see what moves.
 
-**Before anything else, read and apply [`../../reference/bitscore-global-rules.md`](../../reference/bitscore-global-rules.md)**
-(authentication-first, never persist the token, the 250–900 tier/color bands, the shared error
-handling, no discrimination, India context). Section 10 (**modelled estimates**) is the governing
-rule for this entire skill.
+## Before you start
 
-## Disclose this before you produce anything
+Paths in this skill are relative to this skill's folder, the base directory shown when the skill
+loads: open them with the file-reading tool. Read `../../reference/core-rules.md`. Then call `bitsight_auth_status`; if it is not
+authenticated, follow `../../reference/rules/authentication.md`. If the `bitsight_*`
+tools are not available but Bitsight's own MCP connector is (a tool named like `invoke_query_api`),
+follow `../../reference/rules/transport.md`.
 
-**This is not Bitsight Financial Quantification.** Bitsight sells a Financial Quantification (FQ)
-product that models loss exposure using its own historical cyber-loss dataset and Monte Carlo
-simulation. **This skill has no access to it** — the plugin wraps the Security Ratings API, and FQ
-output is not available through it.
+Also read `../../reference/rules/deliverables.md`, which governs this whole skill
+(modelled estimates, forward-looking statements, what may be attributed to Bitsight).
 
-So say this to the user, up front, before collecting inputs:
+**Say this before collecting inputs:**
 
-> This produces an **indicative estimate** built from your Bitsight posture plus figures you supply.
-> It is **not** Bitsight's Financial Quantification output. If your organization licenses FQ, the
-> authoritative number is in the Bitsight platform and you should use that one — particularly for
-> anything going to an insurer or a regulator. What this gives you is a transparent, arguable
+> This produces an **indicative estimate** built from your Bitsight posture plus figures you
+> supply. It is **not** Bitsight's Financial Quantification output, which this plugin cannot
+> access. If your organisation licenses that product, its number is the authoritative one,
+> particularly for an insurer or a regulator. What this gives you is a transparent, arguable
 > estimate where every assumption is visible and adjustable.
 
-Never label the output as a Bitsight figure, never call it FQ, and never let it be presented as
-vendor-produced. If the user says they do license FQ, point them there first and ask whether they
+If the user says they license Financial Quantification, point them there first and ask whether they
 still want the indicative version.
 
-## Workflow
+## What you need from the user
 
-1. **Ensure a Bitsight API token is set (prompt every session).** Call `bitsight_auth_status`; if
-   not authenticated, ask the user to paste their Bitsight API token and call `bitsight_set_token`
-   (never echo it back). Proceed only once a token is set. (See global rules §1.)
+The posture is pulled, not asked for ("our company" is `bitsight_whoami`, never a GUID). The
+firmographics drive the answer far more than the rating does, and **they are asked for, never
+assumed**. Pull the posture first (step 1), then ask once, in one message:
 
-2. **Make the disclosure above.** Then confirm the user wants to continue.
+> To build the estimate I need, in your reporting currency (say which): annual revenue; the number
+> and kind of sensitive records you hold (personal, payment card, health); the cost of a day of
+> downtime in your most critical process, if known; your cyber insurance limit and retention, if
+> any; your sector, the markets you operate in and your regulator(s).
 
-3. **Pull the posture.**
-   - `bitsight_get_company_details` with `include_industry_comparison: true` — rating, band, trend,
-     per-vector grades, industry percentile.
-   - `bitsight_get_findings_summary` — open findings by vector and severity. Use its categorical
-     counts as the model input; if you need the underlying findings, pull them with
-     `min_severity: "material"` (material and above) per global rules §3a.
-   - `bitsight_get_industry_benchmark` — where the sector sits, so relative posture is grounded.
-   - `bitsight_get_alerts` over the last 12 months — a deteriorating trend is itself an input.
+If the user cannot supply one, say what substitute is used, where it comes from, and that it is an
+assumption; or leave that line out and say the scenario is incomplete. Never quietly invent a
+figure, and never default the currency.
 
-4. **Collect the firmographics from the user.** These drive the answer far more than the rating
-   does, so gather them explicitly and never guess:
-   - **Annual revenue** and reporting currency (default ₹ / INR unless told otherwise).
-   - **Sector**, and whether it's regulated (BFSI, insurance, healthcare).
-   - **Volume and type of sensitive records** held — personal data of data principals, cardholder
-     data, health records.
-   - **Existing cyber insurance** — cover limit, retention/deductible.
-   - **Material dependency** — the cost of a day of downtime in the critical process, if known.
+## Steps
 
-   If the user can't supply one of these, say what you're substituting and where the substitute came
-   from. Never quietly invent a figure.
+1. **Pull the posture** (`company_guid` from `bitsight_whoami`; say which company it resolved to).
+   - `bitsight_get_company_details` with `include_industry_comparison: true`: `current_rating`,
+     `rating_date`, `rating_band`, `rating_change`, `industry_percentile`, `rating_details`.
+   - `bitsight_get_findings_summary`: open findings by vector and by severity. Its counts are the
+     model input; do not derive your own.
+   - `bitsight_get_industry_benchmark` with the company's `industry_slug`: the sector's `current`
+     rating and `company_distribution`.
+   - `bitsight_get_rating_change_insights` with `changes: "drops"` and `start` twelve months back:
+     a deteriorating trend is itself an input. Follow `next_offset` or state the sample.
 
-5. **Build the estimate.** Three scenarios, never a single number:
-   - **Typical** — a contained incident: response and forensics, notification, some downtime.
-   - **Severe** — material breach: extended downtime, regulatory engagement, legal costs, customer
-     remediation, reputational impact.
-   - **Extreme** — tail event: prolonged outage, litigation, contract and customer loss.
+2. **Read `../../reference/rules/rating-scale.md`** for the band-to-band breach
+   multiples and the three facts about the scale. Use the multiples exactly as that file states
+   them, with its caveats on the page:
+   - they are **Bitsight's own published figures**, attributed to Bitsight;
+   - they are **comparative, not absolute**: one band against another, a correlation across rated
+     entities, never a probability for this company. No sentence may begin "there is an X% chance";
+   - the "50% less likely" figure that circulates is not used. If the user brings it, say so and
+     offer the multiples instead;
+   - Advanced is the majority band and a displayed rating is rounded, so no arithmetic is built on
+     a ten-point gap and Advanced is not treated as exceptional.
 
-   For each, show the **components** (incident response, forensics, notification, legal and
-   regulatory, downtime, customer remediation, reputational/churn) as a line-item table with the
-   arithmetic visible. Then apply posture as a **modifier**, not as the base: a Basic-tier rating and
-   a rising finding count push likelihood up; an Advanced rating with a flat trend pushes it down.
-   State the modifier and its basis explicitly.
+3. **Collect the firmographics** with the one question above.
 
-   **Regulatory costs must follow the law as it stands on the date of the estimate.** In India the
-   DPDP Act's breach duties (section 8 and Rule 7) **do not commence until 13 May 2027**, so a DPDP
-   breach-notification duty or penalty is not a cost of an incident today. Model it, if at all, as a
-   separate, labelled line for incidents on or after that date, and never quote a DPDP penalty amount
-   you have not read from the Act in this session. CERT-In's six-hour reporting applies now; see
-   [`../../reference/incident-reporting-map.md`](../../reference/incident-reporting-map.md) for each
-   clock and whether it is live.
+4. **Check every regulatory or penalty input against the register, on today's date.** Tell the user
+   it sends only entity flags to bitscore.in.
+   - `bitscore_find_regulations` with the entity's flags (the same flags `regmap` uses) for the
+     instruments in play and their `status`; `bitscore_incident_deadlines` if a notification cost
+     is modelled (windows only; if a scenario time is passed as `noticed_at`, `occurred_at`,
+     `aware_at` or `decided_at`, send it as ISO 8601 with a UTC offset, for example
+     `2026-12-20T09:40:00+05:30`); `bitscore_get_instrument` for an Indian instrument's dates.
+   - Read only the one regime file under `../../reference/` that the cost line
+     turns on (the region's `index.md` says which).
+   - **State for each regulatory line whether the provision is in force on today's date.** A
+     provision that is not in force is not a cost of an incident today: model it, if at all, as a
+     separate line labelled "for incidents on or after <commencement date>". India's data-protection
+     breach duties are the standing example: check the date in `india/dpdp.md` or the register
+     before writing anything about them, and never apply them to the past or the present.
+   - **Never quote a penalty amount, cap or percentage that was not read from the register or the
+     regime file in this session.** If neither gives one, the line reads "regulatory penalty: not
+     quantified here; ask counsel", and the range excludes it, visibly.
 
-   **Anchor the modifier to the published multiples rather than inventing one** (global rules §3).
-   Bitsight's own comparative figures: Intermediate entities are on average **1.5–2×** more likely to
-   be breached than Advanced; Basic entities **2–3×** more likely than Intermediate; entities rated
-   **400 or below 5×** more likely than those rated 700 or above. Show which one you used and why.
+5. **Build three scenarios**, never one number:
+   - **Typical:** a contained incident (response, forensics, notification, some downtime).
+   - **Severe:** a material breach (extended downtime, regulatory engagement, legal cost, customer
+     remediation, reputational effect).
+   - **Extreme:** a tail event (prolonged outage, litigation, contract and customer loss).
 
-   Three constraints on how they appear in the output, and they are not optional:
-   - **They are comparative, not absolute.** They say a band is more exposed than another band. They
-     do not give this company a probability, and nothing here supports a sentence beginning "there is
-     an X% chance we will be breached".
-   - **Do not use the "50% less likely" figure**, which circulates widely and is not supported by the
-     material usually cited for it. If the user brings it, say so plainly and offer these instead.
-   - **Remember what Advanced means.** About 60% of rated entities are Advanced and the mean rating is
-     720, so "we are Advanced" is the majority position, not an outlier one. An estimate that treats
-     it as exceptional overstates the comfort.
+   For each, a line-item table (incident response, forensics, notification, legal and regulatory,
+   downtime, customer remediation, churn) with a **low and high value per line**, the arithmetic
+   visible, and the source of every number: a Bitsight data point with its evidence ref, a figure
+   "supplied by the user", or a stated assumption. Every unit cost (per record, per day, per
+   hour, a legal or forensic fee) carries its basis in the same row: "supplied by the user", a
+   source cited from a reference file, or "placeholder, no basis: replace". Never an unlabelled
+   default. Then show insurance: retention and limit against
+   each range.
 
-   **Show the working.** Every number must trace to either a Bitsight data point, a figure the user
-   supplied, or a stated assumption. A reader must be able to change one input and see what moves.
+6. **Apply posture as a modifier of relative likelihood, not as the base.** State which of the
+   published multiples was used and why (the company's band against the comparison band), as a
+   range. A Basic rating or a rising count of material findings pushes relative likelihood up; an
+   Advanced rating with a flat trend pushes it down. Say plainly that posture correlates with
+   breach likelihood and does not determine it. No rating-point forecasts, and no promise that a
+   remediation moves the estimate by a stated amount.
 
-6. **Add a sensitivity section.** Rank the inputs by how much they move the answer — usually record
-   volume and downtime cost dominate, and the rating itself matters less than executives expect. Say
-   that plainly; it's the most useful thing in the output and it keeps the estimate honest about
-   what it does and doesn't know.
+7. **Add the sensitivity section.** Rank the inputs by how much they move the answer. Record volume
+   and downtime cost usually dominate, and the rating matters less than executives expect: say so.
 
-7. **Write the assumptions and limitations section — mandatory, and not in a footnote.**
-   - This is an indicative estimate, not an actuarial calculation, not Bitsight FQ, and not a basis
-     for setting insurance limits on its own.
-   - Bitsight measures externally observable signals; it does not see internal controls, and posture
-     correlates with breach likelihood but does not determine it.
-   - Every user-supplied figure is listed, with a note that the output is only as good as its inputs.
-   - Loss figures are scenario constructions, not predictions, and no confidence interval is claimed.
+8. **Write assumptions and limitations in the body, not a footnote** (see Output).
 
-8. **Offer the output format:** `.xlsx` via the `xlsx` skill when the user will want to adjust inputs
-   themselves (usually the right answer — this output is meant to be argued with), `.docx` or slides
-   via `boardpack` for a leadership audience, Markdown for review.
+9. **Verify, then deliver.** Read `../../reference/rules/evidence.md` and follow section 3 in its
+   order: call `bitscore_evidence_ledger` and build the "Evidence and coverage" appendix from it,
+   not from memory; write the reply in its final delivery form (the brief form if that is what will
+   be sent); then check it. If an `evidence-verifier` agent is available in this session, the pass
+   MUST be done by it, in the foreground: give it exactly that text, word for word and whole, the
+   tool name and arguments behind each ref, and how you worked out each number you computed, never
+   retyped results or a retyped ledger. After the pass change only three things: apply its listed
+   corrections in its words, delete what it flagged, and fill the integers N and M. No new sentence
+   (no added opening line or summary), no rewording of a sentence it did not flag, no re-ordering;
+   anything else changed means the whole text goes back to it once, as a new foreground call. Never
+   end the turn or send an interim message while a pass is pending: do the pass, then answer once.
+   Inline checking is allowed only when no such agent exists. Put any closing offer or question
+   above the appendix: the appendix comes last, and its last line is exactly one of "Verified
+   against tool results: yes, by evidence-verifier (N claims checked, M results re-pulled)",
+   "Verified against tool results: yes, inline (no verifier available)" or "Verified against tool
+   results: no: <reason>" ("no" only for a gap left in the delivered text, not because corrections
+   were applied). Every reply that reports a tool result carries this appendix, a first-stage,
+   partial or degraded answer included: if the data looks unreliable, say so in the appendix, never
+   skip it. User figures are labelled "supplied by the user", not verified.
 
-9. **Offer next steps:** `remediation-roadmap` to turn the exposure into a funded work plan (the
-   natural follow-on — this skill sizes the problem, that one sequences the fix), or `boardpack` to
-   put it in front of leadership.
+10. **Deliver.** This output is meant to be argued with: a spreadsheet with the inputs as editable
+    cells is the best form if a spreadsheet skill is available and the user wants a file. Otherwise
+    deliver in chat as Markdown with the input table first. Then offer `remediation-roadmap` (this
+    sizes the problem, that sequences the fix), `underwriter-view` (a renewal) or `boardpack`.
+
+## Output
+
+```
+# Indicative financial exposure: <organisation>, <date>
+MODELLED ESTIMATE. Not Bitsight Financial Quantification. Not a Bitsight figure.
+
+## 1. Inputs
+| Input | Value | Source: Bitsight [E#] / supplied by the user / assumption (basis) |
+
+## 2. Scenarios (ranges, <currency>)
+| Component | Typical low to high | Severe low to high | Extreme low to high | Basis |
+Totals as ranges, rounded to a sensible order of magnitude. Against insurance: retention, limit.
+
+## 3. Posture modifier
+Band <band> (rating <n> on <date>) against <comparison band>: Bitsight's published multiple of
+<range>, comparative and a correlation, not a probability for this organisation.
+
+## 4. Regulatory lines
+| Instrument (reference) | In force today? | Treatment in the model | Source and verified date |
+
+## 5. Sensitivity: which inputs move the answer most
+## 6. Assumptions and limitations
+Indicative, not actuarial; scenario constructions, not predictions; no confidence interval
+claimed; external signals only; only as good as the inputs listed; not a basis on its own for
+setting insurance limits.
+## 7. Evidence and coverage
+(from bitscore_evidence_ledger, as rules/evidence.md sets out; ends with the verification line)
+```
 
 ## Guardrails
 
-- **Never present a single point number** without its range and its assumptions. If the user asks
-  for "just the number", give the range and say why a point estimate would be misleading.
-- **Never call this a Bitsight figure**, never imply Bitsight produced or endorsed it, and never
-  use "Financial Quantification" or "FQ" as a label for this output.
-- **This is not investment, insurance, or actuarial advice.** For insurance limits, coverage
-  decisions or capital allocation, the user needs their broker, actuary or insurer — say so where
-  the conversation heads that way.
-- **No false precision.** Round to a sensible order of magnitude; "₹4–11 crore" is honest, "₹7.34
-  crore" from these inputs is not.
-- Don't quantify a **third party's** exposure and present it as theirs — you don't have their
-  firmographics. Quantify the user's exposure *through* that vendor instead, using the user's own
-  figures, and label it that way.
-- Never fabricate an industry loss statistic or breach-cost benchmark to anchor a scenario. If you
-  cite a published figure, name the source and its year; if you have none, build from the user's own
-  numbers and say that's what you did.
+- **Never a single point number.** If asked for "just the number", still give the three scenario
+  ranges (one line each will do), say why a point estimate would mislead, and do not offer to
+  produce a single figure later.
+- **Never a Bitsight figure.** Never imply Bitsight produced or endorsed it, and never label it
+  "Financial Quantification" or "FQ".
+- **No false precision.** Round: a range such as "4 to 11 million" is honest; "7.34 million" from
+  these inputs is not.
+- **Not investment, insurance or actuarial advice.** For limits, cover or capital decisions the
+  user needs their broker, actuary or insurer: say so where the conversation heads that way.
+- **Never fabricate a loss statistic or breach-cost benchmark.** A published figure is cited with
+  its source and year, supplied or confirmed by the user; with none, build from the user's own
+  numbers and say so.
+- **A third party's exposure is not quantified as theirs:** the user's exposure through that vendor,
+  on the user's own figures, labelled that way.
+- **Law as it stands today.** No provision is modelled as live before its commencement date, and
+  no penalty figure comes from memory.
 
-## Error handling
+## If something is missing
 
-Follow the shared table in the global rules: 401 → re-prompt and stop; **403 → the token is valid but the endpoint isn't in this subscription: carry on without it and name the gap** (never re-prompt for a token); 404 → re-confirm the
-GUID; 429 → the server has already retried with backoff; name the data that is missing rather than truncating silently; empty result → say the posture data wasn't available and either
-proceed on user-supplied inputs alone (labelled as such) or stop — never invent posture data to
-complete a model.
+- **403 on a Bitsight call:** the token is valid and that source is not in the subscription. Carry
+  on without that input and list it under limitations.
+- **No posture data** (`rating_details` null, empty results, no token): say so, then either build
+  on the user's figures alone with no posture modifier, labelled as such, or stop. Never invent
+  posture data to complete a model.
+- **Capped pulls** (`next_offset` not null, `truncated: true`): state the sample; do not present a
+  count as a total.
+- **Register unreachable:** use the bundled regime file for in-force status, say so, and give the
+  file's verified date.
+- **A firmographic the user cannot give:** a labelled assumption, or the line is left out and the
+  scenario marked incomplete.

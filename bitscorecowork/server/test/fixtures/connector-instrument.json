@@ -1,0 +1,25 @@
+{
+ "text": "**Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities**\nIssuer: SEBI · Framework · SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113\nIssued: 2024-08-20 · Status: in-force\nBinds: SEBI Regulated Entities across the securities market, graded as Market Infrastructure Institutions, Qualified REs, Mid-size REs, Small-size REs and Self-certification REs.\nDeadlines:\n- 2025-08-31: Compliance deadline as twice extended, for every RE except MIIs, KRAs and QRTAs.\nWhat it says: SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113 is the Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities, issued on 20 August 2024. It grades regulated entities as Market Infrastructure Institutions, Qualified REs, Mid-size REs, Small-size REs and Self-certification REs, and the compliance deadline reached 31 August 2025 through two separate extensions that both carved out MIIs, KRAs and QRTAs. Five later circulars have amended it, and the categorisation thresholds are in one of those, not in this one.\nRegulator’s text: https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html\n\nSource: BitScore Cybertech LLP, read at source (verified 2026-11-16). Indicative, not legal advice. More: https://www.bitscore.in/instruments/sebi-cscrf",
+ "data": {
+  "id": "sebi-cscrf",
+  "name": "Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities",
+  "short_name": "SEBI CSCRF",
+  "issuer": "SEBI",
+  "instrument_type": "Framework",
+  "ref": "SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113",
+  "issued": "2024-08-20",
+  "status": "in-force",
+  "binds": "SEBI Regulated Entities across the securities market, graded as Market Infrastructure Institutions, Qualified REs, Mid-size REs, Small-size REs and Self-certification REs.",
+  "deadlines": [
+   {
+    "label": "Compliance deadline as twice extended, for every RE except MIIs, KRAs and QRTAs.",
+    "date": "2025-08-31",
+    "kind": "compliance"
+   }
+  ],
+  "source_url": "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html",
+  "bitscore_page": "https://www.bitscore.in/instruments/sebi-cscrf",
+  "verified_on": "2026-11-16",
+  "key_answer": "SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113 is the Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities, issued on 20 August 2024. It grades regulated entities as Market Infrastructure Institutions, Qualified REs, Mid-size REs, Small-size REs and Self-certification REs, and the compliance deadline reached 31 August 2025 through two separate extensions that both carved out MIIs, KRAs and QRTAs. Five later circulars have amended it, and the categorisation thresholds are in one of those, not in this one."
+ }
+}

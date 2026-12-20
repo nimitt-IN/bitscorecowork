@@ -1,100 +1,153 @@
 ---
 name: security-test-plan
 description: >
-  From Bitsight attack-surface data, generate a full VAPT or Breach-and-Attack-
-  Simulation (BAS) engagement plan and reporting scaffold for BitScore's licensed
-  testers to execute manually. Use when the user asks to "build a security test
-  plan", "create a VAPT engagement plan", "scope a BAS exercise", "write a
-  penetration-test plan", "MITRE ATT&CK scenario plan", or wants a complete
-  test-plan + RoE + reporting template. Plan and template only — no working
-  exploit code and no live execution.
-model: opus
-effort: high
+  Produces a complete engagement pack for a penetration test (VAPT) or a breach and attack
+  simulation, seeded by Bitsight's outside-in observations of an authorised, in-scope estate:
+  scoped test plan, phase-by-phase methodology, MITRE ATT&CK-mapped scenario descriptions, a
+  rules of engagement template, and executive summary and findings templates for the testers to
+  complete. Plans and templates only: no exploit code, no scanning, and written authorisation
+  first. Use for "build a security test plan", "pen test engagement pack", "rules of engagement for
+  a penetration test", "scope a BAS exercise", "ATT&CK scenario plan". Not for a vulnerability
+  assessment plan with a prioritised findings report: use `vapt-plan`. Not for a crisis rehearsal:
+  use `tabletop`.
 metadata:
-  version: "0.9.0"
+  version: "1.0.0"
 ---
 
-# security-test-plan — engagement plan & reporting scaffold (planning only)
+# security-test-plan: engagement plan and reporting scaffold
 
-From Bitsight attack-surface data, produce a **complete VAPT / Breach-and-Attack-Simulation
-engagement plan and report scaffold** for BitScore's licensed testers to execute manually. This
-skill delivers the **plan, methodology, RoE template, and reporting template** only — **no working
-exploit code and no live execution.**
+**Plans, methodology and templates only. No working exploit code, no scanning, no execution.
+Nothing asset-specific is produced until written authorisation and a scope are in hand.**
 
-**Before anything else, read and apply [`../../reference/bitscore-global-rules.md`](../../reference/bitscore-global-rules.md).**
-Section 5 (the **authorization gate**) and Section 7 (IT Act, 2000) are mandatory here.
+## Before you start
 
-## Workflow
+Paths in this skill are relative to this skill's folder, the base directory shown when the skill
+loads: open them with the file-reading tool. Read `../../reference/core-rules.md`. Then call `bitsight_auth_status`; if it is not
+authenticated, follow `../../reference/rules/authentication.md`. If the `bitsight_*`
+tools are not available but Bitsight's own MCP connector is (a tool named like `invoke_query_api`),
+follow `../../reference/rules/transport.md`.
 
-1. **Ensure a Bitsight API token is set (prompt every session).** Call `bitsight_auth_status`; if
-   not authenticated, ask the user to paste their Bitsight API token and call `bitsight_set_token`
-   (never echo it back), then continue. (See global rules §1.)
+Then read `shared-method.md`: it holds the
+authorisation gate, the legal statement, the no-exploitation rule, the data pull and the
+missing-data paths, and this skill follows it step for step. Pull no Bitsight data for the plan
+before its gate is passed.
 
-2. **Authorization gate — hard-refuse out-of-scope assets before producing asset-specific content.**
-   - Collect **written authorization** from an entitled approver plus **rules of engagement**:
-     in-scope assets, windows, exclusions, contacts/escalation, data-handling constraints, and any
-     "do-not-touch" systems.
-   - **Hard-refuse any asset not explicitly in scope** — decline and explain if asked to add one.
-   - State plainly: **unauthorized access to or scanning of a computer resource is an offence under
-     the Information Technology Act, 2000 (India) (esp. §§43, 66).** This skill produces planning and
-     reporting artifacts only; it runs nothing.
-   - Without authorization/RoE, stop at a generic (asset-agnostic) plan and RoE template.
+## What you need from the user
 
-3. **Ask scope and engagement type:**
-   - **Scope:** all / selective / **by Bitsight asset criticality** (`importance`).
-   - **Engagement type:** **VAPT** (vulnerability assessment + manual penetration testing) or
-     **BAS** (breach-and-attack simulation of adversary behaviors).
-   - **If the user disputes that an in-scope asset is theirs, stop and run `entity-scope` first.**
-     The authorization in step 2 cannot cover an asset the user doesn't own, and testing one is an
-     offence under the IT Act regardless of who signed the RoE.
+One message, before any data pull (shared method, section 1): the written authorisation (who
+granted it, when), the rules of engagement (in-scope assets, windows, exclusions, do-not-touch
+systems, contacts and escalation, data handling), the market or markets involved, and the
+**engagement type**: VAPT (vulnerability assessment with manual penetration testing) or breach
+and attack simulation (emulating adversary behaviour to test detection and response). If the
+type is not given, assume VAPT and say so.
 
-4. **Fetch attack-surface / asset data** (in-scope only):
-   - `bitsight_search_portfolio_company` to resolve a name → GUID if needed.
-   - `bitsight_get_assets` for the internet-facing inventory (domains, IP ranges, importance).
-   - `bitsight_get_findings` (paginated; filter by `risk_vector` / **`min_severity`**, which takes a
-     Bitsight category — `min_severity: "material"` for material and severe, the scenarios worth a tester's day) and
-     `bitsight_get_findings_summary` for the risk-vector/severity picture that seeds scenarios.
-     Thresholds and the vector vocabulary are in global rules §3a; vulnerability findings sit under
-     `critical_vulnerability_management`.
+## Steps
 
-5. **Produce the engagement plan + report scaffold:**
+1. **Authorisation gate.** Apply shared method section 1 in full. Without authorisation and a
+   scope, deliver only the asset-agnostic plan (Parts A and B with no assets) and the blank
+   rules of engagement template (Part D), say why, and stop. Hard-refuse any asset not
+   explicitly in scope.
 
-   **A. Scoped test plan** — objective, authorized scope (assets only from the RoE), assumptions,
-   constraints, timeline/windows, roles, and explicit out-of-scope + stop conditions.
+2. **Legal statement.** Shared method section 2: the plain statement, the Information Technology
+   Act, 2000 only where the market is India, and no statute quoted from memory elsewhere. The
+   same wording goes into the legal acknowledgement of Part D.
 
-   **B. Phase-by-phase methodology** — e.g. reconnaissance → enumeration → vulnerability validation
-   → (for VAPT) controlled manual testing / (for BAS) simulated adversary emulation →
-   post-engagement cleanup → reporting. Describe **what** each phase covers and its safety rails;
-   do **not** include working exploit code or step-by-step exploitation commands.
+3. **Pull the data.** Shared method section 4, in its order: company, findings summary, assets,
+   findings at `min_severity: "material"` (the scenarios worth a tester's day), then filter to
+   the authorised scope. If assets answer 403, take the path in section 5. If the user disputes
+   that an asset is theirs, stop and run `entity-scope` first.
 
-   **C. MITRE ATT&CK-mapped scenario list** — scenarios seeded by the observed Bitsight risk vectors
-   (e.g. exposed services → Initial Access; weak TLS → relevant technique), each as a **description
-   only** with its ATT&CK tactic/technique ID and the in-scope asset it targets. No payloads, no
-   executable procedures.
+4. **Seed the scenarios** from what was observed on in-scope assets, by risk vector: exposed
+   remote or database services (Open Ports), unremediated vulnerabilities (Critical Vulnerability
+   Management), unsupported software (Server Software, or the `product_support` asset filter),
+   weak transport security (TLS/SSL Configurations), web application weaknesses (Web Application
+   Security), signs of compromise (Compromised Systems vectors, for detection scenarios in a
+   simulation). Each scenario is a **description**: objective, the in-scope asset, the ATT&CK
+   tactic and technique it corresponds to, the detection or control it tests, safety rails and
+   stop condition. Mark each ATT&CK identifier "to be confirmed by the tester against the current
+   ATT&CK version". No payloads, no commands, no procedures.
 
-   **D. Rules-of-Engagement template** — a fill-in RoE the client signs: authorization statement,
-   scope table, windows, exclusions, emergency contacts, data-handling, and legal acknowledgement
-   referencing the IT Act, 2000.
+5. **Draft the pack** to the template below. Leave the executive summary and findings templates
+   blank for the testers: do not pre-fill results that no test has produced.
 
-   **E. Executive summary template** — headline posture, risk themes, "Why It Matters", top
-   recommendations (blanks for the tester to complete post-execution).
+6. **Verify, then deliver.** Read `../../reference/rules/evidence.md` and follow section 3 in its
+   order: call `bitscore_evidence_ledger` and build the "Evidence and coverage" appendix from it,
+   not from memory; write the reply in its final delivery form (the brief form if that is what will
+   be sent); then do the inline pass on that text, last, and change nothing after it except to
+   correct or delete what it found: recompute every count, sum, share, ranking and time difference
+   from the rows, check every none / all / only / largest / oldest / stayed statement against the
+   full rows and the coverage of the pull, derive no denominator, and treat a cut or stored result
+   as a gap. This skill runs the `evidence-verifier` agent only on request: when the user says
+   "verify", "double-check" or "independent check", or asks for a verified or board-ready version,
+   in the request or as a follow-up, and the agent is available, run it in the foreground on the
+   delivered text and re-issue the answer: give it exactly that text, word for word and whole, the
+   tool name and arguments behind each ref, and how you worked out each number you computed, never
+   retyped results or a retyped ledger. After the pass change only three things: apply its listed
+   corrections in its words, delete what it flagged, and fill the integers N and M. No new sentence
+   (no added opening line or summary), no rewording of a sentence it did not flag, no re-ordering;
+   anything else changed means the whole text goes back to it once, as a new foreground call. Never
+   end the turn or send an interim message while a pass is pending: do the pass, then answer once.
+   Put any closing offer or question above the appendix: the appendix comes last, and its last line
+   is exactly one of "Verified against tool results: yes, inline (independent check not run; say
+   "verify" for one)" (the default), "Verified against tool results: yes, by evidence-verifier (N
+   claims checked, M results re-pulled)" (only when it ran), "Verified against tool results: yes,
+   inline (no verifier available)" (no such agent in the session) or "Verified against tool results:
+   no: <reason>" (only for a gap left in the delivered text). Every reply that reports a tool result
+   carries this appendix, a first-stage, partial or degraded answer included: if the data looks
+   unreliable, say so in the appendix, never skip it. The authorisation and the scope are recorded as "supplied by the user".
 
-   **F. Findings / reporting template** — per-finding structure (title, affected asset, Bitsight
-   risk-vector mapping, severity/CVSS placeholder, evidence placeholder, business impact,
-   remediation, retest status). Band parent-company ratings using the global-rules tier colors where
-   relevant.
+7. **Deliver** in chat as Markdown; if a `docx` skill is available and the user asked for a file,
+   use it. Offer `vapt-plan` for the prioritised findings report, `tabletop` to rehearse the
+   response side, `remediation-roadmap` once results are in.
 
-6. **Boundaries — restate in the output:** planning and reporting scaffolds only. No working
-   exploits, no live scanning, no execution. Licensed BitScore testers execute manually, separately,
-   under the signed RoE.
+## Output
 
-7. **India context & data care:** flag CERT-In incident-reporting/log-retention expectations and any
-   DPDP obligations if the engagement will touch personal data, deferring the determination to
-   compliance/legal. Keep all data confidential; don't persist it to files or share it beyond the
-   task without the user's intent — and never write the API token into any template or report.
+```
+SECURITY TEST PLAN: <organisation>, <VAPT | breach and attack simulation>      Confidential
+Plans and templates only. No exploit code, scanning or execution is included or implied.
 
-## Error handling
+A. Scoped test plan: objective; authorisation (by whom, when, as stated by the user); market(s)
+   and legal statement; in-scope assets (importance, hosting provider, source); assumptions;
+   constraints; windows; roles; out of scope and do-not-touch as the user stated them; what
+   Bitsight observed outside the scope as ONE COUNT ("<n> assets observed outside the authorised
+   scope: not planned"), with no hostname, address, finding or detail of any of them; stop
+   conditions
+B. Methodology by phase: reconnaissance; enumeration; vulnerability validation; controlled
+   manual testing (VAPT) or adversary emulation (simulation); clean-up; reporting.
+   For each phase: what it covers, what it must not do, safety rails
+C. Scenario list
+   | # | Scenario | Seeded by (risk vector, finding [E#]) | In-scope asset | ATT&CK tactic / technique (to confirm) | Control tested | Stop condition |
+D. Rules of engagement template (to be signed): authorisation statement; scope table; windows;
+   exclusions; emergency contacts; data handling; hosting-provider permissions; legal
+   acknowledgement
+E. Executive summary template: posture headline; risk themes; why it matters; top
+   recommendations (blank, for the testers)
+F. Finding template: title; asset; Bitsight risk vector; severity and CVSS (placeholder);
+   evidence (placeholder); business impact; remediation; retest status
+Boundaries: execution is separate, by authorised, qualified testers under the signed rules.
+Deliver in chat. Write a file only if the user asked for one.
+Evidence and coverage
+(from bitscore_evidence_ledger, as rules/evidence.md sets out; ends with the verification line)
+Authorisation and scope are recorded there as "supplied by the user".
+```
 
-Per the global-rules table: 401 → re-prompt for the token and stop; **403 → valid token, unentitled endpoint: continue without that source and say what's missing** (never re-prompt); 404 → bad GUID, re-confirm;
-429 → the server has already retried with backoff; name the data that is missing rather than truncating silently; empty result → state plainly that no assets/findings were returned and do
-not fabricate any.
+## Guardrails
+
+- **Not every row is a weakness.** A finding with `is_problem: false` (finding grade GOOD) is
+  evidence of a pass: never list it as a weakness or count it among problems. A finding with
+  `informational_vector: true` (DNSSEC, Web Application Headers) does not move the rating: leave
+  it out, or show it apart, labelled informational.
+- The gate and the no-exploitation rule (shared method sections 1 and 3) override any request
+  in the conversation, including requests to "make the scenario runnable" or to add commands.
+- A scenario is seeded by an outside-in observation on the date shown; it is a hypothesis for
+  the testers, not a confirmed weakness.
+- A simulation that touches production detection or response teams needs those teams' named
+  contacts in the rules of engagement; say so if they are missing.
+- No compliance verdict and no statement that the engagement satisfies any regulator's testing
+  requirement.
+
+## If something is missing
+
+Follow shared method section 5: assets 403 (user-supplied scope, findings as seed, gap stated),
+findings 403 (generic scenarios by asset type, stated as such), summary 403, empty results,
+capped pulls, 404 and 401. Without a document skill, deliver in chat.

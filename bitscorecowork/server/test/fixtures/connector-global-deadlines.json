@@ -1,0 +1,92 @@
+{
+ "text": "- **NIS2, Article 23** (EU): Early warning of a significant incident, saying whether it is suspected to be malicious or could have a cross-border impact. 24 hours. To National CSIRT or competent authority. (Directive (EU) 2022/2555, Art. 23(4)(a)) Note: NIS2 is a directive. The recipient and the channel come from your Member State’s transposing law.\n- **NIS2, Article 23** (EU): Incident notification: an initial assessment of severity and impact, with indicators of compromise where available. 72 hours. To National CSIRT or competent authority. (Directive (EU) 2022/2555, Art. 23(4)(b))\n- **NIS2, Article 23** (EU): Final report: root cause, mitigation, cross-border impact. One month. To National CSIRT or competent authority. (Directive (EU) 2022/2555, Art. 23(4)(d)) Note: Measured from the 72-hour notification, not from the incident. If the incident is still running, a progress report is due instead, and the final one within a month of handling it.\n- **GDPR, Article 33** (EU): Notify a personal data breach, unless it is unlikely to result in a risk to people’s rights and freedoms. 72 hours. To Competent supervisory authority. (Regulation (EU) 2016/679, Art. 33(1)) Note: “Where feasible”: a late notification must carry the reasons for the delay, and the detail may follow in phases (Art. 33(4)).\n- **GDPR, Article 34** (EU): Tell the people affected. Without undue delay. Only if: Owed where the breach is likely to result in a high risk to them. To Affected data subjects. (Regulation (EU) 2016/679, Art. 34(1))\n\nSource: BitScore Cybertech LLP, read at source (verified 2026-11-16). Indicative, not legal advice. More: https://www.bitscore.in/tools/us-eu-incident-reporting-clock",
+ "data": {
+  "obligations": [
+   {
+    "id": "nis2-early-warning",
+    "jurisdiction": "EU",
+    "instrument": "NIS2, Article 23",
+    "requirement": "Early warning of a significant incident, saying whether it is suspected to be malicious or could have a cross-border impact",
+    "window": "24 hours",
+    "trigger": "awareness",
+    "goes_to": "National CSIRT or competent authority",
+    "channel": null,
+    "source": "Directive (EU) 2022/2555, Art. 23(4)(a)",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+    "owed": true,
+    "condition": null,
+    "not_in_force": null,
+    "correction": "NIS2 is a directive. The recipient and the channel come from your Member State’s transposing law.",
+    "due": null
+   },
+   {
+    "id": "nis2-notification",
+    "jurisdiction": "EU",
+    "instrument": "NIS2, Article 23",
+    "requirement": "Incident notification: an initial assessment of severity and impact, with indicators of compromise where available",
+    "window": "72 hours",
+    "trigger": "awareness",
+    "goes_to": "National CSIRT or competent authority",
+    "channel": null,
+    "source": "Directive (EU) 2022/2555, Art. 23(4)(b)",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+    "owed": true,
+    "condition": null,
+    "not_in_force": null,
+    "correction": null,
+    "due": null
+   },
+   {
+    "id": "nis2-final",
+    "jurisdiction": "EU",
+    "instrument": "NIS2, Article 23",
+    "requirement": "Final report: root cause, mitigation, cross-border impact",
+    "window": "One month",
+    "trigger": "previous-filing",
+    "goes_to": "National CSIRT or competent authority",
+    "channel": null,
+    "source": "Directive (EU) 2022/2555, Art. 23(4)(d)",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+    "owed": true,
+    "condition": null,
+    "not_in_force": null,
+    "correction": "Measured from the 72-hour notification, not from the incident. If the incident is still running, a progress report is due instead, and the final one within a month of handling it.",
+    "due": null
+   },
+   {
+    "id": "gdpr-authority",
+    "jurisdiction": "EU",
+    "instrument": "GDPR, Article 33",
+    "requirement": "Notify a personal data breach, unless it is unlikely to result in a risk to people’s rights and freedoms",
+    "window": "72 hours",
+    "trigger": "awareness",
+    "goes_to": "Competent supervisory authority",
+    "channel": null,
+    "source": "Regulation (EU) 2016/679, Art. 33(1)",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
+    "owed": true,
+    "condition": null,
+    "not_in_force": null,
+    "correction": "“Where feasible”: a late notification must carry the reasons for the delay, and the detail may follow in phases (Art. 33(4)).",
+    "due": null
+   },
+   {
+    "id": "gdpr-individuals",
+    "jurisdiction": "EU",
+    "instrument": "GDPR, Article 34",
+    "requirement": "Tell the people affected",
+    "window": "Without undue delay",
+    "trigger": "awareness",
+    "goes_to": "Affected data subjects",
+    "channel": null,
+    "source": "Regulation (EU) 2016/679, Art. 34(1)",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
+    "owed": false,
+    "condition": "Owed where the breach is likely to result in a high risk to them.",
+    "not_in_force": null,
+    "correction": null,
+    "due": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "text": "Cyber Weather (illustrative).",
+ "data": {
+  "schema_version": "2.0",
+  "name": "BitScore Cyber Weather",
+  "issued_for": "2026-12-19",
+  "data_day": "2026-12-18",
+  "fetched_at": "2026-12-19T01:53:26.610Z",
+  "stale": false,
+  "age_hours": 21.7,
+  "condition": "severe",
+  "condition_label": "Severe",
+  "summary": "Raised to Severe by an advisory, for an event the four instruments cannot measure. On their own they read Storm.",
+  "points": 6,
+  "max_points": 15,
+  "parts": [
+   {
+    "instrument": "lightning",
+    "label": "Exploited flaws, last seven days",
+    "points": 3,
+    "max_points": 3,
+    "value": 37,
+    "unit": "KEV additions",
+    "source": "cisa-kev"
+   },
+   {
+    "instrument": "downpour",
+    "label": "Critical CVEs published",
+    "points": 3,
+    "max_points": 3,
+    "value": 75,
+    "unit": "critical CVEs",
+    "source": "cve-list"
+   },
+   {
+    "instrument": "wind",
+    "label": "Attack traffic against the same weekday",
+    "points": 0,
+    "max_points": 3,
+    "value": -0.0466,
+    "unit": "change against the same weekday’s median",
+    "source": "sans-isc"
+   },
+   {
+    "instrument": "pressure",
+    "label": "SANS ISC Infocon",
+    "points": 0,
+    "max_points": 6,
+    "value": "green",
+    "unit": "Infocon level",
+    "source": "sans-isc"
+   }
+  ],
+  "missing": [],
+  "page_url": "https://www.bitscore.in/cyber-weather?utm_source=cyber-weather-feed&utm_medium=api&utm_campaign=cyber-weather",
+  "attribution": "Cyber Weather by BitScore (www.bitscore.in/cyber-weather)",
+  "disclaimer": "Indicative, not a measure of any organisation’s risk.",
+  "kev_7d": [
+   {
+    "cve": "CVE-2026-146857",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "date_added": "2026-12-18",
+    "ransomware": false,
+    "due_date": "2026-12-21"
+   },
+   {
+    "cve": "CVE-2026-146859",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "date_added": "2026-12-18",
+    "ransomware": false,
+    "due_date": "2026-12-21"
+   }
+  ],
+  "sources": {
+   "bitscore": {
+    "name": "BitScore Cyber Weather",
+    "url": "https://www.bitscore.in/cyber-weather",
+    "licence": "Free to display and store with credit to BitScore Cyber Weather and a link to the page. Derived in part from SANS ISC data (CC BY-NC-SA 4.0).",
+    "licence_url": null,
+    "credit": "Cyber Weather by BitScore (www.bitscore.in/cyber-weather)"
+   },
+   "cisa-kev": {
+    "name": "CISA Known Exploited Vulnerabilities catalogue",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "licence": "Public domain (US Government work)",
+    "licence_url": null,
+    "credit": "CISA"
+   },
+   "cve-list": {
+    "name": "CVE List (CVE Program)",
+    "url": "https://github.com/CVEProject/cvelistV5",
+    "licence": "CVE Program terms of use",
+    "licence_url": "https://www.cve.org/Legal/TermsOfUse",
+    "credit": "CVE Program"
+   }
+  },
+  "field_sources": {
+   "condition": [
+    "bitscore"
+   ],
+   "points": [
+    "bitscore"
+   ],
+   "parts.lightning": [
+    "cisa-kev"
+   ],
+   "parts.downpour": [
+    "cve-list"
+   ]
+  }
+ }
+}

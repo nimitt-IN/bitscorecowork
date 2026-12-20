@@ -1,0 +1,93 @@
+{
+ "guid": "0633d105-6ad4-49d5-8312-0f18e8d8ea67",
+ "source": "Ransomware Leak Site",
+ "date": "2026-11-09T00:00:00Z",
+ "headline": "Company attacked by Example Ransom ransomware group",
+ "content": "A ransomware group claimed an attack on the company. Details are illustrative.",
+ "type": "Ransomware",
+ "category": "ransomware",
+ "source_url": null,
+ "companies": [
+  {
+   "guid": "0af43db0-1632-4c57-bb57-826f7b0de676",
+   "name": "Northwind Systems Limited",
+   "domain": "northwind-systems-limited.example"
+  }
+ ],
+ "countries": [
+  {
+   "code": "CA",
+   "name": "Canada"
+  },
+  {
+   "code": "CH",
+   "name": "Switzerland"
+  },
+  {
+   "code": "DE",
+   "name": "Germany"
+  },
+  {
+   "code": "FR",
+   "name": "France"
+  },
+  {
+   "code": "IN",
+   "name": "India"
+  },
+  {
+   "code": "MX",
+   "name": "Mexico"
+  },
+  {
+   "code": "US",
+   "name": "United States"
+  }
+ ],
+ "industries": [
+  {
+   "name": "Computer Software",
+   "slug": "computer_software"
+  }
+ ],
+ "severity": "Critical",
+ "rating_impact": false,
+ "source_verified": false,
+ "recommended_steps": [
+  {
+   "text": "Immediately notify internal Incident Response (IR)/Security Operations (SecOps) teams regarding the confirmed third-party ransomware breach.",
+   "order": 1,
+   "header": "Immediate Notification & Coordination"
+  },
+  {
+   "text": "Initiate contact with the affected third-party vendor to confirm the extent of the breach, date of compromise, and the specific types of data/systems impacted, ",
+   "order": 2,
+   "header": "Vendor Engagement"
+  },
+  {
+   "text": "Assess immediate exposure to your organization. Review third-party access controls and temporarily suspend or severely restrict vendor access to critical system",
+   "order": 3,
+   "header": "Risk Assessment & Mitigation"
+  },
+  {
+   "text": "Document all communications and evidence. Continuously monitor for public release of the exfiltrated data (double extortion) and coordinate with legal/complianc",
+   "order": 4,
+   "header": "Continuous Monitoring & Documentation"
+  }
+ ],
+ "actor": "Example Ransom",
+ "threat_groups": [],
+ "vulnerabilities": [],
+ "malwares": [
+  "examplemal"
+ ],
+ "ransomwares": [
+  "exampleware"
+ ],
+ "leaked_data": {
+  "description": "Illustrative data items.",
+  "quantity": null
+ },
+ "activity_category": null,
+ "targeted_products": []
+}

@@ -1,0 +1,994 @@
+{
+ "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+ "custom_id": "1",
+ "name": "Example Co, Inc.",
+ "description": "Example Co Technologies LLC develops risk analysis software solutions.",
+ "ipv4_count": 15106,
+ "people_count": 700,
+ "shortname": "Example Co",
+ "industry": "Technology",
+ "industry_slug": "technology",
+ "sub_industry": "Computer & Network Security",
+ "sub_industry_slug": "computer_network_security",
+ "homepage": "http://www.example-co.example",
+ "primary_domain": "example-co.example",
+ "type": "CURATED",
+ "display_url": "https://service.bitsighttech.com/app/spm/company/a940bb61-33c4-42c9-9231-c8194c305db3/overview/",
+ "rating_details": {
+  "botnet_infections": {
+   "name": "Botnet Infections",
+   "rating": 640,
+   "grade": "D",
+   "percentile": 35,
+   "grade_color": "#E17141",
+   "category": "Compromised Systems",
+   "category_order": 0,
+   "beta": false,
+   "order": 0
+  },
+  "spam_propagation": {
+   "name": "Spam Propagation",
+   "rating": 670,
+   "grade": "C",
+   "percentile": 44,
+   "grade_color": "#DDA92A",
+   "category": "Compromised Systems",
+   "category_order": 0,
+   "beta": false,
+   "order": 1
+  },
+  "malware_servers": {
+   "name": "Malware Servers",
+   "rating": 820,
+   "grade": "A",
+   "percentile": 100,
+   "grade_color": "#239563",
+   "category": "Compromised Systems",
+   "category_order": 0,
+   "beta": false,
+   "order": 2
+  },
+  "unsolicited_comm": {
+   "name": "Unsolicited Communications",
+   "rating": 790,
+   "grade": "A",
+   "percentile": 90,
+   "grade_color": "#239563",
+   "category": "Compromised Systems",
+   "category_order": 0,
+   "beta": false,
+   "order": 3
+  },
+  "potentially_exploited": {
+   "name": "Potentially Exploited",
+   "rating": 580,
+   "grade": "D",
+   "percentile": 21,
+   "grade_color": "#E17141",
+   "category": "Compromised Systems",
+   "category_order": 0,
+   "beta": false,
+   "order": 4
+  },
+  "spf": {
+   "name": "SPF",
+   "rating": 730,
+   "grade": "C",
+   "percentile": 64,
+   "grade_color": "#DDA92A",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": false,
+   "order": 5
+  },
+  "dkim": {
+   "name": "DKIM",
+   "rating": 660,
+   "grade": "C",
+   "percentile": 41,
+   "grade_color": "#DDA92A",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": false,
+   "order": 6
+  },
+  "dmarc": {
+   "name": "DMARC",
+   "rating": 760,
+   "grade": "B",
+   "percentile": 76,
+   "grade_color": "#2AB277",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": false,
+   "order": 7
+  },
+  "ssl_certificates": {
+   "name": "SSL Certificates",
+   "rating": 560,
+   "grade": "F",
+   "percentile": 17,
+   "grade_color": "#C23024",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": false,
+   "order": 8
+  },
+  "ssl_configurations": {
+   "name": "SSL Configurations",
+   "rating": 520,
+   "grade": "F",
+   "percentile": 11,
+   "grade_color": "#C23024",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": false,
+   "order": 9
+  },
+  "open_ports": {
+   "name": "Open Ports",
+   "rating": 680,
+   "grade": "C",
+   "percentile": 47,
+   "grade_color": "#DDA92A",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": false,
+   "order": 10
+  },
+  "web_appsec": {
+   "name": "Web Application Security",
+   "rating": 600,
+   "grade": "D",
+   "percentile": 25,
+   "grade_color": "#E17141",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": false,
+   "order": 11
+  },
+  "patching_cadence": {
+   "name": "Critical Vulnerability Management",
+   "rating": 530,
+   "grade": "F",
+   "percentile": 12,
+   "grade_color": "#C23024",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": false,
+   "order": 12
+  },
+  "file_sharing": {
+   "name": "File Sharing",
+   "rating": 610,
+   "grade": "D",
+   "percentile": 28,
+   "grade_color": "#E17141",
+   "category": "User Behavior",
+   "category_order": 2,
+   "beta": false,
+   "order": 13
+  },
+  "insecure_systems": {
+   "name": "Insecure Systems",
+   "rating": 520,
+   "grade": "F",
+   "percentile": 11,
+   "grade_color": "#C23024",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": false,
+   "order": 15
+  },
+  "dnssec": {
+   "name": "DNSSEC",
+   "rating": 700,
+   "grade": "C",
+   "percentile": 54,
+   "grade_color": "#DDA92A",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": true,
+   "order": 16
+  },
+  "server_software": {
+   "name": "Server Software",
+   "rating": 760,
+   "grade": "B",
+   "percentile": 76,
+   "grade_color": "#2AB277",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": false,
+   "order": 16
+  },
+  "desktop_software": {
+   "name": "Desktop Software",
+   "rating": 740,
+   "grade": "B",
+   "percentile": 70,
+   "grade_color": "#2AB277",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": false,
+   "order": 17
+  },
+  "mobile_software": {
+   "name": "Mobile Software",
+   "rating": 620,
+   "grade": "D",
+   "percentile": 30,
+   "grade_color": "#E17141",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": false,
+   "order": 18
+  },
+  "data_breaches": {
+   "name": "Security Incidents",
+   "rating": 820,
+   "grade": "A",
+   "percentile": 100,
+   "grade_color": "#239563",
+   "category": "Public Disclosures",
+   "category_order": 3,
+   "beta": false,
+   "order": 19
+  },
+  "application_security": {
+   "name": "Web Application Headers",
+   "rating": "N/A",
+   "grade": "N/A",
+   "percentile": "N/A",
+   "grade_color": "#AAB8C4",
+   "category": "Diligence",
+   "category_order": 1,
+   "beta": true,
+   "order": 21
+  }
+ },
+ "ratings": [
+  {
+   "rating_date": "2026-12-17",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-16",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-15",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-14",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-13",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-12",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-11",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-10",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-09",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-08",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-07",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-06",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-05",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-04",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-03",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-02",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-12-01",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-30",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-29",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-28",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-27",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-26",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-25",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-24",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-23",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-22",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-21",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-20",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-19",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-18",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-17",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-16",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-15",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-14",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-13",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-12",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-11",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-10",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-09",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-08",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-07",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-06",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-05",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-04",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-03",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-02",
+   "rating": 440,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-11-01",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-31",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-30",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-29",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-28",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-27",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-26",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-25",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-24",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-23",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-22",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-21",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-20",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-19",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-18",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-17",
+   "rating": 430,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-16",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-15",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-14",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-13",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-12",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-11",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-10",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-09",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-08",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-07",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-06",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-05",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-04",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-03",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-02",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-10-01",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-30",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-29",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-28",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-27",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-26",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-25",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-24",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-23",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-22",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-21",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-20",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-19",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-18",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-17",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-16",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-15",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-14",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-13",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-12",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-11",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-10",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-09",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-08",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-07",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-06",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-05",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-04",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-03",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-02",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-09-01",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-08-31",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-08-30",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-08-29",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-08-28",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-08-27",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-08-26",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-08-25",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-08-24",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-08-23",
+   "rating": 410,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-08-22",
+   "rating": 410,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-08-21",
+   "rating": 420,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  },
+  {
+   "rating_date": "2026-08-20",
+   "rating": 410,
+   "range": "Basic",
+   "rating_color": "#C23024"
+  }
+ ],
+ "search_count": 22788,
+ "subscription_type": "My Company",
+ "subscription_type_key": "my_company",
+ "subscription_end_date": null,
+ "bulk_email_sender_status": "NONE",
+ "service_provider": false,
+ "customer_monitoring_count": 263,
+ "has_company_tree": true,
+ "has_preferred_contact": true,
+ "is_bundle": false,
+ "rating_industry_median": "below",
+ "primary_company": {
+  "guid": "93bfecef-a444-47b8-bdc4-947f4518b018",
+  "name": "Example Co, LAB AWS"
+ },
+ "is_primary": false,
+ "security_grade": null,
+ "in_spm_portfolio": true,
+ "is_mycomp_mysubs_bundle": false,
+ "is_csp": false,
+ "has_delegated_security_controls": false,
+ "current_rating": 430
+}

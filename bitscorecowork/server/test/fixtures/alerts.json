@@ -1,0 +1,84 @@
+{
+ "links": {
+  "next": null,
+  "previous": null
+ },
+ "count": 5,
+ "results": [
+  {
+   "guid": 1822810119,
+   "alert_type": "RATING_THRESHOLD",
+   "alert_date": "2026-12-16",
+   "start_date": "2026-12-15",
+   "company_name": "Example Co Lab",
+   "company_guid": "ff841727-20b0-4dbc-9657-9f14a25326f0",
+   "company_url": "/company/ff841727-20b0-4dbc-9657-9f14a25326f0/",
+   "folder_guid": "b8eb38f1-546d-41ac-8321-f86b5fc8e0f9",
+   "folder_name": "All Companies",
+   "severity": "INCREASE",
+   "trigger": "Threshold",
+   "alert_set_name": "Basic",
+   "alert_set_guid": "42be027e-6161-4059-a4ee-44aebeffdfff"
+  },
+  {
+   "guid": 1819145328,
+   "alert_type": "RATING_THRESHOLD",
+   "alert_date": "2026-12-14",
+   "start_date": "2026-12-13",
+   "company_name": "Example Co Lab",
+   "company_guid": "ff841727-20b0-4dbc-9657-9f14a25326f0",
+   "company_url": "/company/ff841727-20b0-4dbc-9657-9f14a25326f0/",
+   "folder_guid": "b8eb38f1-546d-41ac-8321-f86b5fc8e0f9",
+   "folder_name": "All Companies",
+   "severity": "WARN",
+   "trigger": "Threshold",
+   "alert_set_name": "Basic",
+   "alert_set_guid": "42be027e-6161-4059-a4ee-44aebeffdfff"
+  },
+  {
+   "guid": 1802651532,
+   "alert_type": "RATING_THRESHOLD",
+   "alert_date": "2026-12-05",
+   "start_date": "2026-12-04",
+   "company_name": "Exchange Clearing Limited",
+   "company_guid": "cb40fa61-4c3b-444e-9d55-10226c5c5b1a",
+   "company_url": "/company/cb40fa61-4c3b-444e-9d55-10226c5c5b1a/",
+   "folder_guid": "b8eb38f1-546d-41ac-8321-f86b5fc8e0f9",
+   "folder_name": "All Companies",
+   "severity": "INCREASE",
+   "trigger": "Threshold",
+   "alert_set_name": "Basic",
+   "alert_set_guid": "42be027e-6161-4059-a4ee-44aebeffdfff"
+  },
+  {
+   "guid": 1493898306,
+   "alert_type": "RATING_THRESHOLD",
+   "alert_date": "2026-07-10",
+   "start_date": "2026-07-09",
+   "company_name": "Example College",
+   "company_guid": "3abbba22-62b7-492e-aeac-b1d67a2f45b3",
+   "company_url": "/company/3abbba22-62b7-492e-aeac-b1d67a2f45b3/",
+   "folder_guid": "b8eb38f1-546d-41ac-8321-f86b5fc8e0f9",
+   "folder_name": "All Companies",
+   "severity": "CRITICAL",
+   "trigger": "Threshold",
+   "alert_set_name": "Basic",
+   "alert_set_guid": "42be027e-6161-4059-a4ee-44aebeffdfff"
+  },
+  {
+   "guid": 1519186428,
+   "alert_type": "RATING_THRESHOLD",
+   "alert_date": "2026-07-09",
+   "start_date": "2026-07-08",
+   "company_name": "Eurolab Scientific Group",
+   "company_guid": "a03422f6-7852-4521-9602-e718dc42f73d",
+   "company_url": "/company/a03422f6-7852-4521-9602-e718dc42f73d/",
+   "folder_guid": "b8eb38f1-546d-41ac-8321-f86b5fc8e0f9",
+   "folder_name": "All Companies",
+   "severity": "INCREASE",
+   "trigger": "Threshold",
+   "alert_set_name": "Basic",
+   "alert_set_guid": "42be027e-6161-4059-a4ee-44aebeffdfff"
+  }
+ ]
+}

@@ -1,0 +1,643 @@
+{
+ "links": {
+  "next": null,
+  "previous": null
+ },
+ "count": 10,
+ "results": [
+  {
+   "guid": "c636dba4-ed78-4c8c-8083-48247680db6b",
+   "source": "Public Disclosure",
+   "date": "2026-11-23T00:00:00Z",
+   "headline": null,
+   "content": "A security incident was disclosed. Details are illustrative.",
+   "type": "Incident Type Undisclosed",
+   "category": "general",
+   "source_url": null,
+   "companies": [
+    {
+     "guid": "0af43db0-1632-4c57-bb57-826f7b0de676",
+     "name": "Northwind Systems Limited",
+     "domain": "northwind-systems-limited.example"
+    }
+   ],
+   "countries": [
+    {
+     "code": "CA",
+     "name": "Canada"
+    },
+    {
+     "code": "CH",
+     "name": "Switzerland"
+    },
+    {
+     "code": "DE",
+     "name": "Germany"
+    },
+    {
+     "code": "FR",
+     "name": "France"
+    },
+    {
+     "code": "IN",
+     "name": "India"
+    },
+    {
+     "code": "MX",
+     "name": "Mexico"
+    },
+    {
+     "code": "US",
+     "name": "United States"
+    }
+   ],
+   "industries": [
+    {
+     "name": "Computer Software",
+     "slug": "computer_software"
+    }
+   ],
+   "severity": "Medium",
+   "rating_impact": false,
+   "source_verified": true
+  },
+  {
+   "guid": "0633d105-6ad4-49d5-8312-0f18e8d8ea67",
+   "source": "Ransomware Leak Site",
+   "date": "2026-11-09T00:00:00Z",
+   "headline": "Company attacked by Example Ransom ransomware group",
+   "content": "A ransomware group claimed an attack on the company. Details are illustrative.",
+   "type": "Ransomware",
+   "category": "ransomware",
+   "source_url": null,
+   "companies": [
+    {
+     "guid": "0af43db0-1632-4c57-bb57-826f7b0de676",
+     "name": "Northwind Systems Limited",
+     "domain": "northwind-systems-limited.example"
+    }
+   ],
+   "countries": [
+    {
+     "code": "CA",
+     "name": "Canada"
+    },
+    {
+     "code": "CH",
+     "name": "Switzerland"
+    },
+    {
+     "code": "DE",
+     "name": "Germany"
+    },
+    {
+     "code": "FR",
+     "name": "France"
+    },
+    {
+     "code": "IN",
+     "name": "India"
+    },
+    {
+     "code": "MX",
+     "name": "Mexico"
+    },
+    {
+     "code": "US",
+     "name": "United States"
+    }
+   ],
+   "industries": [
+    {
+     "name": "Computer Software",
+     "slug": "computer_software"
+    }
+   ],
+   "severity": "Critical",
+   "rating_impact": false,
+   "source_verified": false
+  },
+  {
+   "guid": "180d865e-4a77-42de-85f4-02defc8f677a",
+   "source": "Public Disclosure",
+   "date": "2024-09-01T00:00:00Z",
+   "headline": null,
+   "content": "A security incident was disclosed. Details are illustrative.",
+   "type": "DNS Finding",
+   "category": "other",
+   "source_url": null,
+   "companies": [
+    {
+     "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+     "name": "Example Co, Inc.",
+     "domain": "example-co-inc.example"
+    },
+    {
+     "guid": "ff841727-20b0-4dbc-9657-9f14a25326f0",
+     "name": "Example Co Lab",
+     "domain": "example-co-lab.example"
+    }
+   ],
+   "countries": [
+    {
+     "code": "AU",
+     "name": "Australia"
+    },
+    {
+     "code": "BR",
+     "name": "Brazil"
+    },
+    {
+     "code": "CA",
+     "name": "Canada"
+    },
+    {
+     "code": "CN",
+     "name": "China"
+    },
+    {
+     "code": "CR",
+     "name": "Costa Rica"
+    },
+    {
+     "code": "DE",
+     "name": "Germany"
+    },
+    {
+     "code": "GB",
+     "name": "United Kingdom"
+    },
+    {
+     "code": "HK",
+     "name": "Hong Kong"
+    },
+    {
+     "code": "IE",
+     "name": "Ireland"
+    },
+    {
+     "code": "IT",
+     "name": "Italy"
+    },
+    {
+     "code": "JP",
+     "name": "Japan"
+    },
+    {
+     "code": "KR",
+     "name": "Korea, Republic of"
+    },
+    {
+     "code": "MX",
+     "name": "Mexico"
+    },
+    {
+     "code": "NL",
+     "name": "Netherlands"
+    },
+    {
+     "code": "PT",
+     "name": "Portugal"
+    },
+    {
+     "code": "RU",
+     "name": "Russian Federation"
+    },
+    {
+     "code": "SG",
+     "name": "Singapore"
+    },
+    {
+     "code": "TH",
+     "name": "Thailand"
+    },
+    {
+     "code": "US",
+     "name": "United States"
+    }
+   ],
+   "industries": [
+    {
+     "name": "Computer & Network Security",
+     "slug": "computer_network_security"
+    }
+   ],
+   "severity": "Low",
+   "rating_impact": false,
+   "source_verified": true
+  },
+  {
+   "guid": "e2dc44b6-0739-401b-ad9a-ae8fdfe422e9",
+   "source": "Public Disclosure",
+   "date": "2024-07-27T00:00:00Z",
+   "headline": null,
+   "content": "A security incident was disclosed. Details are illustrative.",
+   "type": "Fraud",
+   "category": "other",
+   "source_url": null,
+   "companies": [
+    {
+     "guid": "9da04bbc-742f-4c34-a022-ab8f01f38792",
+     "name": "Harbour Bank Group",
+     "domain": "harbour-bank-group.example"
+    }
+   ],
+   "countries": [
+    {
+     "code": "IN",
+     "name": "India"
+    },
+    {
+     "code": "SG",
+     "name": "Singapore"
+    },
+    {
+     "code": "US",
+     "name": "United States"
+    }
+   ],
+   "industries": [
+    {
+     "name": "Banking",
+     "slug": "banking"
+    }
+   ],
+   "severity": "Low",
+   "rating_impact": false,
+   "source_verified": true
+  },
+  {
+   "guid": "c654f444-9dc2-42d7-9e78-63d2562b1ba8",
+   "source": "Public Disclosure",
+   "date": "2023-06-04T00:00:00Z",
+   "headline": null,
+   "content": "A security incident was disclosed. Details are illustrative.",
+   "type": "Web Apps",
+   "category": "breach",
+   "source_url": null,
+   "companies": [
+    {
+     "guid": "1368fef8-14bf-4252-a8ac-eda66f4877c9",
+     "name": "Lakeside Life Insurance Company Ltd.",
+     "domain": "lakeside-life-insurance-company-ltd.example"
+    }
+   ],
+   "countries": [
+    {
+     "code": "IN",
+     "name": "India"
+    }
+   ],
+   "industries": [
+    {
+     "name": "Insurance",
+     "slug": "insurance"
+    }
+   ],
+   "severity": "High",
+   "rating_impact": false,
+   "source_verified": true
+  },
+  {
+   "guid": "0bb97838-31be-4f2b-a875-887811fc0f29",
+   "source": "Public Disclosure",
+   "date": "2021-09-01T00:00:00Z",
+   "headline": null,
+   "content": "A security incident was disclosed. Details are illustrative.",
+   "type": "Ransomware",
+   "category": "breach",
+   "source_url": null,
+   "companies": [
+    {
+     "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+     "name": "Example Co, Inc.",
+     "domain": "example-co-inc.example"
+    }
+   ],
+   "countries": [
+    {
+     "code": "AU",
+     "name": "Australia"
+    },
+    {
+     "code": "BR",
+     "name": "Brazil"
+    },
+    {
+     "code": "CA",
+     "name": "Canada"
+    },
+    {
+     "code": "CN",
+     "name": "China"
+    },
+    {
+     "code": "CR",
+     "name": "Costa Rica"
+    },
+    {
+     "code": "DE",
+     "name": "Germany"
+    },
+    {
+     "code": "GB",
+     "name": "United Kingdom"
+    },
+    {
+     "code": "HK",
+     "name": "Hong Kong"
+    },
+    {
+     "code": "IE",
+     "name": "Ireland"
+    },
+    {
+     "code": "IT",
+     "name": "Italy"
+    },
+    {
+     "code": "JP",
+     "name": "Japan"
+    },
+    {
+     "code": "KR",
+     "name": "Korea, Republic of"
+    },
+    {
+     "code": "MX",
+     "name": "Mexico"
+    },
+    {
+     "code": "NL",
+     "name": "Netherlands"
+    },
+    {
+     "code": "PT",
+     "name": "Portugal"
+    },
+    {
+     "code": "RU",
+     "name": "Russian Federation"
+    },
+    {
+     "code": "SG",
+     "name": "Singapore"
+    },
+    {
+     "code": "TH",
+     "name": "Thailand"
+    },
+    {
+     "code": "US",
+     "name": "United States"
+    }
+   ],
+   "industries": [
+    {
+     "name": "Computer & Network Security",
+     "slug": "computer_network_security"
+    }
+   ],
+   "severity": "High",
+   "rating_impact": true,
+   "source_verified": true
+  },
+  {
+   "guid": "af0e595b-ce81-4d07-b0bd-41bb39d5bf29",
+   "source": "Public Disclosure",
+   "date": "2021-01-18T00:00:00Z",
+   "headline": null,
+   "content": "A security incident was disclosed. Details are illustrative.",
+   "type": "Other Disclosure",
+   "category": "other",
+   "source_url": null,
+   "companies": [
+    {
+     "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+     "name": "Example Co, Inc.",
+     "domain": "example-co-inc.example"
+    },
+    {
+     "guid": "eed24cfa-c3ea-4467-aefa-89648881e277",
+     "name": "Example Co Corporate",
+     "domain": "example-co-corporate.example"
+    }
+   ],
+   "countries": [
+    {
+     "code": "AU",
+     "name": "Australia"
+    },
+    {
+     "code": "BR",
+     "name": "Brazil"
+    },
+    {
+     "code": "CA",
+     "name": "Canada"
+    },
+    {
+     "code": "CN",
+     "name": "China"
+    },
+    {
+     "code": "CR",
+     "name": "Costa Rica"
+    },
+    {
+     "code": "DE",
+     "name": "Germany"
+    },
+    {
+     "code": "GB",
+     "name": "United Kingdom"
+    },
+    {
+     "code": "HK",
+     "name": "Hong Kong"
+    },
+    {
+     "code": "IE",
+     "name": "Ireland"
+    },
+    {
+     "code": "IT",
+     "name": "Italy"
+    },
+    {
+     "code": "JP",
+     "name": "Japan"
+    },
+    {
+     "code": "KR",
+     "name": "Korea, Republic of"
+    },
+    {
+     "code": "MX",
+     "name": "Mexico"
+    },
+    {
+     "code": "NL",
+     "name": "Netherlands"
+    },
+    {
+     "code": "PT",
+     "name": "Portugal"
+    },
+    {
+     "code": "RU",
+     "name": "Russian Federation"
+    },
+    {
+     "code": "SG",
+     "name": "Singapore"
+    },
+    {
+     "code": "TH",
+     "name": "Thailand"
+    },
+    {
+     "code": "US",
+     "name": "United States"
+    }
+   ],
+   "industries": [
+    {
+     "name": "Computer & Network Security",
+     "slug": "computer_network_security"
+    }
+   ],
+   "severity": "Low",
+   "rating_impact": false,
+   "source_verified": true
+  },
+  {
+   "guid": "816b283d-2f34-4a10-a8fa-8dbc75732e66",
+   "source": "Public Disclosure",
+   "date": "2020-12-28T00:00:00Z",
+   "headline": null,
+   "content": "A security incident was disclosed. Details are illustrative.",
+   "type": "Other Disclosure",
+   "category": "other",
+   "source_url": null,
+   "companies": [
+    {
+     "guid": "0af43db0-1632-4c57-bb57-826f7b0de676",
+     "name": "Northwind Systems Limited",
+     "domain": "northwind-systems-limited.example"
+    }
+   ],
+   "countries": [
+    {
+     "code": "CA",
+     "name": "Canada"
+    },
+    {
+     "code": "CH",
+     "name": "Switzerland"
+    },
+    {
+     "code": "DE",
+     "name": "Germany"
+    },
+    {
+     "code": "FR",
+     "name": "France"
+    },
+    {
+     "code": "IN",
+     "name": "India"
+    },
+    {
+     "code": "MX",
+     "name": "Mexico"
+    },
+    {
+     "code": "US",
+     "name": "United States"
+    }
+   ],
+   "industries": [
+    {
+     "name": "Computer Software",
+     "slug": "computer_software"
+    }
+   ],
+   "severity": "Low",
+   "rating_impact": false,
+   "source_verified": true
+  },
+  {
+   "guid": "33d8c42f-b9d1-4b33-ad75-f7ebb4f39335",
+   "source": "Public Disclosure",
+   "date": "2020-07-11T00:00:00Z",
+   "headline": null,
+   "content": "A security incident was disclosed. Details are illustrative.",
+   "type": "Privilege Abuse",
+   "category": "general",
+   "source_url": null,
+   "companies": [
+    {
+     "guid": "9da04bbc-742f-4c34-a022-ab8f01f38792",
+     "name": "Harbour Bank Group",
+     "domain": "harbour-bank-group.example"
+    }
+   ],
+   "countries": [
+    {
+     "code": "IN",
+     "name": "India"
+    },
+    {
+     "code": "SG",
+     "name": "Singapore"
+    },
+    {
+     "code": "US",
+     "name": "United States"
+    }
+   ],
+   "industries": [
+    {
+     "name": "Banking",
+     "slug": "banking"
+    }
+   ],
+   "severity": "Low",
+   "rating_impact": false,
+   "source_verified": true
+  },
+  {
+   "guid": "1ca3561c-46aa-4183-954f-fd907c4b1ec9",
+   "source": "Public Disclosure",
+   "date": "2019-09-29T00:00:00Z",
+   "headline": null,
+   "content": "A security incident was disclosed. Details are illustrative.",
+   "type": "Web Apps",
+   "category": "breach",
+   "source_url": null,
+   "companies": [
+    {
+     "guid": "19d16bf5-11a6-467b-b7b1-f5563daece69",
+     "name": "Pollen Works, Inc.",
+     "domain": "pollen-works-inc.example"
+    }
+   ],
+   "countries": [
+    {
+     "code": "US",
+     "name": "United States"
+    }
+   ],
+   "industries": [
+    {
+     "name": "Environmental Services",
+     "slug": "environmental_services"
+    }
+   ],
+   "severity": "High",
+   "rating_impact": true,
+   "source_verified": true
+  }
+ ]
+}

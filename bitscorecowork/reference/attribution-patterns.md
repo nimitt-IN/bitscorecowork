@@ -78,6 +78,13 @@ Assets additionally carry `tags` (free-text, user-set — useful context, not ev
 
 ### `attributed_companies` on findings — but read *whose* names appear
 
+> **Where the names are now.** On a compact findings page each row carries `attributed_set` (for
+> example "A1") and the page carries `attributed_company_sets`: `{ A1: { total, companies:
+> [{guid, name}] } }`, one entry per distinct list. Read the names at
+> `attributed_company_sets[row.attributed_set].companies`. A row with no `attributed_set` had no
+> list from Bitsight. `full_detail` rows still carry `attributed_companies` themselves. Everything
+> below about reading whose names appear applies to those lists unchanged.
+
 `bitsight_get_findings` expands **`attributed_companies`**, and an asset attributed to more than one
 company is a genuine signal — on the verified sample, 42 of 100 findings carried multiple
 attributions (histogram: 58 single, 20 double, 9 quadruple, 8 quintuple, 5 with eleven). Re-read on
@@ -90,9 +97,9 @@ attributions (histogram: 58 single, 20 double, 9 quadruple, 8 quintuple, 5 with 
 | **Unrelated companies** | Genuinely shared infrastructure — shared hosting, CDN, multi-tenant platform | Categories 1–4 below |
 | **Variations on the same organisation** | The same entity modelled several times in Bitsight | **Category 9 — entity overlap.** Not a dispute |
 
-On the verified sample the second case dominated: a single domain was attributed to eleven entities
-(twelve by 16 November 2026) with names like `Saperix, Inc.`, `Saperix, Inc. - (GCP)`, `Saperix Corporate - (AWS)-DUPLICATE8` and
-`Saperix Corporate - (Azure)-DUPLICATE17`. That is not shared hosting and disputing it would be
+The second case is common: a single domain attributed to a dozen entities with names like
+`Example, Inc.`, `Example, Inc. - (GCP)`, `Example Corporate - (AWS)-DUPLICATE8` and
+`Example Corporate - (Azure)-DUPLICATE17`. That is not shared hosting and disputing it would be
 wrong — it is one organisation onboarded once per cloud account.
 
 **So never treat a multi-attribution count as a mis-attribution finding on its own.** Look at the
@@ -314,10 +321,23 @@ pending, and Bitsight may decline. A disputed asset is not a removed asset.
   medium and low counts summed exactly to the unfiltered total. Rows still repeat per subsidiary.
 - `bitsight_get_assets` is one of the endpoints most often **gated by subscription (403)**. When it
   is, reconstruct a partial footprint from the asset names carried on individual findings via
-  `bitsight_get_findings` — each finding's `assets` array carries `asset`, `asset_type`, `category`,
-  `importance`, `is_ip` and `country_code` — and label the result explicitly as findings-derived and
-  incomplete. It sees only assets that *have* findings. Never present it as a full inventory.
-- `bitsight_get_findings` expands `attributed_companies` as an array of `{guid, name}`. Where an asset
+  `bitsight_get_findings`: each compact finding's `assets` array holds up to five entries (`asset`,
+  `importance` as the category, `is_ip`, `country_code`), with `assets_total` when there are more.
+  Label the result explicitly as findings-derived and incomplete. It sees only assets that *have*
+  findings. Never present it as a full inventory.
+- `bitsight_get_attribution_reasons` (server 1.0) returns Bitsight's own stated basis for one
+  `domain` or one `ip` (an address or a CIDR; exactly one of the two): `attributed`, and for each
+  match `source`, `cidr`, `domain`, `as_number`, `whois_url` and `reasons`. `reasons` is often an
+  empty list, and `source` (for example "Primary Domain" or "Customer-Provided") then carries the
+  explanation. A match may be a covering range or a parent domain. `attributed: false` is not proof
+  the asset is unrelated to the company.
+- To find one asset's row, pass `q` to `bitsight_get_assets`; to read the findings on one asset,
+  pass `asset` (a hostname or an IP) to `bitsight_get_findings`.
+- No tool in this plugin performs an RDAP or WHOIS lookup. The registry lookups named above are for
+  the user to run (the `whois_url` on an attribution match is the starting point) and are recorded
+  as supplied by them.
+- `bitsight_get_findings` expands `attributed_companies` as an array of `{guid, name}` (the first
+  twelve on a compact row). Where an asset
   carries **more than one**, read the **names** before drawing any conclusion: unrelated companies
   point at categories 1–4, variations on the same organisation point at **category 9**. Verified live
   on 4 August 2026, the second case was the more common of the two.

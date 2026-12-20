@@ -1,0 +1,135 @@
+{
+ "links": {
+  "next": null,
+  "previous": null
+ },
+ "count": 3,
+ "results": [
+  {
+   "temporary_id": null,
+   "affects_rating": true,
+   "assets": [
+    {
+     "asset": "app.example.com",
+     "identifier": null,
+     "category": "high",
+     "importance": 0.0252233316,
+     "is_ip": false,
+     "asset_type": "Domain",
+     "is_monitored": false,
+     "country_code": "US"
+    }
+   ],
+   "attributed_companies": [
+    {
+     "guid": "428214da-75a1-4f82-a224-e77eaeaac33c",
+     "name": "Example Co Testing - SP"
+    },
+    {
+     "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+     "name": "Example Co, Inc."
+    }
+   ],
+   "details": {
+    "grade": "GOOD",
+    "dest_port": 443,
+    "remediations": []
+   },
+   "evidence_key": "app.example.com:443",
+   "first_seen": "2025-10-10",
+   "last_seen": "2026-12-18",
+   "risk_category": "Diligence",
+   "risk_vector": "ssl_configurations",
+   "risk_vector_label": "SSL Configurations",
+   "severity": 1.0,
+   "severity_category": "minor",
+   "duration": null,
+   "remaining_decay": 59,
+   "remediated": null
+  },
+  {
+   "temporary_id": null,
+   "affects_rating": false,
+   "assets": [
+    {
+     "asset": "app.example.com",
+     "identifier": null,
+     "category": "high",
+     "importance": 0.0252233316,
+     "is_ip": false,
+     "asset_type": "Domain",
+     "is_monitored": false,
+     "country_code": "US"
+    }
+   ],
+   "attributed_companies": [
+    {
+     "guid": "428214da-75a1-4f82-a224-e77eaeaac33c",
+     "name": "Example Co Testing - SP"
+    },
+    {
+     "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+     "name": "Example Co, Inc."
+    }
+   ],
+   "details": {
+    "grade": "GOOD",
+    "dest_port": 443,
+    "remediations": []
+   },
+   "evidence_key": "app.example.com:444",
+   "first_seen": "2025-10-10",
+   "last_seen": "2026-12-17",
+   "risk_category": "Diligence",
+   "risk_vector": "ssl_configurations",
+   "risk_vector_label": "SSL Configurations",
+   "severity": 1.0,
+   "severity_category": "minor",
+   "duration": null,
+   "remaining_decay": null,
+   "remediated": null
+  },
+  {
+   "temporary_id": null,
+   "affects_rating": false,
+   "assets": [
+    {
+     "asset": "app.example.com",
+     "identifier": null,
+     "category": "high",
+     "importance": 0.0252233316,
+     "is_ip": false,
+     "asset_type": "Domain",
+     "is_monitored": false,
+     "country_code": "US"
+    }
+   ],
+   "attributed_companies": [
+    {
+     "guid": "428214da-75a1-4f82-a224-e77eaeaac33c",
+     "name": "Example Co Testing - SP"
+    },
+    {
+     "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+     "name": "Example Co, Inc."
+    }
+   ],
+   "details": {
+    "grade": "GOOD",
+    "dest_port": 443,
+    "remediations": []
+   },
+   "evidence_key": "app.example.com:445",
+   "first_seen": "2026-09-03",
+   "last_seen": "2026-12-14",
+   "risk_category": "Diligence",
+   "risk_vector": "ssl_configurations",
+   "risk_vector_label": "SSL Configurations",
+   "severity": 1.0,
+   "severity_category": "minor",
+   "duration": null,
+   "remaining_decay": null,
+   "remediated": null
+  }
+ ]
+}

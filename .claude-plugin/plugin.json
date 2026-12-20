@@ -1,28 +1,41 @@
 {
   "name": "bitscorecowork",
-  "version": "0.9.0",
-  "description": "BitScoreCoWork — pull and analyze Bitsight Security Ratings inside Claude Cowork, then produce a daily cyber weather brief checked against your estate, executive reporting, vendor due-diligence briefs, remediation roadmaps and Bitsight's own remediation plans, CVE exposure sweeps and vendor attestation tracking, exposed-credential triage, framework evidence packs, financial exposure estimates, digital-footprint validation and attribution disputes, regulatory incident notifications across India (CERT-In, RBI, SEBI, IRDAI, IFSCA), the US (SEC, NYDFS, bank regulators, HIPAA, FTC) and the EU (NIS2, DORA, GDPR, CRA), board-level crisis simulations, sector benchmarking, recurring change digests, customer questionnaire responses, and scoped, authorization-gated security-testing plans. An asset by BitScore Cybertech LLP.",
+  "version": "1.0.0",
+  "description": "Bitsight Security Ratings inside Claude: examiner and underwriter views, incident clocks and regulation mapping across nine markets, vendor breach response, concentration risk, board packs and remediation plans, each closed with an evidence appendix. Read-only. By BitScore Cybertech LLP.",
   "author": {
     "name": "BitScore Cybertech LLP",
     "url": "https://www.bitscore.in"
   },
-  "homepage": "https://www.bitscore.in",
+  "homepage": "https://www.bitscore.in/ai",
+  "repository": "https://github.com/nimitt-IN/bitscorecowork",
   "license": "MIT",
   "icon": "./bitscorecowork/.claude-plugin/icon.svg",
   "skills": "./bitscorecowork/skills/",
+  "agents": [
+    "./bitscorecowork/agents/evidence-verifier.md"
+  ],
   "mcpServers": {
     "bitsight": {
       "command": "node",
       "args": [
         "${CLAUDE_PLUGIN_ROOT}/bitscorecowork/server/index.js"
-      ]
+      ],
+      "env": {
+        "BITSIGHT_API_TOKEN_FROM_PLUGIN": "${user_config.bitsight_api_token}"
+      }
     }
+  },
+  "network": {
+    "hosts": [
+      "api.bitsighttech.com",
+      "www.bitscore.in"
+    ]
   },
   "userConfig": {
     "bitsight_api_token": {
       "type": "string",
       "title": "Bitsight API token",
-      "description": "Optional. Stored in your OS keychain and passed to the plugin's Bitsight server, so the token never enters the conversation. Leave blank to paste it into chat each session instead. Use a least-entitled token.",
+      "description": "Optional. Kept in the client's credential store where it supports one, and passed to the plugin's server so that it does not enter the conversation. Leave blank to paste a token in chat for one session instead. Use a least-entitled token.",
       "sensitive": true,
       "required": false
     }
@@ -30,36 +43,23 @@
   "keywords": [
     "bitsight",
     "security-ratings",
-    "vendor-risk",
     "third-party-risk",
-    "vapt",
-    "board-pack",
-    "due-diligence",
+    "vendor-risk",
+    "incident-reporting",
+    "regulatory-compliance",
+    "examiner",
+    "dora",
+    "nydfs",
+    "cscrf",
+    "rbi",
+    "nis2",
+    "cyber-insurance",
+    "concentration-risk",
     "remediation",
     "cve",
-    "threat-intelligence",
-    "cisa-kev",
-    "nist-csf",
-    "iso-27001",
-    "rbi",
-    "sebi",
-    "ifsca",
-    "cert-in",
-    "dpdp",
-    "nis2",
-    "dora",
-    "gdpr",
-    "nydfs",
-    "sec-cyber-disclosure",
-    "incident-response",
-    "attack-surface",
-    "attribution",
+    "board-pack",
     "tabletop-exercise",
-    "benchmarking",
-    "regulatory-compliance",
-    "cyber-risk-quantification",
-    "cybersecurity",
-    "bitscore",
-    "india"
+    "threat-intelligence",
+    "cybersecurity"
   ]
 }

@@ -1,0 +1,452 @@
+{
+ "name": "Technology",
+ "ratings": [
+  {
+   "rating": 700,
+   "rating_date": "2026-12-17",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-16",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-15",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-14",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-13",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-12",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-11",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-10",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-09",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-08",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-07",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-06",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-05",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-04",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-03",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-02",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-12-01",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-30",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-29",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-28",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-27",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-26",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-25",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-24",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-23",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-22",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-21",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-20",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-19",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-18",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-17",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-16",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-15",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-14",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-13",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-12",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-11",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-10",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-09",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-08",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-07",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-06",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-05",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-04",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 700,
+   "rating_date": "2026-11-03",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-11-02",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-11-01",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-31",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-30",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-29",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-28",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-27",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-26",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-25",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-24",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-23",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-22",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-21",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-20",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-19",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-18",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-17",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-16",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-15",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-14",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-13",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-12",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-11",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-10",
+   "percentile_10": 670,
+   "percentile_90": 780
+  },
+  {
+   "rating": 690,
+   "rating_date": "2026-10-09",
+   "percentile_10": 670,
+   "percentile_90": 780
+  }
+ ],
+ "company_distribution": [
+  {
+   "min": 250,
+   "max": 399,
+   "percent": 0.3
+  },
+  {
+   "min": 400,
+   "max": 499,
+   "percent": 0.41
+  },
+  {
+   "min": 500,
+   "max": 599,
+   "percent": 1.96
+  },
+  {
+   "min": 600,
+   "max": 699,
+   "percent": 26.66
+  },
+  {
+   "min": 700,
+   "max": 900,
+   "percent": 70.67
+  }
+ ]
+}

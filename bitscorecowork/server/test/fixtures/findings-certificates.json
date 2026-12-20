@@ -1,0 +1,483 @@
+{
+ "links": {
+  "next": "x",
+  "previous": null
+ },
+ "count": 23749,
+ "results": [
+  {
+   "temporary_id": "synthetic",
+   "affects_rating": true,
+   "impact_end_date": null,
+   "impacts_risk_vector_grade": true,
+   "impacts_security_rating": true,
+   "assets": [
+    {
+     "asset": "203.0.113.240",
+     "identifier": null,
+     "category": "low",
+     "importance": 0.0,
+     "is_ip": true,
+     "asset_type": "IP",
+     "is_monitored": false,
+     "country_code": "MX"
+    }
+   ],
+   "details": {
+    "attributed_observed_ips": [
+     "203.0.113.240:443"
+    ],
+    "cvss": {
+     "base": []
+    },
+    "check_pass": "",
+    "diligence_annotations": {
+     "sampleName": "203.0.113.240:443",
+     "certchain": [
+      {
+       "dnsName": [
+        "host6.example.com",
+        "www6.example.com"
+       ],
+       "endDate": "2027-05-19 23:59:59",
+       "issuerName": "C=US,O=Example CA,CN=Example TLS CA 1",
+       "keyAlgorithm": "RSA",
+       "keyLength": 2048,
+       "serialNumber": "100000000000000047514",
+       "signatureAlgorithm": "SHA256WITHRSA",
+       "startDate": "2026-11-02 00:00:00",
+       "subjectName": "C=US,ST=Example State,O=Example Org 6\\, Inc.,CN=host6.example.com"
+      },
+      {
+       "dnsName": [],
+       "endDate": "2036-03-21 23:59:59",
+       "issuerName": "C=US,O=Example CA,CN=Example TLS CA 1",
+       "keyAlgorithm": "RSA",
+       "keyLength": 3072,
+       "serialNumber": "100000000000000055433",
+       "signatureAlgorithm": "SHA384WITHRSA",
+       "startDate": "2021-03-22 00:00:00",
+       "subjectName": "C=US,O=Example CA,CN=Example Root CA 1"
+      },
+      {
+       "dnsName": [],
+       "endDate": "2046-03-21 23:59:59",
+       "issuerName": "C=US,O=Example CA,CN=Example TLS CA 1",
+       "keyAlgorithm": "RSA",
+       "keyLength": 4096,
+       "serialNumber": "100000000000000063352",
+       "signatureAlgorithm": "SHA384WITHRSA",
+       "startDate": "2021-03-22 00:00:00",
+       "subjectName": "C=US,O=Example CA,CN=Example Root CA 2"
+      }
+     ],
+     "previouslyObserved": {
+      "2026-12-15": [
+       "203.0.113.18:443",
+       "203.0.113.214:443",
+       "203.0.113.91:443",
+       "203.0.113.90:443",
+       "203.0.113.144:443",
+       "203.0.113.81:443",
+       "203.0.113.4:443",
+       "203.0.113.195:443",
+       "203.0.113.3:443",
+       "203.0.113.76:443",
+       "203.0.113.81:443",
+       "203.0.113.9:443",
+       "203.0.113.182:443",
+       "203.0.113.9:443",
+       "203.0.113.186:443",
+       "203.0.113.122:443",
+       "203.0.113.13:443",
+       "203.0.113.223:443",
+       "203.0.113.15:443",
+       "203.0.113.157:443",
+       "203.0.113.77:443",
+       "203.0.113.219:443",
+       "203.0.113.111:443",
+       "203.0.113.82:443",
+       "203.0.113.180:443",
+       "203.0.113.36:443",
+       "203.0.113.163:443",
+       "203.0.113.223:443",
+       "203.0.113.42:443",
+       "203.0.113.21:443",
+       "203.0.113.83:443",
+       "203.0.113.231:443"
+      ]
+     },
+     "certificate_attribution_reason": "OBSERVED_ASSET"
+    },
+    "final_location": "https://host.example.com/",
+    "geo_ip_location": "MX",
+    "country": "Mexico",
+    "grade": "GOOD",
+    "ips_to_be_remediated": [
+     "203.0.113.240:443"
+    ],
+    "observed_ips": [
+     "203.0.113.149:443",
+     "203.0.113.5:443",
+     "203.0.113.83:443",
+     "host.example.com[203.0.113.55]:443",
+     "203.0.113.39:443",
+     "203.0.113.70:443"
+    ],
+    "remediations": [],
+    "sample_timestamp": "2026-12-18T21:14:35Z",
+    "vulnerabilities": [],
+    "dest_port": 0,
+    "rollup_end_date": "2026-12-18",
+    "rollup_start_date": "2026-11-05",
+    "searchable_details": "(synthetic)"
+   },
+   "evidence_key": "100000000000000047514",
+   "first_seen": "2026-11-05",
+   "last_seen": "2026-12-18",
+   "related_findings": [],
+   "risk_category": "Diligence",
+   "risk_vector": "ssl_certificates",
+   "risk_vector_label": "SSL Certificates",
+   "rolledup_observation_id": "synthetic==",
+   "severity": 1.0,
+   "severity_category": "minor",
+   "tags": [
+    "Data Center 1",
+    "Development Server",
+    "Guest WiFi",
+    "PURE 2.0",
+    "Phone Network",
+    "Vida"
+   ],
+   "asset_overrides": [],
+   "duration": null,
+   "comments": null,
+   "remaining_decay": 59,
+   "remediated": null,
+   "impacts_risk_vector_details": "AFFECTS_RATING",
+   "grace_period_end_date": null,
+   "guest_network_end_date": null,
+   "no_rv_grade_impact_end_date": null,
+   "earliest_cert_expiration_date": "2027-05-19",
+   "ssl_supported_protocols": null,
+   "decay_date": "2027-02-15",
+   "has_threat_insights": false,
+   "threat_groups": [],
+   "threat_activity_score_label": null,
+   "techniques": [],
+   "ttp_ai_enabled": false
+  },
+  {
+   "temporary_id": "synthetic",
+   "affects_rating": true,
+   "impact_end_date": null,
+   "impacts_risk_vector_grade": true,
+   "impacts_security_rating": true,
+   "assets": [],
+   "details": {
+    "attributed_observed_ips": [
+     "203.0.113.228:443"
+    ],
+    "cvss": {
+     "base": []
+    },
+    "check_pass": "",
+    "diligence_annotations": {
+     "sampleName": "203.0.113.228:443",
+     "message": "Expired certificate",
+     "certchain": [
+      {
+       "dnsName": [
+        "host9.example.com",
+        "www9.example.com"
+       ],
+       "endDate": "2022-08-31 23:59:59",
+       "issuerName": "C=US,O=Example CA,CN=Example TLS CA 1",
+       "keyAlgorithm": "RSA",
+       "keyLength": 2048,
+       "serialNumber": "100000000000000071271",
+       "signatureAlgorithm": "SHA256WITHRSA",
+       "startDate": "2021-08-28 00:00:00",
+       "subjectName": "C=US,ST=Example State,O=Example Org 9\\, Inc.,CN=host9.example.com"
+      },
+      {
+       "dnsName": [],
+       "endDate": "2023-03-08 12:00:00",
+       "issuerName": "C=US,O=Example CA,CN=Example TLS CA 1",
+       "keyAlgorithm": "RSA",
+       "keyLength": 2048,
+       "serialNumber": "100000000000000079190",
+       "signatureAlgorithm": "SHA256WITHRSA",
+       "startDate": "2013-03-08 12:00:00",
+       "subjectName": "C=US,O=Example CA,CN=Example Root CA 1"
+      },
+      {
+       "dnsName": [],
+       "endDate": "2031-11-10 00:00:00",
+       "issuerName": "C=US,O=Example CA,CN=Example TLS CA 1",
+       "keyAlgorithm": "RSA",
+       "keyLength": 2048,
+       "serialNumber": "100000000000000087109",
+       "signatureAlgorithm": "SHA1WITHRSA",
+       "startDate": "2006-11-10 00:00:00",
+       "subjectName": "C=US,O=Example CA,CN=Example Root CA 2"
+      }
+     ],
+     "previouslyObserved": {
+      "2026-08-28": [
+       "203.0.113.40:443"
+      ],
+      "2026-11-09": [
+       "203.0.113.226:443"
+      ],
+      "2026-10-08": [
+       "203.0.113.76:443"
+      ],
+      "2026-07-16": [
+       "203.0.113.248:443"
+      ],
+      "2026-07-17": [
+       "203.0.113.195:443",
+       "203.0.113.201:443",
+       "203.0.113.139:443",
+       "203.0.113.68:443",
+       "203.0.113.24:443",
+       "203.0.113.78:443"
+      ],
+      "2026-08-18": [
+       "203.0.113.145:443"
+      ],
+      "2026-07-28": [
+       "203.0.113.58:443"
+      ],
+      "2026-11-18": [
+       "203.0.113.89:443"
+      ],
+      "2026-11-12": [
+       "203.0.113.230:443",
+       "203.0.113.3:443"
+      ],
+      "2026-12-14": [
+       "203.0.113.205:443"
+      ],
+      "2026-12-16": [
+       "203.0.113.248:443"
+      ],
+      "2026-12-17": [
+       "203.0.113.58:443"
+      ],
+      "2026-11-05": [
+       "[2001:db8::1]:443"
+      ],
+      "2026-11-03": [
+       "203.0.113.51:443"
+      ],
+      "2026-11-02": [
+       "203.0.113.1:443"
+      ],
+      "2026-09-10": [
+       "203.0.113.62:443",
+       "203.0.113.8:443",
+       "203.0.113.225:443",
+       "203.0.113.7:443"
+      ],
+      "2026-08-10": [
+       "203.0.113.1:443"
+      ],
+      "2026-09-13": [
+       "203.0.113.133:443",
+       "203.0.113.101:443"
+      ],
+      "2026-09-24": [
+       "203.0.113.41:443"
+      ],
+      "2026-07-23": [
+       "203.0.113.232:443"
+      ],
+      "2026-09-28": [
+       "203.0.113.1:443",
+       "203.0.113.133:443"
+      ]
+     },
+     "certificate_attribution_reason": "OBSERVED_ASSET"
+    },
+    "final_location": "https://host.example.com/",
+    "geo_ip_location": "MX",
+    "country": "Mexico",
+    "grade": "BAD",
+    "ips_to_be_remediated": [
+     "203.0.113.228:443"
+    ],
+    "observed_ips": [
+     "203.0.113.25:443",
+     "203.0.113.246:443",
+     "203.0.113.139:443",
+     "203.0.113.97:443",
+     "203.0.113.97:443",
+     "203.0.113.228:443"
+    ],
+    "remediations": [
+     {
+      "message": "Expired certificate",
+      "help_text": "This certificate has expired. While the traffic to the host is still encrypted, it may be vulnerable to new attacks.",
+      "remediation_tip": "Replace the certificate with one that has a valid expiration date. Reference the ‘Key Evidence’ field for certificate’s specific location in your network (IP address, domain, etc.). Once located, identify the finding by the certificate serial number. Note that a new certificate serial number is generated when generating a new certificate, which creates a new finding."
+     }
+    ],
+    "sample_timestamp": "2026-12-18T21:54:43Z",
+    "vulnerabilities": [],
+    "dest_port": 0,
+    "rollup_end_date": "2026-12-18",
+    "rollup_start_date": "2025-09-26",
+    "searchable_details": "(synthetic)"
+   },
+   "evidence_key": "100000000000000071271",
+   "first_seen": "2025-09-26",
+   "last_seen": "2026-12-18",
+   "related_findings": [],
+   "risk_category": "Diligence",
+   "risk_vector": "ssl_certificates",
+   "risk_vector_label": "SSL Certificates",
+   "rolledup_observation_id": "synthetic==",
+   "severity": 8.0,
+   "severity_category": "material",
+   "tags": [
+    "Data Center 1",
+    "Development Server",
+    "Guest WiFi",
+    "PURE 2.0",
+    "Phone Network",
+    "Vida"
+   ],
+   "asset_overrides": [],
+   "duration": null,
+   "comments": null,
+   "remaining_decay": 59,
+   "remediated": null,
+   "impacts_risk_vector_details": "AFFECTS_RATING",
+   "grace_period_end_date": null,
+   "guest_network_end_date": null,
+   "no_rv_grade_impact_end_date": null,
+   "earliest_cert_expiration_date": "2022-08-31",
+   "ssl_supported_protocols": null,
+   "decay_date": "2027-02-15",
+   "has_threat_insights": false,
+   "threat_groups": [],
+   "threat_activity_score_label": null,
+   "techniques": [],
+   "ttp_ai_enabled": false
+  },
+  {
+   "temporary_id": "synthetic",
+   "affects_rating": true,
+   "impact_end_date": null,
+   "impacts_risk_vector_grade": true,
+   "impacts_security_rating": true,
+   "assets": [
+    {
+     "asset": "203.0.113.115",
+     "identifier": null,
+     "category": "high",
+     "importance": 0.0900535719,
+     "is_ip": true,
+     "asset_type": "IP",
+     "is_monitored": false,
+     "country_code": "NL"
+    }
+   ],
+   "details": {
+    "attributed_observed_ips": [
+     "203.0.113.115:3389"
+    ],
+    "cvss": {
+     "base": []
+    },
+    "check_pass": "",
+    "diligence_annotations": {
+     "sampleName": "203.0.113.115:3389",
+     "message": "Self-signed certificate",
+     "certchain": [
+      {
+       "dnsName": [
+        "host12.example.com"
+       ],
+       "endDate": "2027-01-27 02:05:07",
+       "issuerName": "C=US,O=Example CA,CN=Example TLS CA 1",
+       "keyAlgorithm": "RSA",
+       "keyLength": 2048,
+       "serialNumber": "100000000000000095028",
+       "signatureAlgorithm": "SHA256WITHRSA",
+       "startDate": "2026-07-28 02:05:07",
+       "subjectName": "C=US,ST=Example State,O=Example Org 12\\, Inc.,CN=host12.example.com"
+      }
+     ],
+     "certificate_attribution_reason": "OBSERVED_ASSET"
+    },
+    "geo_ip_location": "NL",
+    "country": "Netherlands",
+    "grade": "WARN",
+    "ips_to_be_remediated": [
+     "203.0.113.115:3389"
+    ],
+    "observed_ips": [
+     "203.0.113.115:3389"
+    ],
+    "remediations": [
+     {
+      "message": "Self-signed certificate",
+      "help_text": "This certificate was signed by the same server that is hosting the domain, rather than a trusted certificate authority.",
+      "remediation_tip": "Update the certificate to be signed by an industry certificate authority provider that resolves to a known certificate authority. See our list of <a href=\"https://help.bitsight.com/hc/en-us/articles/8592417247895-Certificate-Authorities\">approved and trusted certificate authorities</a>."
+     }
+    ],
+    "sample_timestamp": "2026-12-18T14:05:36Z",
+    "vulnerabilities": [],
+    "dest_port": 0,
+    "rollup_end_date": "2026-12-18",
+    "rollup_start_date": "2026-11-22",
+    "searchable_details": "(synthetic)"
+   },
+   "evidence_key": "100000000000000095028",
+   "first_seen": "2026-11-22",
+   "last_seen": "2026-12-18",
+   "related_findings": [],
+   "risk_category": "Diligence",
+   "risk_vector": "ssl_certificates",
+   "risk_vector_label": "SSL Certificates",
+   "rolledup_observation_id": "synthetic==",
+   "severity": 6.0,
+   "severity_category": "moderate",
+   "tags": [],
+   "asset_overrides": [],
+   "duration": null,
+   "comments": null,
+   "remaining_decay": 59,
+   "remediated": null,
+   "impacts_risk_vector_details": "AFFECTS_RATING",
+   "grace_period_end_date": null,
+   "guest_network_end_date": null,
+   "no_rv_grade_impact_end_date": null,
+   "earliest_cert_expiration_date": "2027-01-27",
+   "ssl_supported_protocols": null,
+   "decay_date": "2027-02-15",
+   "has_threat_insights": true,
+   "threat_groups": [
+    "Contagious Interview",
+    "Operation C-Major",
+    "Gamaredon Group",
+    "Kimsuky",
+    "APT29",
+    "Rhysida",
+    "FamousSparrow",
+    "Lazarus Group",
+    "Storm-0501",
+    "Promethium"
+   ],
+   "threat_activity_score_label": "increasing",
+   "techniques": [
+    "Develop Capabilities: Digital Certificates",
+    "Develop Capabilities"
+   ],
+   "ttp_ai_enabled": true
+  }
+ ]
+}
