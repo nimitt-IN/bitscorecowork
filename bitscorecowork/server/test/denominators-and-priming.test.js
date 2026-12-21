@@ -10,8 +10,8 @@ const { response, routes, makeServer, fixture } = require("./helpers");
 const { SERVER_INSTRUCTIONS, INSTRUCTIONS_MAX_CHARS, buildInstructions, referenceLabel, REFERENCE_FALLBACK_LABEL } = require("../lib/mcp");
 const { REFUSAL } = require("../lib/seen");
 
-const G = "a940bb61-33c4-42c9-9231-c8194c305db3";
-const SUB = "e76e5c69-86ce-465d-9973-e432a0e0e0a6"; // a subsidiary in fixtures/users-current.json
+const G = "5a3b1e00-0000-4000-8000-000000000010";
+const SUB = "5a3b1e00-0000-4000-8000-000000000070"; // a subsidiary in fixtures/users-current.json
 const T = "11111111-2222-4333-8444-555555555555";
 const R = "/ratings";
 const TB = "b".repeat(40);

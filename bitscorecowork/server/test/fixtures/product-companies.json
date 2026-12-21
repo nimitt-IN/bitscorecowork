@@ -2,7 +2,7 @@
  "count": 2,
  "results": [
   {
-   "company_guid": "0af43db0-1632-4c57-bb57-826f7b0de676",
+   "company_guid": "5a3b1e00-0000-4000-8000-000000000001",
    "company_name": "Northwind Systems Limited",
    "domain_count": 0,
    "percent_dependent": 0.0,
@@ -13,7 +13,7 @@
    "relationship_source": "bitsight"
   },
   {
-   "company_guid": "9da04bbc-742f-4c34-a022-ab8f01f38792",
+   "company_guid": "5a3b1e00-0000-4000-8000-000000000020",
    "company_name": "Harbour Bank Group",
    "domain_count": 0,
    "percent_dependent": 0.0,

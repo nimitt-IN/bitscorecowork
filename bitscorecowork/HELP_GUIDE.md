@@ -156,7 +156,7 @@ new one. A network failure during the check is reported separately and is not a 
 
 **403, not entitled.** The token is valid. That endpoint, often for that one company, is outside
 your Bitsight subscription. Do not rotate the token. The skill carries on and names the gap. To
-add the capability, speak to your Bitsight account team or an authorised Bitsight partner.
+add the capability, speak to your Bitsight account team or a Bitsight partner.
 
 **404, not found.** The company is not in this token's portfolio, or the identifier is wrong.
 Give the name again; the skills look it up for you.

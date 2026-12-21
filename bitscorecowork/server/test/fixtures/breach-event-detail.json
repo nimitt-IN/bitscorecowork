@@ -1,5 +1,5 @@
 {
- "guid": "0633d105-6ad4-49d5-8312-0f18e8d8ea67",
+ "guid": "5a3b1e00-0000-4000-8000-000000000016",
  "source": "Ransomware Leak Site",
  "date": "2026-11-09T00:00:00Z",
  "headline": "Company attacked by Example Ransom ransomware group",
@@ -9,7 +9,7 @@
  "source_url": null,
  "companies": [
   {
-   "guid": "0af43db0-1632-4c57-bb57-826f7b0de676",
+   "guid": "5a3b1e00-0000-4000-8000-000000000001",
    "name": "Northwind Systems Limited",
    "domain": "northwind-systems-limited.example"
   }

@@ -4,7 +4,7 @@ const assert = require("node:assert/strict");
 const { fixture, fakeToken, SENTINEL, response, routes, makeServer } = require("./helpers");
 const { MAX_PAGE_CHARS } = require("../lib/compact");
 
-const G = "a940bb61-33c4-42c9-9231-c8194c305db3";
+const G = "5a3b1e00-0000-4000-8000-000000000010";
 const R = "/ratings";
 const page = (results, { count = results.length, next = null } = {}) => ({ links: { next, previous: null }, count, results });
 /** Serve `rows` through limit/offset paging the way Bitsight does. */
@@ -317,9 +317,9 @@ test("the cache expires after 60 seconds and is dropped when the token changes",
 
 test("exposed credentials: the company filter is applied here, over every row", async () => {
   const base = fixture("affected-companies").results[0];
-  const other = "0af43db0-1632-4c57-bb57-826f7b0de676";
-  const leakA = "0bef9b65-a5a9-4438-8e4b-9f27ee901e7b";
-  const leakB = "f7bb0210-76d0-46e9-be68-89d58506d778";
+  const other = "5a3b1e00-0000-4000-8000-000000000001";
+  const leakA = "5a3b1e00-0000-4000-8000-000000000002";
+  const leakB = "5a3b1e00-0000-4000-8000-000000000003";
   const rows = [
     ...Array.from({ length: 140 }, (_, i) => ({ ...base, company_guid: other, company_name: "Other Co", leak_guid: `x${i}`, record_count: 1, date_added: "2020-01-01" })),
     { ...base, company_guid: G, company_name: "Example Co, Inc.", leak_guid: leakA, record_count: 20, date_added: "2017-02-09" },
@@ -684,9 +684,9 @@ test("portfolio statistics: one call, or then/now/delta with compare_to", async 
       [`${R}/v1/portfolio/statistics`]: (url) => (url.searchParams.has("rating_date") ? fixture("portfolio-statistics-then") : fixture("portfolio-statistics")),
     }),
   });
-  const one = await s.call("bitsight_get_portfolio_statistics", { tier: "e182570d-9019-4f06-8fb6-5f90ec40d962" });
+  const one = await s.call("bitsight_get_portfolio_statistics", { tier: "5a3b1e00-0000-4000-8000-000000000062" });
   assert.equal(s.fetch.calls[0].url.searchParams.get("types"), "ratings,risk_vector_averages");
-  assert.equal(s.fetch.calls[0].url.searchParams.get("tier"), "e182570d-9019-4f06-8fb6-5f90ec40d962");
+  assert.equal(s.fetch.calls[0].url.searchParams.get("tier"), "5a3b1e00-0000-4000-8000-000000000062");
   assert.equal(one.data.as_of, "latest");
   assert.equal(one.data.ratings.median, 700);
   assert.equal(one.data.risk_vector_averages.length, 21);
@@ -706,8 +706,8 @@ test("portfolio statistics: one call, or then/now/delta with compare_to", async 
 });
 
 test("service providers: portfolio, one tier, drill-down and tiers", async () => {
-  const T = "e182570d-9019-4f06-8fb6-5f90ec40d962";
-  const P = "d02db525-023d-4957-9d5d-5a1d38240408";
+  const T = "5a3b1e00-0000-4000-8000-000000000062";
+  const P = "5a3b1e00-0000-4000-8000-000000000055";
   const s = makeServer({
     handler: routes({
       [`${R}/v1/tiers`]: fixture("tiers"),
@@ -748,8 +748,8 @@ test("service providers: portfolio, one tier, drill-down and tiers", async () =>
 });
 
 test("product dependencies: search, tier and drill-down", async () => {
-  const T = "e182570d-9019-4f06-8fb6-5f90ec40d962";
-  const P = "fa3703d5-6c2d-34dc-b2fa-180ff4a6ad07";
+  const T = "5a3b1e00-0000-4000-8000-000000000062";
+  const P = "5a3b1e00-0000-4000-8000-000000000052";
   const s = makeServer({
     handler: routes({
       [`${R}/v1/portfolio/products`]: fixture("products"),
@@ -770,7 +770,7 @@ test("product dependencies: search, tier and drill-down", async () => {
 });
 
 test("breach events: filters use Bitsight's slugs and only verified events are marked verified", async () => {
-  const E = "0633d105-6ad4-49d5-8312-0f18e8d8ea67";
+  const E = "5a3b1e00-0000-4000-8000-000000000016";
   const s = makeServer({
     handler: routes({ [`${R}/v1/breach-intel/events`]: fixture("breach-events"), [`${R}/v1/breach-intel/events/${E}`]: fixture("breach-event-detail") }),
   });
@@ -780,12 +780,12 @@ test("breach events: filters use Bitsight's slugs and only verified events are m
     scope: "TPRM",
     rating_impact: false,
     date_gte: "2026-01-01",
-    company_guids: `${G}, 0af43db0-1632-4c57-bb57-826f7b0de676`,
+    company_guids: `${G}, 5a3b1e00-0000-4000-8000-000000000001`,
   });
   const q = s.fetch.calls[0].url.searchParams;
   assert.deepEqual(
     [q.get("severity"), q.get("source"), q.get("scope"), q.get("rating_impact"), q.get("date_gte"), q.get("companies"), q.get("limit")],
-    ["high,critical", "ransomware_leak", "tprm", "false", "2026-01-01", `${G},0af43db0-1632-4c57-bb57-826f7b0de676`, "25"]
+    ["high,critical", "ransomware_leak", "tprm", "false", "2026-01-01", `${G},5a3b1e00-0000-4000-8000-000000000001`, "25"]
   );
   assert.deepEqual([r.data.count, r.data.returned, r.data.verified_on_page, r.data.unverified_on_page, r.data.complete], [10, 10, 9, 1, true]);
   assert.equal(r.data.verified_count, undefined, "page counts are named as page counts");
@@ -911,7 +911,7 @@ test("industry benchmark: the list, and one industry sampled monthly", async () 
 });
 
 test("threat tools return compact rows, exact matches and both exposure states", async () => {
-  const T = "f1f7d8e0-0cfc-456d-8568-813788f83c96";
+  const T = "5a3b1e00-0000-4000-8000-000000000058";
   const catalogue = {
     ...fixture("threats"),
     results: [...fixture("threats").results, { guid: "a", name: "CVE-2024-3400" }, { guid: "b", name: "CVE-2024-34000" }],
@@ -942,6 +942,12 @@ test("threat tools return compact rows, exact matches and both exposure states",
   const evidence = await s.call("bitsight_get_threat_evidence", { threat_guid: T, company_guid: G });
   assert.equal(evidence.data.count, 1);
   assert.equal(evidence.data.results[0].evidence_tag, "SOFTWARE_FROM_VULNERABLE_PROVIDER_IN_USE");
+  assert.equal(evidence.data.note, undefined);
+
+  const empty = makeServer({ handler: routes({ [`${R}/v2/threats/${T}/companies/${G}/evidence`]: page([]) }) });
+  const none = await empty.call("bitsight_get_threat_evidence", { threat_guid: T, company_guid: G });
+  assert.equal(none.data.count, 0);
+  assert.match(none.data.note, /not proof the company is unaffected/);
 });
 
 test("search and findings summary keep their shapes", async () => {
@@ -1130,7 +1136,7 @@ test("findings can be filtered to one asset, server-side, and an empty answer sa
     assert.equal(f.attributed_companies, undefined);
     assert.equal(f.attributed_set, "A1");
   }
-  assert.deepEqual(r.data.attributed_company_sets, { A1: { total: 2, companies: [{ guid: "428214da-75a1-4f82-a224-e77eaeaac33c", name: "Example Co Testing - SP" }, { guid: G, name: "Example Co, Inc." }] } });
+  assert.deepEqual(r.data.attributed_company_sets, { A1: { total: 2, companies: [{ guid: "5a3b1e00-0000-4000-8000-000000000038", name: "Example Co Testing - SP" }, { guid: G, name: "Example Co, Inc." }] } });
 
   // An asset Bitsight has nothing on answers 200 with count 0, exactly like a typo.
   const none = await s.call("bitsight_get_findings", { company_guid: G, asset: "203.0.113.77" });
@@ -1244,7 +1250,7 @@ test("the credential company list: 200 a page by default, limit at most 100, mos
 
 test("the own organisation is listed among a threat's companies like any other", async () => {
   const own = { company_guid: G, company_name: "Example Co, Inc.", exposure_detection: "EXPOSED", tier_name: "Tier 1", evidence_tags: [] };
-  const vendor = { company_guid: "ff841727-20b0-4dbc-9657-9f14a25326f0", company_name: "A vendor", exposure_detection: "EXPOSED", evidence_tags: [] };
+  const vendor = { company_guid: "5a3b1e00-0000-4000-8000-000000000004", company_name: "A vendor", exposure_detection: "EXPOSED", evidence_tags: [] };
   const s = makeServer({
     handler: routes({ [`${R}/v2/threats/${G}/companies`]: { ...page([vendor, own]), summaries: { exposed_count: 2, mitigated_count: 0, total_count: 2 } } }),
   });

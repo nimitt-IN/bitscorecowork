@@ -1,6 +1,6 @@
 {
  "links": {
-  "next": "https://api.bitsighttech.com/ratings/v1/companies/a940bb61-33c4-42c9-9231-c8194c305db3/findings?earliest_cert_expiration_date_gte=2026-12-20&expand=attributed_companies&last_seen_gte=2026-12-10&limit=5&offset=5&risk_vector=ssl_certificates&sort=earliest_cert_expiration_date",
+  "next": "https://api.bitsighttech.com/ratings/v1/companies/5a3b1e00-0000-4000-8000-000000000010/findings?earliest_cert_expiration_date_gte=2026-12-20&expand=attributed_companies&last_seen_gte=2026-12-10&limit=5&offset=5&risk_vector=ssl_certificates&sort=earliest_cert_expiration_date",
   "previous": null
  },
  "count": 3249,

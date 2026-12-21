@@ -2,7 +2,7 @@
  "count": 2433,
  "results": [
   {
-   "product_guid": "2d50972f-cecd-3761-a954-5507f1062089",
+   "product_guid": "5a3b1e00-0000-4000-8000-000000000050",
    "product_name": ".net",
    "product_types": [
     "Hosting"
@@ -10,7 +10,7 @@
    "business_functions": [
     "IT"
    ],
-   "provider_guid": "5ebe8c20-0235-4300-82cb-2e0d6a5174af",
+   "provider_guid": "5a3b1e00-0000-4000-8000-000000000051",
    "provider_name": "Example Software Group",
    "provider_industry": "Technology",
    "company_count": 1,
@@ -24,7 +24,7 @@
    "last_seen_date": "2026-11-07"
   },
   {
-   "product_guid": "fa3703d5-6c2d-34dc-b2fa-180ff4a6ad07",
+   "product_guid": "5a3b1e00-0000-4000-8000-000000000052",
    "product_name": ".net Core",
    "product_types": [
     "IT Management"
@@ -32,7 +32,7 @@
    "business_functions": [
     "IT"
    ],
-   "provider_guid": "5ebe8c20-0235-4300-82cb-2e0d6a5174af",
+   "provider_guid": "5a3b1e00-0000-4000-8000-000000000051",
    "provider_name": "Example Software Group",
    "provider_industry": "Technology",
    "company_count": 2,
@@ -46,7 +46,7 @@
    "last_seen_date": "2026-10-25"
   },
   {
-   "product_guid": "958125f0-0a65-335e-8da7-caeac7b48058",
+   "product_guid": "5a3b1e00-0000-4000-8000-000000000053",
    "product_name": ".net Framework",
    "product_types": [
     "IT Operations"
@@ -54,7 +54,7 @@
    "business_functions": [
     "IT"
    ],
-   "provider_guid": "5ebe8c20-0235-4300-82cb-2e0d6a5174af",
+   "provider_guid": "5a3b1e00-0000-4000-8000-000000000051",
    "provider_name": "Example Software Group",
    "provider_industry": "Technology",
    "company_count": 1,

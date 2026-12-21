@@ -1,8 +1,8 @@
 # BitScoreCoWork regulation question set
 
-Fourteen known-answer questions on cyber and data-protection regulation in Australia, the EU,
-India, Singapore, the UK and the US: incident-reporting windows, what starts each clock, and
-which instrument reaches which kind of entity.
+Twenty-three known-answer questions on cyber and data-protection regulation in Australia,
+Canada, the EU, India, New Zealand, Singapore, the UAE, the UK and the US: incident-reporting
+windows, what starts each clock, what is not yet in force, and where the reference records a gap.
 
 `questions.json` holds, for each question, the expected answer, the reference file and line in
 this repository that supports it (`source_file`, `source_line`, `source_quote`), and the date

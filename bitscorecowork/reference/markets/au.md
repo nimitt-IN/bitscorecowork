@@ -1,7 +1,7 @@
 # Australia: instruments and incident clocks
 
 > **Generated from bitscore.in's register. Do not edit by hand: re-run `node scripts/sync-register.mjs`.**
-> Generated: 2026-12-19 (UTC). Each row carries the date bitscore.in last verified it at the issuing body's
+> Generated: 2026-12-21 (UTC). Each row carries the date bitscore.in last verified it at the issuing body's
 > own text. Nothing here was re-read for the plugin, and nothing has been added to what the register
 > returned.
 
@@ -20,7 +20,7 @@ that produces it; "status" is the register's own word (`applies`, `check` or `pe
 - **Reference:** Privacy Act 1988 (Cth), Part IIIC
 - **Register id:** `au-privacy-ndb`
 - **Source:** https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme
-- **Verified by bitscore.in:** 2026-11-16
+- **Verified by bitscore.in:** 2026-12-13
 - **Returned for** `au_business` (status: `applies`)
   - Why: An organisation that carries on business in Australia has an “Australian link” under section 5B and is covered, wherever it is incorporated, unless it is a small business with annual turnover of $3 million or less.
   - Caution: Assess a suspected breach within 30 days (s 26WH). If it is likely to cause serious harm, notify the people at risk and the OAIC as soon as practicable.
@@ -30,7 +30,7 @@ that produces it; "status" is the register's own word (`applies`, `check` or `pe
 - **Reference:** Cyber Security Act 2024 (Cth), s 27
 - **Register id:** `au-ransomware`
 - **Source:** https://www.legislation.gov.au/C2024A00098/latest/text
-- **Verified by bitscore.in:** 2026-11-16
+- **Verified by bitscore.in:** 2026-12-13
 - **Returned for** `au_business` (status: `check`)
   - Why: Section 27 binds a business carrying on business in Australia whose turnover for the previous financial year exceeds the threshold the Rules set. It has applied since 29 May 2025.
   - Caution: Report within 72 hours of making a ransomware or cyber extortion payment, or of becoming aware one was made on your behalf.
@@ -40,7 +40,7 @@ that produces it; "status" is the register's own word (`applies`, `check` or `pe
 - **Reference:** SOCI Act 2018 (Cth), ss 30BC and 30BD
 - **Register id:** `au-soci`
 - **Source:** https://www.legislation.gov.au/C2018A00029/latest/text
-- **Verified by bitscore.in:** 2026-11-16
+- **Verified by bitscore.in:** 2026-12-13
 - **Returned for** `au_critical_infrastructure` (status: `applies`)
   - Why: A responsible entity for a critical infrastructure asset must report cyber security incidents that affect the asset to ASD, unless the Rules name another body (s 30BF).
   - Caution: Within 12 hours of becoming aware of an incident with a significant impact on the asset’s availability, and within 72 hours for one with a relevant impact. An oral report needs a written record within 84 hours.
@@ -50,7 +50,7 @@ that produces it; "status" is the register's own word (`applies`, `check` or `pe
 - **Reference:** Prudential Standard CPS 234
 - **Register id:** `au-cps-234`
 - **Source:** https://www.apra.gov.au/standards/cps-234
-- **Verified by bitscore.in:** 2026-11-16
+- **Verified by bitscore.in:** 2026-12-13
 - **Returned for** `au_apra` (status: `applies`)
   - Why: Applies to every APRA-regulated entity: authorised deposit-taking institutions, general, life and private health insurers, and RSE licensees.
   - Caution: Notify APRA within 72 hours of becoming aware of a material information security incident, and within 10 business days of a material control weakness you cannot fix in time.
@@ -60,7 +60,7 @@ that produces it; "status" is the register's own word (`applies`, `check` or `pe
 - **Reference:** Prudential Standard CPS 230
 - **Register id:** `au-cps-230`
 - **Source:** https://www.apra.gov.au/standards/cps-230
-- **Verified by bitscore.in:** 2026-11-16
+- **Verified by bitscore.in:** 2026-12-13
 - **Returned for** `au_apra` (status: `applies`)
   - Why: Applies to every APRA-regulated entity: operational risk, business continuity and the management of service providers. The current determination commenced on 1 July 2026.
   - Caution: Notify APRA within 72 hours of a material operational risk incident, and within 24 hours of a disruption to a critical operation outside tolerance.
@@ -70,7 +70,7 @@ that produces it; "status" is the register's own word (`applies`, `check` or `pe
 - **Reference:** Prudential Standards CPS 230 and CPS 234
 - **Register id:** `au-cps-230-supplier`
 - **Source:** https://www.apra.gov.au/standards/cps-230
-- **Verified by bitscore.in:** 2026-11-16
+- **Verified by bitscore.in:** 2026-12-13
 - **Returned for** `service_provider_to_au_apra` (status: `check`)
   - Why: The standards bind your APRA-regulated customer. One that relies on your service for a critical operation must notify APRA within 20 business days of entering or materially changing the agreement, and will pass its requirements to you in the contract.
 
@@ -81,14 +81,14 @@ as though it were running.
 
 | Instrument | Requirement | Window | Runs from | Goes to | Citation | Returned for | Verified |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Privacy Act 1988, Notifiable Data Breaches scheme | Complete the assessment of a suspected eligible data breach | 30 calendar days | awareness | Internal: no filing | [Privacy Act 1988 (Cth), s 26WH(2)](https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme) | `au_privacy` | 2026-11-16 |
-| Privacy Act 1988, Notifiable Data Breaches scheme | Notify the OAIC and the people at risk of serious harm | As soon as practicable | determination | OAIC and affected individuals | [Privacy Act 1988 (Cth), ss 26WK and 26WL](https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme) | `au_privacy` | 2026-11-16 |
-| SOCI Act 2018, section 30BC | Report a cyber security incident with a significant impact on the availability of the asset | 12 hours | awareness | ASD | [SOCI Act 2018 (Cth), s 30BC(1)](https://www.legislation.gov.au/C2018A00029/latest/text) | `au_critical_infrastructure` | 2026-11-16 |
-| SOCI Act 2018, section 30BD | Report a cyber security incident with a relevant impact on the asset | 72 hours | awareness | ASD | [SOCI Act 2018 (Cth), s 30BD(1)](https://www.legislation.gov.au/C2018A00029/latest/text) | `au_critical_infrastructure` | 2026-11-16 |
-| Cyber Security Act 2024, section 27 | Ransomware payment report | 72 hours | payment | Department of Home Affairs (reported on cyber.gov.au) | [Cyber Security Act 2024 (Cth), s 27(1)](https://www.legislation.gov.au/C2024A00098/latest/text) | `au_critical_infrastructure`, `au_ransomware` | 2026-11-16 |
-| APRA CPS 234 Information Security | Notify a material information security incident | 72 hours | awareness | APRA | [Prudential Standard CPS 234](https://www.apra.gov.au/standards/cps-234) | `au_apra` | 2026-11-16 |
-| APRA CPS 230 Operational Risk Management | Notify an operational risk incident likely to have a material financial impact or affect critical operations | 72 hours | awareness | APRA | [Prudential Standard CPS 230](https://www.apra.gov.au/standards/cps-230) | `au_apra` | 2026-11-16 |
-| APRA CPS 230 Operational Risk Management | Notify a disruption to a critical operation outside tolerance | 24 hours | awareness | APRA | [Prudential Standard CPS 230](https://www.apra.gov.au/standards/cps-230) | `au_apra` | 2026-11-16 |
+| Privacy Act 1988, Notifiable Data Breaches scheme | Complete the assessment of a suspected eligible data breach | 30 calendar days | awareness | Internal: no filing | [Privacy Act 1988 (Cth), s 26WH(2)](https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme) | `au_privacy` | 2026-12-13 |
+| Privacy Act 1988, Notifiable Data Breaches scheme | Notify the OAIC and the people at risk of serious harm | As soon as practicable | determination | OAIC and affected individuals | [Privacy Act 1988 (Cth), ss 26WK and 26WL](https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme) | `au_privacy` | 2026-12-13 |
+| SOCI Act 2018, section 30BC | Report a cyber security incident with a significant impact on the availability of the asset | 12 hours | awareness | ASD | [SOCI Act 2018 (Cth), s 30BC(1)](https://www.legislation.gov.au/C2018A00029/latest/text) | `au_critical_infrastructure` | 2026-12-13 |
+| SOCI Act 2018, section 30BD | Report a cyber security incident with a relevant impact on the asset | 72 hours | awareness | ASD | [SOCI Act 2018 (Cth), s 30BD(1)](https://www.legislation.gov.au/C2018A00029/latest/text) | `au_critical_infrastructure` | 2026-12-13 |
+| Cyber Security Act 2024, section 27 | Ransomware payment report | 72 hours | payment | Department of Home Affairs (reported on cyber.gov.au) | [Cyber Security Act 2024 (Cth), s 27(1)](https://www.legislation.gov.au/C2024A00098/latest/text) | `au_critical_infrastructure`, `au_ransomware` | 2026-12-13 |
+| APRA CPS 234 Information Security | Notify a material information security incident | 72 hours | awareness | APRA | [Prudential Standard CPS 234](https://www.apra.gov.au/standards/cps-234) | `au_apra` | 2026-12-13 |
+| APRA CPS 230 Operational Risk Management | Notify an operational risk incident likely to have a material financial impact or affect critical operations | 72 hours | awareness | APRA | [Prudential Standard CPS 230](https://www.apra.gov.au/standards/cps-230) | `au_apra` | 2026-12-13 |
+| APRA CPS 230 Operational Risk Management | Notify a disruption to a critical operation outside tolerance | 24 hours | awareness | APRA | [Prudential Standard CPS 230](https://www.apra.gov.au/standards/cps-230) | `au_apra` | 2026-12-13 |
 
 **Notes the register attaches to these clocks**
 
@@ -114,6 +114,6 @@ What the register itself reports as unsettled, pending or absent for this market
 
 <!-- provenance
 mirrors: bitscore.in connector (generated)
-verified: 2026-11-16
-next-review: 2027-02-28
+verified: 2026-12-13
+next-review: 2027-03-27
 -->

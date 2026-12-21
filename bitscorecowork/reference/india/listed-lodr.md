@@ -17,7 +17,7 @@ text on 13 August 2026 and quoted verbatim below.
 | | |
 | --- | --- |
 | **Instrument** | SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 — Reg. 30 and Schedule III Part A; also **Reg. 27(2)(ba)** and **Reg. 21(4)** |
-| **Current version** | Last amended **14 July 2026** |
+| **Current version** | Last amended **15 October 2026**. The text quoted here was read in the consolidation last amended 14 July 2026; Regulations 21, 27(2) and 30 are the same in both |
 | **Source** | https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1784630770711.pdf (consolidated PDF) · [landing page](https://www.sebi.gov.in/legal/regulations/jul-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015-last-amended-on-july-14-2026-_102974.html) |
 
 **Who it binds.** Listed entities — regardless of sector. A listed manufacturer with no financial-sector
@@ -85,11 +85,11 @@ determination on advice, and it carries securities-law consequences in both dire
 an immaterial event and failing to disclose a material one are both problems. Surface the obligation,
 name who decides, and stop there.
 
-**A later consolidation.** bitscore.in's register (re-read 16 November 2026) records a consolidated
-text last amended **15 October 2026**, at
-https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792664915776.pdf, with Reg. 21(4), 27(2)(ba)
-and 30(6) unchanged from the 14 July 2026 consolidation quoted here. The later PDF was not re-read for
-this file: check which consolidation is current before quoting.
+**The current consolidation.** bitscore.in's register (read at SEBI's own index on 21 December 2026:
+"Last amended on October 15, 2026") records the consolidated text last amended **15 October 2026**, at
+https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792664915776.pdf, with Regulations 21, 27(2)
+and 30 unchanged from the 14 July 2026 consolidation quoted here. The later PDF was not re-read for
+this file.
 
 ---
 
@@ -129,5 +129,5 @@ user's compliance and legal team.
 mirrors: bitscore.in lib/incident-clocks.ts, lib/regulations.ts
 verified: 2026-11-16
 next-review: 2027-02-16
-carried-from-site: LODR consolidation last amended 2026-10-15 (bitscore.in verifiedOn 2026-11-16)
+carried-from-site: LODR consolidation last amended 2026-10-15 (bitscore.in verifiedOn 2026-12-21)
 -->

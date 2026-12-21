@@ -6,7 +6,7 @@
  },
  "results": [
   {
-   "guid": "0bef9b65-a5a9-4438-8e4b-9f27ee901e7b",
+   "guid": "5a3b1e00-0000-4000-8000-000000000002",
    "name": "Example Forum 2013",
    "leak_date": "2013-06-01",
    "description": "<p>An <b>illustrative</b> breach of a forum.</p><script>x</script>",
@@ -20,7 +20,7 @@
    ]
   },
   {
-   "guid": "f7bb0210-76d0-46e9-be68-89d58506d778",
+   "guid": "5a3b1e00-0000-4000-8000-000000000003",
    "name": "Example Combo List",
    "leak_date": "2016-10-01",
    "description": "An illustrative combination list.",

@@ -10,7 +10,7 @@ const path = require("node:path");
 const { fixture, SENTINEL, SENTINEL_FORMS, response, makeServer } = require("./helpers");
 const { TOOLS } = require("../lib/mcp");
 
-const G = "a940bb61-33c4-42c9-9231-c8194c305db3";
+const G = "5a3b1e00-0000-4000-8000-000000000010";
 const assertClean = (text, where) => {
   for (const form of SENTINEL_FORMS) assert.ok(!text.includes(form), `the token appeared in ${where}`);
 };

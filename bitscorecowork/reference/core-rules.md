@@ -4,7 +4,7 @@ These rules bind **every** BitScoreCoWork skill. Read this file first, then only
 task needs. If a skill appears to conflict with a rule here, the
 rule here wins.
 
-An asset by **BitScore Cybertech LLP** ([bitscore.in](https://bitscore.in)), an authorised
+An asset by **BitScore Cybertech LLP** ([bitscore.in](https://bitscore.in)), a
 [Bitsight](https://www.bitsight.com/) partner.
 
 ## 1. Token first, and never keep it

@@ -207,7 +207,7 @@ function createServer({
       vocabulary.push(key, ...(spec.enum ?? []), ...(spec._enum ?? []));
       if (spec.type === "object") collect(spec);
     }
-    vocabulary.push(...(schema?._flags ?? []), ...(schema?._numbers ?? []));
+    vocabulary.push(...(schema?._flags ?? []));
   };
   for (const t of TOOLS) if (t.source === "bitscore.in") collect(t.inputSchema);
   const seen = createSeen({ extraTopicWords: vocabulary });

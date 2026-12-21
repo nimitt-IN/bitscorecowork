@@ -3,7 +3,7 @@
 BitScoreCoWork is a Claude plugin that reads Bitsight Security Ratings data and turns it into the
 documents a security, third-party-risk or compliance team has to produce. It ships 27 skills and a
 local MCP server with 34 tools, none of which changes anything in Bitsight. It is published by
-**BitScore Cybertech LLP** ([bitscore.in](https://www.bitscore.in)), an authorised
+**BitScore Cybertech LLP** ([bitscore.in](https://www.bitscore.in)), a
 [Bitsight](https://www.bitsight.com/) partner, under the MIT licence.
 
 Plugin page: <https://www.bitscore.in/ai>. Guides: [`bitscorecowork/README.md`](bitscorecowork/README.md)

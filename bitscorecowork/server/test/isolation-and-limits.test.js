@@ -16,7 +16,7 @@ const { TOOLS } = require("../lib/mcp");
 const { certificateRow } = require("../lib/tools/company");
 const { main, createLineReader } = require("../index");
 
-const G = "a940bb61-33c4-42c9-9231-c8194c305db3";
+const G = "5a3b1e00-0000-4000-8000-000000000010";
 const R = "/ratings";
 const tick = (ms = 0) => new Promise((resolve) => (ms ? setTimeout(resolve, ms) : setImmediate(resolve)));
 const rpc = (s, id, name, args = {}) => s.server.handleLine(JSON.stringify({ jsonrpc: "2.0", id, method: "tools/call", params: { name, arguments: args } }));

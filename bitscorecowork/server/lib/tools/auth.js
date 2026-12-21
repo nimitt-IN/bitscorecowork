@@ -128,7 +128,7 @@ module.exports = [
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true },
     ledger: false,
     description:
-      "Fallback when no token is saved in the plugin's settings: verify a pasted Bitsight API token and hold it in memory for this session only.",
+      "Verify a pasted Bitsight API token and hold it in memory for this session only.",
     inputSchema: {
       type: "object",
       properties: { token: { type: "string", _maxLen: 512 } },

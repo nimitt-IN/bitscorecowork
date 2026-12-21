@@ -15,7 +15,7 @@ const { hostOrIp, ipOrCidr } = require("../lib/validate");
 const { buildInstructions, referenceLabel, REFERENCE_FALLBACK_LABEL, REFERENCE_INDEX, INSTRUCTIONS_MAX_CHARS } = require("../lib/mcp");
 const { registerFallback } = require("../lib/bitscore");
 
-const G = "a940bb61-33c4-42c9-9231-c8194c305db3";
+const G = "5a3b1e00-0000-4000-8000-000000000010";
 const R = "/ratings";
 const TB = "b".repeat(40);
 const TC = "c".repeat(40);
@@ -480,7 +480,7 @@ test("an IPv4-mapped IPv6 address is sent in one spelling", () => {
 test("the tool schemas are pinned: tools/list is byte for byte the published one", () => {
   const s = makeServer({ env: {} });
   const body = JSON.stringify({ jsonrpc: "2.0", id: 1, result: { tools: s.server.listed } });
-  assert.equal(Buffer.byteLength(body), 19_988);
+  assert.equal(Buffer.byteLength(body), 19_995);
   assert.equal(crypto.createHash("sha256").update(JSON.stringify(s.server.listed)).digest("hex"), TOOLS_LIST_SHA256);
 });
-const TOOLS_LIST_SHA256 = "77f207467adfaf5359df0575785f01613ae808a1636e8139b54527767efbcabb";
+const TOOLS_LIST_SHA256 = "d28182ac87a645c8b2ca5361346fa0822e4fb6bdcddb836c8f5a3d9fc7886d0a";

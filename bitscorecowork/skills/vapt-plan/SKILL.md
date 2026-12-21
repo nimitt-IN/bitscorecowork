@@ -1,15 +1,15 @@
 ---
 name: vapt-plan
 description: >
-  Turns Bitsight's outside-in observations of an authorised, in-scope estate into a
-  vulnerability assessment plan and a prioritised findings report mapped to risk vectors, with
-  remediation guidance. Identification and planning only: it never scans, tests or exploits, and
-  it needs written authorisation and a scope first. Use for "build a VAPT plan", "vulnerability
-  assessment plan from Bitsight", "map our attack surface findings", "prioritised findings
-  report", and whenever the user asks to scan or test a host or to write an exploit: it
-  explains the gate and plans instead. Not for a full engagement pack (rules of engagement, ATT&CK scenarios, report
-  templates, breach and attack simulation): use `security-test-plan`. Not for fixing: use
-  `remediation-roadmap`. Not for one CVE: use `cve-sweep`.
+  Turns Bitsight's outside-in observations of an authorised, in-scope estate into a vulnerability
+  assessment plan and a prioritised findings report with remediation guidance. Identification and
+  planning only: it never scans, tests or exploits, and it needs written authorisation and a scope
+  first. Use for "build a VAPT plan", "vulnerability assessment plan from Bitsight", "map our
+  attack surface findings", "prioritised findings report", and for "scan this host", "test this
+  server" or "write an exploit": it explains the gate and plans instead. Not for a full engagement
+  pack (rules of engagement, ATT&CK scenarios, breach and attack simulation): use
+  `security-test-plan`. Not for fixing: use `remediation-roadmap`. Not for one CVE: use
+  `cve-sweep`.
 metadata:
   version: "1.0.0"
 ---
@@ -76,19 +76,21 @@ handling) and the market or markets involved. Nothing else. The company is resol
    in the request or as a follow-up, and the agent is available, run it in the foreground on the
    delivered text and re-issue the answer: give it exactly that text, word for word and whole, the
    tool name and arguments behind each ref, and how you worked out each number you computed, never
-   retyped results or a retyped ledger. After the pass change only three things: apply its listed
-   corrections in its words, delete what it flagged, and fill the integers N and M. No new sentence
-   (no added opening line or summary), no rewording of a sentence it did not flag, no re-ordering;
-   anything else changed means the whole text goes back to it once, as a new foreground call. Never
-   end the turn or send an interim message while a pass is pending: do the pass, then answer once.
-   Put any closing offer or question above the appendix: the appendix comes last, and its last line
-   is exactly one of "Verified against tool results: yes, inline (independent check not run; say
-   "verify" for one)" (the default), "Verified against tool results: yes, by evidence-verifier (N
-   claims checked, M results re-pulled)" (only when it ran), "Verified against tool results: yes,
-   inline (no verifier available)" (no such agent in the session) or "Verified against tool results:
-   no: <reason>" (only for a gap left in the delivered text). Every reply that reports a tool result
-   carries this appendix, a first-stage, partial or degraded answer included: if the data looks
-   unreliable, say so in the appendix, never skip it. The authorisation and the scope are recorded as "supplied by the user".
+   retyped results or a retyped ledger. After the pass, copy the text you gave it into the reply
+   unchanged and make only three kinds of edit: replace each wording it corrected with its
+   correction, exactly; delete what it flagged; fill the integers N and M. Do not rewrite headings,
+   order, bullets or tables; no new sentence (no added opening line or summary) and no rewording of
+   a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
+   new foreground call. Never end the turn or send an interim message while a pass is pending: do
+   the pass, then answer once. Put any closing offer or question above the appendix: the appendix
+   comes last, and its last line is exactly one of "Verified against tool results: yes, inline
+   (independent check not run; say "verify" for one)" (the default), "Verified against tool results:
+   yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran), "Verified
+   against tool results: yes, inline (no verifier available)" (no such agent in the session) or
+   "Verified against tool results: no: <reason>" (only for a gap left in the delivered text). Every
+   reply that reports a tool result carries this appendix, a first-stage, partial or degraded answer
+   included: if the data looks unreliable, say so in the appendix, never skip it. The authorisation
+   and the scope are recorded as "supplied by the user".
 
 8. **Deliver** in chat as Markdown. Write no file unless the user asked for one; if they did and
    a `docx` or `xlsx` skill is available, use it. Offer `security-test-plan` for the full engagement pack,

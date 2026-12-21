@@ -13,9 +13,9 @@ const { validateArgs, ValidationError } = require("../lib/validate");
 const { createLedger } = require("../lib/ledger");
 const { certificateRow } = require("../lib/tools/company");
 
-const G = "a940bb61-33c4-42c9-9231-c8194c305db3";
-const SUB = "e76e5c69-86ce-465d-9973-e432a0e0e0a6"; // a subsidiary in fixtures/users-current.json
-const VENDOR = "ff841727-20b0-4dbc-9657-9f14a25326f0";
+const G = "5a3b1e00-0000-4000-8000-000000000010";
+const SUB = "5a3b1e00-0000-4000-8000-000000000070"; // a subsidiary in fixtures/users-current.json
+const VENDOR = "5a3b1e00-0000-4000-8000-000000000004";
 const T = "11111111-2222-4333-8444-555555555555";
 const R = "/ratings";
 const TB = "b".repeat(40);
@@ -575,7 +575,7 @@ test("the own organisation and its subsidiaries are marked wherever portfolio co
     { guid: G, name: "Example Co, Inc.", primary_domain: "example-co.example", subscription_type: { name: "My Company", slug: "my_company" } },
     { guid: SUB, name: "Example Co Guest network", subscription_type: { name: "MySubsidiary", slug: "my_subsidiary" } },
     { guid: VENDOR, name: "A vendor", subscription_type: { name: "Continuous Monitoring", slug: "continuous_monitoring" } },
-    { guid: "0af43db0-1632-4c57-bb57-826f7b0de676", name: "No subscription field" },
+    { guid: "5a3b1e00-0000-4000-8000-000000000001", name: "No subscription field" },
   ];
   const threatRows = [G, SUB, VENDOR].map((g) => ({ company_guid: g, company_name: `n-${g.slice(0, 4)}`, exposure_detection: "EXPOSED", evidence_tags: [] }));
   const table = {

@@ -12,9 +12,9 @@ returns results tagged with the canonical name.
 Why this is a rule rather than a preference: an unrecognised `risk_vector` slug does **not** produce
 an error. Bitsight returns **HTTP 200 with an empty result set**, which is indistinguishable from a
 company having no findings. Verified on 3 August 2026 against a company graded **F** on that very
-vector with 210 open findings, and still true on 16 November 2026. Since 1.0 the server checks
+vector with 210 open findings, and still true on 16 November 2026. The server checks
 `risk_vector` against Bitsight's own list of 21 slugs and refuses an unknown one before sending
-anything, so this failure now shows as a tool error. It is still how the raw API behaves (see
+anything, so this failure shows as a tool error. It is still how the raw API behaves (see
 [`transport.md`](transport.md)), and other filters still fail silently: if a filtered call returns
 zero, treat it as suspect and cross-check against `bitsight_get_findings_summary` before reporting
 a clean result.

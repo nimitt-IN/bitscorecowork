@@ -79,8 +79,7 @@ function parseProvenance(text) {
 /**
  * Every Markdown file under the reference tree, as a path relative to it.
  *
- * Recursive since 1.0.0, when the library was split into `rules/`, `india/`, `us/`, `eu/` and
- * `markets/`. An index or a rules file states no regulatory fact of its own, but it is still read
+ * Recursive: the library is split into `rules/`, `india/`, `us/`, `eu/` and `markets/`. An index or a rules file states no regulatory fact of its own, but it is still read
  * by a skill before anything else, so it carries a block like the rest: a file with no block is a
  * file nobody has promised to look at again.
  */

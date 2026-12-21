@@ -1,12 +1,12 @@
 {
  "links": {
-  "next": "https://api.bitsighttech.com/ratings/v1/companies/a940bb61-33c4-42c9-9231-c8194c305db3/assets?limit=3&offset=3",
+  "next": "https://api.bitsighttech.com/ratings/v1/companies/5a3b1e00-0000-4000-8000-000000000010/assets?limit=3&offset=3",
   "previous": null
  },
  "count": 23229,
  "results": [
   {
-   "temporary_id": "tN0i7cUlKZcf32bcbbe04cec134c6c183f8c76bed9e7ab8c0b30e4d77613e600c592938b87",
+   "temporary_id": "exampleasset0000AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
    "asset": "203.0.113.31",
    "asset_type": "IP",
    "identifier": null,
@@ -17,7 +17,7 @@
    "country_code": "PT",
    "country": "Portugal",
    "hosted_by": {
-    "guid": "27b0477f-cb01-4dcc-88a6-b79a5d8b371d",
+    "guid": "5a3b1e00-0000-4000-8000-000000000011",
     "name": "Example Hosting 1"
    },
    "importance": 1.0,
@@ -36,7 +36,7 @@
     "SMTPS"
    ],
    "origin_subsidiary": {
-    "guid": "25a91ecd-4af6-4a6b-8227-b6c8be8f9411",
+    "guid": "5a3b1e00-0000-4000-8000-000000000012",
     "name": "Example Co Guest network"
    },
    "findings": {
@@ -50,16 +50,16 @@
    },
    "threats": {
     "rolledup_observation_ids": [
-     "me3MdMo40v0wjQG88dl1hg==",
-     "Im-iXDqu51GoTdmpE7TFbw==",
-     "iybzfkzy1APF3C-16v6rIA=="
+     "exampleobservation0001==",
+     "exampleobservation0002==",
+     "exampleobservation0003=="
     ],
     "evidence_keys": [
      "203.0.113.31:443"
     ]
    },
    "tags": [
-    "PURE 2.0"
+    "Group A1"
    ],
    "overrides": {
     "importance": "high"
@@ -166,7 +166,7 @@
    "is_in_guest_network": false
   },
   {
-   "temporary_id": "tN0i7cUlKZ0bfe0207c47d9391760c8631db319a4966ec5d6ef79556100bb89b3341ff15e2",
+   "temporary_id": "exampleasset0004AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
    "asset": "203.0.113.32",
    "asset_type": "IP",
    "identifier": null,
@@ -177,7 +177,7 @@
    "country_code": "PT",
    "country": "Portugal",
    "hosted_by": {
-    "guid": "27b0477f-cb01-4dcc-88a6-b79a5d8b371d",
+    "guid": "5a3b1e00-0000-4000-8000-000000000011",
     "name": "Example Hosting 2"
    },
    "importance": 1.0,
@@ -196,7 +196,7 @@
     "SMTPS"
    ],
    "origin_subsidiary": {
-    "guid": "25a91ecd-4af6-4a6b-8227-b6c8be8f9411",
+    "guid": "5a3b1e00-0000-4000-8000-000000000012",
     "name": "Example Co Guest network"
    },
    "findings": {
@@ -210,14 +210,14 @@
    },
    "threats": {
     "rolledup_observation_ids": [
-     "rrVluq9qYTJpdBSn9EdYjA==",
-     "_knSPrrRVnT3yBrsW6NQWA==",
-     "pPbUnvX3beqlUynu7svvnw=="
+     "exampleobservation0005==",
+     "exampleobservation0006==",
+     "exampleobservation0007=="
     ],
     "evidence_keys": []
    },
    "tags": [
-    "PURE 2.0"
+    "Group A1"
    ],
    "overrides": {
     "importance": "medium"
@@ -324,7 +324,7 @@
    "is_in_guest_network": false
   },
   {
-   "temporary_id": "tN0i7cUlKZd579af08cd313d91c45dcba20fcbe384462f1bd2777736c79c68862ed977267a",
+   "temporary_id": "exampleasset0008AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
    "asset": "203.0.113.168",
    "asset_type": "IP",
    "identifier": null,
@@ -335,7 +335,7 @@
    "country_code": "PT",
    "country": "Portugal",
    "hosted_by": {
-    "guid": "27b0477f-cb01-4dcc-88a6-b79a5d8b371d",
+    "guid": "5a3b1e00-0000-4000-8000-000000000011",
     "name": "Example Hosting 3"
    },
    "importance": 1.0,
@@ -355,7 +355,7 @@
     "SSH "
    ],
    "origin_subsidiary": {
-    "guid": "25a91ecd-4af6-4a6b-8227-b6c8be8f9411",
+    "guid": "5a3b1e00-0000-4000-8000-000000000012",
     "name": "Example Co Guest network"
    },
    "findings": {
@@ -369,16 +369,16 @@
    },
    "threats": {
     "rolledup_observation_ids": [
-     "VFkkNWUVN7UzMWIw-xew8A==",
-     "EhTRbQRE6SbEqTWguQgOgA==",
-     "mnxh-Q5bF8b_7X-3X7_wmA=="
+     "exampleobservation0009==",
+     "exampleobservation0010==",
+     "exampleobservation0011=="
     ],
     "evidence_keys": []
    },
    "tags": [
-    "PURE 2.0",
-    "Works",
-    "asvascasdbdwafs"
+    "Group A1",
+    "Tag-E",
+    "example-tag-f01"
    ],
    "overrides": {
     "importance": "critical"

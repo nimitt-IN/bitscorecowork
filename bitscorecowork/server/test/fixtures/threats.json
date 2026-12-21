@@ -6,7 +6,7 @@
  "count": 29395,
  "results": [
   {
-   "guid": "f1f7d8e0-0cfc-456d-8568-813788f83c96",
+   "guid": "5a3b1e00-0000-4000-8000-000000000058",
    "name": "CISA Known Exploited Vulnerabilities",
    "first_seen_date": "2019-04-12",
    "last_seen_date": "2026-12-17",
@@ -81,7 +81,7 @@
    "evidence_certainty": "CONFIRMED"
   },
   {
-   "guid": "eaf91129-f32d-43aa-bece-2c09451ec9ed",
+   "guid": "5a3b1e00-0000-4000-8000-000000000060",
    "name": "CVE-2026-123633",
    "first_seen_date": "2018-08-06",
    "last_seen_date": "2026-12-13",
@@ -120,7 +120,7 @@
    "evidence_certainty": "LIKELY"
   },
   {
-   "guid": "9cf19ed1-3567-4b5c-be9a-5ede1455b4ef",
+   "guid": "5a3b1e00-0000-4000-8000-000000000061",
    "name": "NGINX2Root",
    "first_seen_date": "2018-08-06",
    "last_seen_date": "2026-12-13",

@@ -1,7 +1,7 @@
 # Six further markets: UK, Australia, New Zealand, Singapore, UAE, Canada
 
 > **Generated from bitscore.in's register. Do not edit by hand: re-run `node scripts/sync-register.mjs`.**
-> Generated: 2026-12-19 (UTC). Each row carries the date bitscore.in last verified it at the issuing body's
+> Generated: 2026-12-21 (UTC). Each row carries the date bitscore.in last verified it at the issuing body's
 > own text. Nothing here was re-read for the plugin, and nothing has been added to what the register
 > returned.
 
@@ -16,12 +16,12 @@ Union are written by hand from each regulator's own text and live in [`../india/
 
 | Market | File | Instruments | Incident clocks | Oldest verification |
 | --- | --- | --- | --- | --- |
-| United Kingdom | [`uk.md`](uk.md) | 8 | 8 | 2026-11-16 |
-| Australia | [`au.md`](au.md) | 6 | 8 | 2026-11-16 |
-| New Zealand | [`nz.md`](nz.md) | 2 | 2 | 2026-11-16 |
-| Singapore | [`sg.md`](sg.md) | 7 | 7 | 2026-11-16 |
-| United Arab Emirates | [`ae.md`](ae.md) | 5 | 6 | 2026-11-16 |
-| Canada | [`ca.md`](ca.md) | 6 | 5 | 2026-11-16 |
+| United Kingdom | [`uk.md`](uk.md) | 8 | 8 | 2026-12-13 |
+| Australia | [`au.md`](au.md) | 6 | 8 | 2026-12-13 |
+| New Zealand | [`nz.md`](nz.md) | 2 | 2 | 2026-12-13 |
+| Singapore | [`sg.md`](sg.md) | 7 | 7 | 2026-12-13 |
+| United Arab Emirates | [`ae.md`](ae.md) | 5 | 6 | 2026-12-13 |
+| Canada | [`ca.md`](ca.md) | 6 | 5 | 2026-12-13 |
 
 ## Clocks that state a period
 
@@ -98,6 +98,6 @@ The applicability questions the register asks, in its own words.
 
 <!-- provenance
 mirrors: bitscore.in connector (generated)
-verified: 2026-11-16
-next-review: 2027-02-28
+verified: 2026-12-13
+next-review: 2027-03-27
 -->

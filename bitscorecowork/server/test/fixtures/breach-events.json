@@ -6,7 +6,7 @@
  "count": 10,
  "results": [
   {
-   "guid": "c636dba4-ed78-4c8c-8083-48247680db6b",
+   "guid": "5a3b1e00-0000-4000-8000-000000000017",
    "source": "Public Disclosure",
    "date": "2026-11-23T00:00:00Z",
    "headline": null,
@@ -16,7 +16,7 @@
    "source_url": null,
    "companies": [
     {
-     "guid": "0af43db0-1632-4c57-bb57-826f7b0de676",
+     "guid": "5a3b1e00-0000-4000-8000-000000000001",
      "name": "Northwind Systems Limited",
      "domain": "northwind-systems-limited.example"
     }
@@ -62,7 +62,7 @@
    "source_verified": true
   },
   {
-   "guid": "0633d105-6ad4-49d5-8312-0f18e8d8ea67",
+   "guid": "5a3b1e00-0000-4000-8000-000000000016",
    "source": "Ransomware Leak Site",
    "date": "2026-11-09T00:00:00Z",
    "headline": "Company attacked by Example Ransom ransomware group",
@@ -72,7 +72,7 @@
    "source_url": null,
    "companies": [
     {
-     "guid": "0af43db0-1632-4c57-bb57-826f7b0de676",
+     "guid": "5a3b1e00-0000-4000-8000-000000000001",
      "name": "Northwind Systems Limited",
      "domain": "northwind-systems-limited.example"
     }
@@ -118,7 +118,7 @@
    "source_verified": false
   },
   {
-   "guid": "180d865e-4a77-42de-85f4-02defc8f677a",
+   "guid": "5a3b1e00-0000-4000-8000-000000000018",
    "source": "Public Disclosure",
    "date": "2024-09-01T00:00:00Z",
    "headline": null,
@@ -128,12 +128,12 @@
    "source_url": null,
    "companies": [
     {
-     "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+     "guid": "5a3b1e00-0000-4000-8000-000000000010",
      "name": "Example Co, Inc.",
      "domain": "example-co-inc.example"
     },
     {
-     "guid": "ff841727-20b0-4dbc-9657-9f14a25326f0",
+     "guid": "5a3b1e00-0000-4000-8000-000000000004",
      "name": "Example Co Lab",
      "domain": "example-co-lab.example"
     }
@@ -227,7 +227,7 @@
    "source_verified": true
   },
   {
-   "guid": "e2dc44b6-0739-401b-ad9a-ae8fdfe422e9",
+   "guid": "5a3b1e00-0000-4000-8000-000000000019",
    "source": "Public Disclosure",
    "date": "2024-07-27T00:00:00Z",
    "headline": null,
@@ -237,7 +237,7 @@
    "source_url": null,
    "companies": [
     {
-     "guid": "9da04bbc-742f-4c34-a022-ab8f01f38792",
+     "guid": "5a3b1e00-0000-4000-8000-000000000020",
      "name": "Harbour Bank Group",
      "domain": "harbour-bank-group.example"
     }
@@ -267,7 +267,7 @@
    "source_verified": true
   },
   {
-   "guid": "c654f444-9dc2-42d7-9e78-63d2562b1ba8",
+   "guid": "5a3b1e00-0000-4000-8000-000000000021",
    "source": "Public Disclosure",
    "date": "2023-06-04T00:00:00Z",
    "headline": null,
@@ -277,7 +277,7 @@
    "source_url": null,
    "companies": [
     {
-     "guid": "1368fef8-14bf-4252-a8ac-eda66f4877c9",
+     "guid": "5a3b1e00-0000-4000-8000-000000000022",
      "name": "Lakeside Life Insurance Company Ltd.",
      "domain": "lakeside-life-insurance-company-ltd.example"
     }
@@ -299,7 +299,7 @@
    "source_verified": true
   },
   {
-   "guid": "0bb97838-31be-4f2b-a875-887811fc0f29",
+   "guid": "5a3b1e00-0000-4000-8000-000000000023",
    "source": "Public Disclosure",
    "date": "2021-09-01T00:00:00Z",
    "headline": null,
@@ -309,7 +309,7 @@
    "source_url": null,
    "companies": [
     {
-     "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+     "guid": "5a3b1e00-0000-4000-8000-000000000010",
      "name": "Example Co, Inc.",
      "domain": "example-co-inc.example"
     }
@@ -403,7 +403,7 @@
    "source_verified": true
   },
   {
-   "guid": "af0e595b-ce81-4d07-b0bd-41bb39d5bf29",
+   "guid": "5a3b1e00-0000-4000-8000-000000000024",
    "source": "Public Disclosure",
    "date": "2021-01-18T00:00:00Z",
    "headline": null,
@@ -413,12 +413,12 @@
    "source_url": null,
    "companies": [
     {
-     "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+     "guid": "5a3b1e00-0000-4000-8000-000000000010",
      "name": "Example Co, Inc.",
      "domain": "example-co-inc.example"
     },
     {
-     "guid": "eed24cfa-c3ea-4467-aefa-89648881e277",
+     "guid": "5a3b1e00-0000-4000-8000-000000000025",
      "name": "Example Co Corporate",
      "domain": "example-co-corporate.example"
     }
@@ -512,7 +512,7 @@
    "source_verified": true
   },
   {
-   "guid": "816b283d-2f34-4a10-a8fa-8dbc75732e66",
+   "guid": "5a3b1e00-0000-4000-8000-000000000026",
    "source": "Public Disclosure",
    "date": "2020-12-28T00:00:00Z",
    "headline": null,
@@ -522,7 +522,7 @@
    "source_url": null,
    "companies": [
     {
-     "guid": "0af43db0-1632-4c57-bb57-826f7b0de676",
+     "guid": "5a3b1e00-0000-4000-8000-000000000001",
      "name": "Northwind Systems Limited",
      "domain": "northwind-systems-limited.example"
     }
@@ -568,7 +568,7 @@
    "source_verified": true
   },
   {
-   "guid": "33d8c42f-b9d1-4b33-ad75-f7ebb4f39335",
+   "guid": "5a3b1e00-0000-4000-8000-000000000027",
    "source": "Public Disclosure",
    "date": "2020-07-11T00:00:00Z",
    "headline": null,
@@ -578,7 +578,7 @@
    "source_url": null,
    "companies": [
     {
-     "guid": "9da04bbc-742f-4c34-a022-ab8f01f38792",
+     "guid": "5a3b1e00-0000-4000-8000-000000000020",
      "name": "Harbour Bank Group",
      "domain": "harbour-bank-group.example"
     }
@@ -608,7 +608,7 @@
    "source_verified": true
   },
   {
-   "guid": "1ca3561c-46aa-4183-954f-fd907c4b1ec9",
+   "guid": "5a3b1e00-0000-4000-8000-000000000028",
    "source": "Public Disclosure",
    "date": "2019-09-29T00:00:00Z",
    "headline": null,
@@ -618,7 +618,7 @@
    "source_url": null,
    "companies": [
     {
-     "guid": "19d16bf5-11a6-467b-b7b1-f5563daece69",
+     "guid": "5a3b1e00-0000-4000-8000-000000000029",
      "name": "Pollen Works, Inc.",
      "domain": "pollen-works-inc.example"
     }

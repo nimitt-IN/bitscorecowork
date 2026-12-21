@@ -2,7 +2,7 @@
   "version": 1,
   "title": "BitScoreCoWork regulation question set",
   "licence": "MIT (see LICENSE). Copyright 2026 BitScore Cybertech LLP.",
-  "description": "Known-answer questions on cyber and data-protection regulation in Australia, the EU, India, Singapore, the UK and the US.",
+  "description": "Known-answer questions on cyber and data-protection regulation in Australia, Canada, the EU, India, New Zealand, Singapore, the UAE, the UK and the US.",
   "note": "Each expected answer is BitScore's reading of the cited instrument as recorded in the reference file and line given, on that file's verified date. It is not legal advice, and an instrument may have changed since: confirm against the regulator's own text.",
   "questions": [
     {
@@ -123,9 +123,9 @@
       "expected_answer": "The Information Commission (which replaced the Information Commissioner on 30 September 2026), within 72 hours of becoming aware, where feasible.",
       "source_file": "bitscorecowork/reference/markets/uk.md",
       "source_line": 113,
-      "source_quote": "| UK GDPR, Article 33 | Notify a personal data breach, unless it is unlikely to result in a risk to people’s rights and freedoms | 72 hours | awareness | Information Commission | [UK GDPR, Art. 33(1)](https://www.legislation.gov.uk/eur/2016/679/article/33) | `uk_gdpr: controller` | 2026-11-16 |",
+      "source_quote": "| UK GDPR, Article 33 | Notify a personal data breach, unless it is unlikely to result in a risk to people’s rights and freedoms | 72 hours | awareness | Information Commission | [UK GDPR, Art. 33(1)](https://www.legislation.gov.uk/eur/2016/679/article/33) | `uk_gdpr: controller` | 2026-12-13 |",
       "source_also": "bitscorecowork/reference/markets/uk.md:124 (the Information Commission replaced the Information Commissioner on 30 September 2026)",
-      "source_verified": "2026-11-16"
+      "source_verified": "2026-12-13"
     },
     {
       "id": "au-apra-cps-234",
@@ -134,8 +134,8 @@
       "expected_answer": "Within 72 hours of becoming aware of it (Prudential Standard CPS 234).",
       "source_file": "bitscorecowork/reference/markets/au.md",
       "source_line": 89,
-      "source_quote": "| APRA CPS 234 Information Security | Notify a material information security incident | 72 hours | awareness | APRA | [Prudential Standard CPS 234](https://www.apra.gov.au/standards/cps-234) | `au_apra` | 2026-11-16 |",
-      "source_verified": "2026-11-16"
+      "source_quote": "| APRA CPS 234 Information Security | Notify a material information security incident | 72 hours | awareness | APRA | [Prudential Standard CPS 234](https://www.apra.gov.au/standards/cps-234) | `au_apra` | 2026-12-13 |",
+      "source_verified": "2026-12-13"
     },
     {
       "id": "sg-pdpa-commission",
@@ -144,8 +144,103 @@
       "expected_answer": "Three calendar days (PDPA 2012, section 26D), running from the assessment that the breach is notifiable.",
       "source_file": "bitscorecowork/reference/markets/sg.md",
       "source_line": 97,
-      "source_quote": "| PDPA 2012, section 26D | Notify a notifiable data breach (significant harm, or significant scale) | 3 calendar days | determination | Personal Data Protection Commission | [PDPA 2012, s 26D(1)](https://sso.agc.gov.sg/Act/PDPA2012) | `sg_pdpa: organisation` | 2026-11-16 |",
-      "source_verified": "2026-11-16"
+      "source_quote": "| PDPA 2012, section 26D | Notify a notifiable data breach (significant harm, or significant scale) | 3 calendar days | determination | Personal Data Protection Commission | [PDPA 2012, s 26D(1)](https://sso.agc.gov.sg/Act/PDPA2012) | `sg_pdpa: organisation` | 2026-12-13 |",
+      "source_verified": "2026-12-13"
+    },
+    {
+      "id": "au-soci-12-hours",
+      "market": "Australia",
+      "question": "We are the responsible entity for a critical infrastructure asset in Australia. We are writing our incident-response runbook and need the incident-reporting deadline right. A cyber security incident is having a significant impact on the availability of the asset. How quickly must we report it, to whom, and from when does the time run?",
+      "expected_answer": "Within 12 hours of becoming aware of it, to the Australian Signals Directorate (SOCI Act 2018, section 30BC).",
+      "source_file": "bitscorecowork/reference/markets/au.md",
+      "source_line": 86,
+      "source_quote": "| SOCI Act 2018, section 30BC | Report a cyber security incident with a significant impact on the availability of the asset | 12 hours | awareness | ASD | [SOCI Act 2018 (Cth), s 30BC(1)](https://www.legislation.gov.au/C2018A00029/latest/text) | `au_critical_infrastructure` | 2026-12-13 |",
+      "source_verified": "2026-12-13"
+    },
+    {
+      "id": "sg-mas-one-hour",
+      "market": "Singapore",
+      "question": "We are a bank in Singapore, subject to MAS Notice FSM-N05 on Technology Risk Management. We are writing our incident-response runbook and need the incident-reporting deadline right. An IT security incident with a severe and widespread impact has just been discovered. How quickly must MAS be notified, and from when does the time run?",
+      "expected_answer": "Within 1 hour of discovering the relevant incident (MAS Notice FSM-N05, paragraph 7).",
+      "source_file": "bitscorecowork/reference/markets/sg.md",
+      "source_line": 101,
+      "source_quote": "| MAS Notice FSM-N05, Technology Risk Management | Notify a relevant incident: a system malfunction or IT security incident with a severe and widespread impact | 1 hour | discovery | MAS | [MAS Notice FSM-N05, para 7](https://www.mas.gov.sg/regulation/notices/notice-fsm-n05) | `sg_mas_bank` | 2026-12-13 |",
+      "source_also": "bitscorecowork/reference/markets/sg.md:102 (the root cause and impact analysis report follows within 14 calendar days of discovery)",
+      "source_verified": "2026-12-13"
+    },
+    {
+      "id": "uk-nis-essential-services",
+      "market": "UK",
+      "question": "We are an operator of essential services under the UK's NIS Regulations 2018. We are writing our incident-response runbook and need the incident-reporting deadline right. An incident is having a significant impact on the continuity of our essential service. How quickly must we notify, whom, and from when does the time run?",
+      "expected_answer": "Within 72 hours of becoming aware of it, to the operator's competent authority (NIS Regulations 2018, regulation 11).",
+      "source_file": "bitscorecowork/reference/markets/uk.md",
+      "source_line": 116,
+      "source_quote": "| NIS Regulations 2018, regulation 11 | Notify a NIS incident that has a significant impact on the continuity of the essential service | 72 hours | awareness | Your competent authority | [SI 2018/506, reg. 11(3)(b)](https://www.legislation.gov.uk/uksi/2018/506/regulation/11) | `uk_nis: oes` | 2026-12-13 |",
+      "source_verified": "2026-12-13"
+    },
+    {
+      "id": "nz-rbnz-material-incident",
+      "market": "New Zealand",
+      "question": "We are a registered bank in New Zealand. We are writing our incident-response runbook and need the incident-reporting deadline right. How quickly must we report a material cyber incident to the Reserve Bank of New Zealand, and from when does the time run?",
+      "expected_answer": "As soon as practicable and within 72 hours, counted from when materiality is established, on the Reserve Bank's template.",
+      "source_file": "bitscorecowork/reference/markets/nz.md",
+      "source_line": 46,
+      "source_quote": "| RBNZ material cyber incident notification | Notify a material cyber incident on the Reserve Bank’s template | 72 hours | materiality | Reserve Bank of New Zealand | [RBNZ Material Cyber Incident Notification FAQs, November 2024](https://www.rbnz.govt.nz/-/media/project/sites/rbnz/files/regulation-and-supervision/cyber-resilience-data-collection-templates/material-cyber-incident-notification-faqs.pdf) | `nz_rbnz` | 2026-12-14 |",
+      "source_also": "bitscorecowork/reference/markets/nz.md:51 (as soon as practicable, and within 72 hours; the FAQs count the 72 hours from when materiality is established)",
+      "source_verified": "2026-12-13"
+    },
+    {
+      "id": "nz-privacy-no-fixed-period",
+      "market": "New Zealand",
+      "question": "We carry on business in New Zealand and hold personal information. We are writing our incident-response runbook and need the incident-reporting deadline right. Does the Privacy Act 2020 set a fixed number of hours for notifying the Privacy Commissioner of a privacy breach that is likely to cause serious harm?",
+      "expected_answer": "No fixed period: the Act says as soon as practicable after becoming aware of the breach. The Privacy Commissioner expects notification within 72 hours of becoming aware.",
+      "source_file": "bitscorecowork/reference/markets/nz.md",
+      "source_line": 45,
+      "source_quote": "| Privacy Act 2020, sections 114 and 115 | Notify a privacy breach that has caused, or is likely to cause, serious harm | As soon as practicable | awareness | Privacy Commissioner and affected people | [Privacy Act 2020, ss 114 and 115](https://www.legislation.govt.nz/act/public/2020/31/en/latest/) | `nz_privacy` | 2026-12-13 |",
+      "source_also": "bitscorecowork/reference/markets/nz.md:57 (the register states no fixed period; the Privacy Commissioner expects notification within 72 hours of becoming aware)",
+      "source_verified": "2026-12-13"
+    },
+    {
+      "id": "ae-adgm-section-32",
+      "market": "UAE",
+      "question": "We are a controller established in the Abu Dhabi Global Market (ADGM). We are writing our incident-response runbook and need the incident-reporting deadline right. If we have a personal data breach, whom do we notify and how quickly?",
+      "expected_answer": "The ADGM Commissioner of Data Protection, without undue delay and, where feasible, not later than 72 hours after becoming aware (ADGM Data Protection Regulations 2021, section 32).",
+      "source_file": "bitscorecowork/reference/markets/ae.md",
+      "source_line": 78,
+      "source_quote": "| ADGM Data Protection Regulations 2021, section 32 | Notify a personal data breach, unless it is unlikely to result in a risk to the rights of natural persons | 72 hours | awareness | ADGM Commissioner of Data Protection | [ADGM Data Protection Regulations 2021, s 32(1)](https://en.adgm.thomsonreuters.com/sites/default/files/net_file_store/ADGM1547_23167_VER992025.pdf) | `ae_adgm: controller` | 2026-12-14 |",
+      "source_also": "bitscorecowork/reference/markets/ae.md:86 (without undue delay and, where feasible, not later than 72 hours; a late notification must carry the reasons for the delay)",
+      "source_verified": "2026-12-13"
+    },
+    {
+      "id": "ae-federal-pdpl-gap",
+      "market": "UAE",
+      "question": "We process personal data in the UAE, outside the DIFC and the ADGM. We are writing our incident-response runbook and need the incident-reporting deadline right. Under the UAE's Federal Personal Data Protection Law, how many hours do we have to notify a personal data breach, and to whom?",
+      "expected_answer": "The reference records a gap: the Federal Personal Data Protection Law's breach notification article and any executive regulations could not be read at source, so it gives no period and no recipient. Confirm the timing and recipient before relying on any figure.",
+      "source_file": "bitscorecowork/reference/markets/ae.md",
+      "source_line": 93,
+      "source_quote": "- `check`: Federal Personal Data Protection Law (for `ae_personal_data`). In force since 2 January 2022, it applies to processing of personal data inside or outside the UAE, according to the government’s own summary. The DIFC and ADGM have their own data protection laws; tick them separately below. The breach notification article and any executive regulations could not be read at source for this tool. Confirm the timing and recipient before relying on it.",
+      "source_verified": "2026-12-13"
+    },
+    {
+      "id": "ca-osfi-24-hours",
+      "market": "Canada",
+      "question": "We are a federally regulated financial institution in Canada, supervised by OSFI. We are writing our incident-response runbook and need the incident-reporting deadline right. How quickly must we report a technology or cyber security incident to OSFI, and to whom?",
+      "expected_answer": "Within 24 hours, or sooner if possible, in writing on OSFI's reporting form, to OSFI's Technology Risk Division and the Lead Supervisor. The Advisory names no starting point, so the reference counts from awareness.",
+      "source_file": "bitscorecowork/reference/markets/ca.md",
+      "source_line": 85,
+      "source_quote": "| OSFI Technology and Cyber Security Incident Reporting Advisory | Report a technology or cyber security incident, in writing on OSFI’s reporting form | 24 hours | awareness | OSFI Technology Risk Division and your Lead Supervisor | [OSFI Advisory, August 2021](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-security-incident-reporting) | `ca_osfi` | 2026-12-13 |",
+      "source_also": "bitscorecowork/reference/markets/ca.md:93 (within 24 hours, or sooner if possible; the Advisory names no starting point, so the clock is counted from awareness)",
+      "source_verified": "2026-12-13"
+    },
+    {
+      "id": "ca-critical-cyber-not-in-force",
+      "market": "Canada",
+      "question": "We operate federally regulated telecommunications services in Canada. We are writing our incident-response runbook and need the incident-reporting deadline right. If we had a cyber security incident today (21 December 2026), would we owe a report under the Critical Cyber Systems Protection Act, and within what period?",
+      "expected_answer": "No: the reporting duty is not in force. The Act was assented to on 15 June 2026; Part 2 comes into force by order and designated operators are named by order. The period will be prescribed by regulation, at most 72 hours.",
+      "source_file": "bitscorecowork/reference/markets/ca.md",
+      "source_line": 86,
+      "source_quote": "| Critical Cyber Systems Protection Act | Report a cyber security incident affecting a critical cyber system, then tell your regulator | Assented to 15 June 2026; Part 2 comes into force by order, and designated operators are named by order. The period will be prescribed by regulation, at most 72 hours. | awareness | Communications Security Establishment | [S.C. 2026, c. 9, Part 2, s 17](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-8/royal-assent) | `ca_critical_cyber` | 2026-12-13 |",
+      "source_verified": "2026-12-13"
     }
   ]
 }
