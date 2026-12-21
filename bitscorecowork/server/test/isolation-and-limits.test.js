@@ -8,7 +8,7 @@ const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { EventEmitter } = require("node:events");
 const { PassThrough } = require("node:stream");
-const { fixture, SENTINEL, response, makeServer } = require("./helpers");
+const { fixture, fakeToken, SENTINEL, response, makeServer } = require("./helpers");
 const { guardResult, MAX_PAGE_CHARS } = require("../lib/compact");
 const { fetchAllPages, createHttp, CancelledError, BASE_URL } = require("../lib/http");
 const { createAuth } = require("../lib/auth");
@@ -42,7 +42,7 @@ test("a response in flight when the token changes is not cached for the new toke
   let releaseA;
   const gate = new Promise((resolve) => (releaseA = resolve));
   const s = makeServer({
-    env: { CLAUDE_PLUGIN_OPTION_BITSIGHT_API_TOKEN: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" },
+    env: { CLAUDE_PLUGIN_OPTION_BITSIGHT_API_TOKEN: fakeToken("a") },
     handler: async (url, init) => {
       const tenant = tokenOf(init).startsWith("aaaa") ? "tenant-A" : "tenant-B";
       if (url.pathname.endsWith("/findings/summaries")) {
@@ -54,7 +54,7 @@ test("a response in flight when the token changes is not cached for the new toke
   });
   const first = rpc(s, 1, "bitsight_get_findings_summary", { company_guid: G });
   await tick();
-  await rpc(s, 2, "bitsight_set_token", { token: "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb" });
+  await rpc(s, 2, "bitsight_set_token", { token: fakeToken("b") });
   releaseA();
   await first;
   const before = s.fetch.calls.length;
@@ -75,7 +75,7 @@ test("the cache is keyed by token generation, so a token set and cleared does no
   });
   const a = await s.call("bitsight_search_portfolio_company", { query: "x" });
   assert.equal(a.data.results[0].name, "config");
-  await s.call("bitsight_set_token", { token: "f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6" });
+  await s.call("bitsight_set_token", { token: fakeToken("f6") });
   assert.equal((await s.call("bitsight_search_portfolio_company", { query: "x" })).data.results[0].name, "session");
   await s.call("bitsight_clear_token");
   const before = s.fetch.calls.length;
@@ -86,13 +86,13 @@ test("the cache is keyed by token generation, so a token set and cleared does no
 test("capabilities probed while the token changes are discarded and never cached", async () => {
   let switched = false;
   const s = makeServer({
-    env: { CLAUDE_PLUGIN_OPTION_BITSIGHT_API_TOKEN: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" },
+    env: { CLAUDE_PLUGIN_OPTION_BITSIGHT_API_TOKEN: fakeToken("a") },
     handler: async (url, init) => {
       const token = tokenOf(init);
       if (url.pathname === `${R}/v1/users/current`) return response(200, fixture("users-current"));
       if (url.pathname.includes("/alerts") && !switched) {
         switched = true;
-        await s.server.callTool("bitsight_set_token", { token: "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb" });
+        await s.server.callTool("bitsight_set_token", { token: fakeToken("b") });
       }
       if (token.startsWith("bbbb") && url.pathname.includes("/threats")) return response(403, {});
       if (/\/insights$|\/reasons\/$/.test(url.pathname)) return response(200, []);
@@ -119,7 +119,7 @@ test("capabilities probed while the token changes are discarded and never cached
 
 // ---- the scrubber ------------------------------------------------------------------------
 
-const HEX = "0123456789abcdef0123456789abcdef01234567";
+const HEX = fakeToken("0123456789abcdef");
 
 test("a token echoed just before a truncation point leaves no prefix behind (error path)", async () => {
   for (const pad of [240, 255, 262, 270, 285, 291, 299]) {
@@ -164,8 +164,8 @@ test("the same on the success path, where strings are cut at 200, 280, 400 and 6
 });
 
 test("a session token that was replaced is still scrubbed from a response that arrives later", async () => {
-  const OLD = "01d01d01d01d01d01d01d01d01d01d01d01d01d0";
-  const NEW = "2e32e32e32e32e32e32e32e32e32e32e32e32e32";
+  const OLD = fakeToken("01d");
+  const NEW = fakeToken("2e3");
   let release;
   const gate = new Promise((resolve) => (release = resolve));
   const s = makeServer({
@@ -643,7 +643,7 @@ test("a broken stdout pipe ends the process quietly and cancels the work in flig
   const p = inProcess({ fetch: stalled(signals) });
   const env = process.env.CLAUDE_PLUGIN_OPTION_BITSIGHT_API_TOKEN;
   try {
-    p.server.ctx.auth.setSession("0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f");
+    p.server.ctx.auth.setSession(fakeToken("0f"));
     p.stdin.write(JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "bitsight_get_alerts", arguments: {} } }) + "\n");
     await tick(10);
     assert.equal(signals.length, 1);
@@ -663,7 +663,7 @@ test("after stdin closes, a stalled upstream is abandoned after the grace period
   const signals = [];
   const p = inProcess({ fetch: stalled(signals), graceMs: 40 });
   try {
-    p.server.ctx.auth.setSession("0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f");
+    p.server.ctx.auth.setSession(fakeToken("0f"));
     p.stdin.write(JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "bitsight_get_alerts", arguments: {} } }) + "\n");
     await tick(10);
     const closedAt = Date.now();
@@ -773,7 +773,7 @@ function happyHandler(url) {
   });
 }
 const HAPPY_ARGS = {
-  bitsight_set_token: { token: "9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e" },
+  bitsight_set_token: { token: fakeToken("9e") },
   bitsight_get_attribution_reasons: { company_guid: G, domain: "example.com" },
   bitscore_incident_deadlines: { india: { sector: "none" }, global: { nis2: true } },
   bitscore_cscrf_category: { entity_type: "mii" },
@@ -811,7 +811,7 @@ test("every request the whole tool suite builds goes where it should, and nothin
     assert.equal(c.url.username + c.url.password + c.url.hash, "", c.url.href);
     assert.match(c.headers.Authorization, /^Basic /);
   }
-  const tokens = [SENTINEL, "9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e"];
+  const tokens = [SENTINEL, fakeToken("9e")];
   for (const c of bitscore) {
     assert.equal(c.url.origin, "https://www.bitscore.in", c.url.href);
     assert.ok(c.url.pathname.startsWith("/api/connector/"), c.url.href);

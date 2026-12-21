@@ -12,7 +12,7 @@ const { shapeStatistics, statisticsDelta } = require("../lib/tools/portfolio");
 const { summariseCvmPlan } = require("../lib/tools/remediation");
 const { cleanToken, createAuth } = require("../lib/auth");
 const { createLedger } = require("../lib/ledger");
-const { fixture } = require("./helpers");
+const { fixture, fakeToken } = require("./helpers");
 
 test("severityCategoryFilter maps a floor to Bitsight's category list", () => {
   assert.equal(v.severityCategoryFilter("severe"), "severe");
@@ -462,14 +462,14 @@ test("cleanToken ignores empty values and unexpanded placeholders; both env name
   assert.equal(cleanToken(undefined), null);
   assert.equal(cleanToken("${user_config.bitsight_api_token}"), null);
   assert.equal(createAuth({ env: {} }).source(), "none");
-  assert.equal(createAuth({ env: { CLAUDE_PLUGIN_OPTION_BITSIGHT_API_TOKEN: "ac0ac0ac0ac0ac0ac0ac0ac0ac0ac0ac0ac0ac01" } }).source(), "plugin_config");
-  assert.equal(createAuth({ env: { BITSIGHT_API_TOKEN_FROM_PLUGIN: "bc0bc0bc0bc0bc0bc0bc0bc0bc0bc0bc0bc0bc02" } }).current(), "bc0bc0bc0bc0bc0bc0bc0bc0bc0bc0bc0bc0bc02");
+  assert.equal(createAuth({ env: { CLAUDE_PLUGIN_OPTION_BITSIGHT_API_TOKEN: fakeToken("ac0") } }).source(), "plugin_config");
+  assert.equal(createAuth({ env: { BITSIGHT_API_TOKEN_FROM_PLUGIN: fakeToken("bc0") } }).current(), fakeToken("bc0"));
   assert.equal(createAuth({ env: { BITSIGHT_API_TOKEN_FROM_PLUGIN: "${user_config.bitsight_api_token}" } }).source(), "none");
   assert.equal(createAuth({ env: { BITSIGHT_API_TOKEN: "c" } }).source(), "none", "no other variable is read");
-  const auth = createAuth({ env: { CLAUDE_PLUGIN_OPTION_BITSIGHT_API_TOKEN: "cf9cf9cf9cf9cf9cf9cf9cf9cf9cf9cf9cf9cf91" } });
-  auth.setSession("5e55e55e55e55e55e55e55e55e55e55e55e55e52");
+  const auth = createAuth({ env: { CLAUDE_PLUGIN_OPTION_BITSIGHT_API_TOKEN: fakeToken("cf9") } });
+  auth.setSession(fakeToken("5e5"));
   assert.equal(auth.source(), "session");
-  assert.equal(auth.current(), "5e55e55e55e55e55e55e55e55e55e55e55e55e52");
+  assert.equal(auth.current(), fakeToken("5e5"));
   assert.equal(auth.clearSession(), true);
   assert.equal(auth.clearSession(), false);
   assert.equal(auth.source(), "plugin_config");

@@ -13,6 +13,9 @@ const fixture = (name) => JSON.parse(fs.readFileSync(path.join(FIXTURES, `${name
 const SENTINEL = "5e471e15e471e19f3c1e7a5b2d4c68a0b1c2d3e4";
 const SENTINEL_FORMS = [SENTINEL, Buffer.from(`${SENTINEL}:`).toString("base64")];
 
+/** A token-shaped test value (40 characters) built from a short seed. */
+const fakeToken = (seed) => seed.repeat(40).slice(0, 40);
+
 function response(status, body, headers = {}) {
   const text = typeof body === "string" ? body : JSON.stringify(body);
   const lower = Object.fromEntries(Object.entries(headers).map(([k, v]) => [k.toLowerCase(), String(v)]));
@@ -100,4 +103,4 @@ function makeServer({ handler, env = { CLAUDE_PLUGIN_OPTION_BITSIGHT_API_TOKEN: 
   return { server, call, fetch, written, logged, sleeps };
 }
 
-module.exports = { fixture, SENTINEL, SENTINEL_FORMS, response, fakeFetch, routes, makeServer, FIXTURES };
+module.exports = { fakeToken, fixture, SENTINEL, SENTINEL_FORMS, response, fakeFetch, routes, makeServer, FIXTURES };
