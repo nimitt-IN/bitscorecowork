@@ -389,7 +389,7 @@ test("retryAfterMs reads seconds and HTTP dates", () => {
 });
 
 test("pathSegment refuses anything that could change the request path", () => {
-  assert.equal(pathSegment("a940bb61-33c4-42c9-9231-c8194c305db3", "company_guid"), "a940bb61-33c4-42c9-9231-c8194c305db3");
+  assert.equal(pathSegment("5a3b1e00-0000-4000-8000-000000000010", "company_guid"), "5a3b1e00-0000-4000-8000-000000000010");
   assert.equal(pathSegment("computer_network_security", "industry_slug"), "computer_network_security");
   for (const bad of ["..", ".", "../v1", "a/b", "a%2Fb", "a?b=c", "a#b", "", " ", "a b", "-x", "_x", "x".repeat(129), 5, null, undefined, {}]) {
     assert.throws(() => pathSegment(bad, "company_guid"), /company_guid is not a valid identifier/, `should refuse ${JSON.stringify(bad)}`);

@@ -340,7 +340,7 @@ module.exports = [
     title: "Portfolio",
     annotations: READ_ONLY,
     description:
-      "Portfolio companies. `summaries['my-company']` is the own organisation's GUID. `fetch_all` pages server-side, 200 a call, as `columns` and `rows`.",
+      "Portfolio companies. `fetch_all` pages server-side, 200 a call, as `columns` and `rows`.",
     inputSchema: {
       type: "object",
       properties: {

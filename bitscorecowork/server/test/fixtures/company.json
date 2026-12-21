@@ -1,5 +1,5 @@
 {
- "guid": "a940bb61-33c4-42c9-9231-c8194c305db3",
+ "guid": "5a3b1e00-0000-4000-8000-000000000010",
  "custom_id": "1",
  "name": "Example Co, Inc.",
  "description": "Example Co Technologies LLC develops risk analysis software solutions.",
@@ -13,7 +13,7 @@
  "homepage": "http://www.example-co.example",
  "primary_domain": "example-co.example",
  "type": "CURATED",
- "display_url": "https://service.bitsighttech.com/app/spm/company/a940bb61-33c4-42c9-9231-c8194c305db3/overview/",
+ "display_url": "https://service.bitsighttech.com/app/spm/company/5a3b1e00-0000-4000-8000-000000000010/overview/",
  "rating_details": {
   "botnet_infections": {
    "name": "Botnet Infections",
@@ -981,7 +981,7 @@
  "is_bundle": false,
  "rating_industry_median": "below",
  "primary_company": {
-  "guid": "93bfecef-a444-47b8-bdc4-947f4518b018",
+  "guid": "5a3b1e00-0000-4000-8000-000000000030",
   "name": "Example Co, LAB AWS"
  },
  "is_primary": false,

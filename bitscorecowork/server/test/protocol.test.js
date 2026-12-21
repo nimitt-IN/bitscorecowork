@@ -205,6 +205,18 @@ test("tools/list: every tool has a title, annotations and a schema, inside the s
       "bitscore_get_instrument", "bitscore_cscrf_category", "bitscore_cyber_weather_headlines", "bitscore_evidence_ledger"]) {
       assert.ok(tools.find((t) => t.name === name)?.outputSchema, `${name} should declare an outputSchema`);
     }
+    // The register lookups publish each top-level flag and figure as a typed property.
+    const typed = (name, type) => Object.entries(tools.find((t) => t.name === name).inputSchema.properties).filter(([, spec]) => spec.type === type).map(([key]) => key);
+    assert.equal(typed("bitscore_find_regulations", "boolean").length, 36);
+    for (const flag of ["india_operations", "india_personal_data", "india_listed", "india_financial_regulated", "nydfs", "eu_personal_data", "uk_personal_data", "au_apra", "nz_rbnz", "sg_mas_bank", "ae_difc", "ca_frfi"]) {
+      assert.ok(typed("bitscore_find_regulations", "boolean").includes(flag), `${flag} is not a typed boolean`);
+    }
+    assert.deepEqual(typed("bitscore_cscrf_category", "number"), ["registered_clients", "clientele_trading_volume", "collateral_with_ccs", "aum", "corpus", "auc", "folios"]);
+    for (const name of ["bitscore_find_regulations", "bitscore_cscrf_category"]) {
+      const schema = tools.find((t) => t.name === name).inputSchema;
+      assert.equal(schema.propertyNames, undefined, `${name} publishes an untyped argument`);
+      assert.equal(schema.additionalProperties, undefined, `${name} publishes an untyped argument`);
+    }
     for (const t of tools.filter((x) => x.name.startsWith("bitscore_") && /regulations|deadlines|instrument|cscrf/.test(x.name))) {
       assert.match(t.description, /Sends only these (flags|arguments|figures)/, `${t.name} must say what it sends`);
     }

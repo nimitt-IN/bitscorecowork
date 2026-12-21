@@ -6,7 +6,7 @@
  "count": 23749,
  "results": [
   {
-   "temporary_id": "synthetic",
+   "temporary_id": "exampleas",
    "affects_rating": true,
    "impact_end_date": null,
    "impacts_risk_vector_grade": true,
@@ -130,7 +130,7 @@
     "dest_port": 0,
     "rollup_end_date": "2026-12-18",
     "rollup_start_date": "2026-11-05",
-    "searchable_details": "(synthetic)"
+    "searchable_details": "(exampleas)"
    },
    "evidence_key": "100000000000000047514",
    "first_seen": "2026-11-05",
@@ -139,16 +139,16 @@
    "risk_category": "Diligence",
    "risk_vector": "ssl_certificates",
    "risk_vector_label": "SSL Certificates",
-   "rolledup_observation_id": "synthetic==",
+   "rolledup_observation_id": "exampleob==",
    "severity": 1.0,
    "severity_category": "minor",
    "tags": [
     "Data Center 1",
     "Development Server",
     "Guest WiFi",
-    "PURE 2.0",
+    "Group A1",
     "Phone Network",
-    "Vida"
+    "T-D1"
    ],
    "asset_overrides": [],
    "duration": null,
@@ -169,7 +169,7 @@
    "ttp_ai_enabled": false
   },
   {
-   "temporary_id": "synthetic",
+   "temporary_id": "exampleas",
    "affects_rating": true,
    "impact_end_date": null,
    "impacts_risk_vector_grade": true,
@@ -329,7 +329,7 @@
     "dest_port": 0,
     "rollup_end_date": "2026-12-18",
     "rollup_start_date": "2025-09-26",
-    "searchable_details": "(synthetic)"
+    "searchable_details": "(exampleas)"
    },
    "evidence_key": "100000000000000071271",
    "first_seen": "2025-09-26",
@@ -338,16 +338,16 @@
    "risk_category": "Diligence",
    "risk_vector": "ssl_certificates",
    "risk_vector_label": "SSL Certificates",
-   "rolledup_observation_id": "synthetic==",
+   "rolledup_observation_id": "exampleob==",
    "severity": 8.0,
    "severity_category": "material",
    "tags": [
     "Data Center 1",
     "Development Server",
     "Guest WiFi",
-    "PURE 2.0",
+    "Group A1",
     "Phone Network",
-    "Vida"
+    "T-D1"
    ],
    "asset_overrides": [],
    "duration": null,
@@ -368,7 +368,7 @@
    "ttp_ai_enabled": false
   },
   {
-   "temporary_id": "synthetic",
+   "temporary_id": "exampleas",
    "affects_rating": true,
    "impact_end_date": null,
    "impacts_risk_vector_grade": true,
@@ -434,7 +434,7 @@
     "dest_port": 0,
     "rollup_end_date": "2026-12-18",
     "rollup_start_date": "2026-11-22",
-    "searchable_details": "(synthetic)"
+    "searchable_details": "(exampleas)"
    },
    "evidence_key": "100000000000000095028",
    "first_seen": "2026-11-22",
@@ -443,7 +443,7 @@
    "risk_category": "Diligence",
    "risk_vector": "ssl_certificates",
    "risk_vector_label": "SSL Certificates",
-   "rolledup_observation_id": "synthetic==",
+   "rolledup_observation_id": "exampleob==",
    "severity": 6.0,
    "severity_category": "moderate",
    "tags": [],

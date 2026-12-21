@@ -1,17 +1,15 @@
 ---
 name: incident-notify
 description: >
-  After a cyber incident, answers "what do we have to report, to whom, and by when?"
-  and drafts each notification. Returns every regulatory clock as an absolute
-  date-time, shortest first, with trigger, recipient, channel and citation from
-  BitScore's live register (India, US, EU, UK, Australia, New Zealand, Singapore,
-  UAE, Canada), then marked drafts for the compliance and legal team. Works without
-  a Bitsight token. Use for "we've had an incident", "draft our CERT-In report",
-  "are we required to report this", "do we have to report this, yes or no",
-  "DORA major incident", "8-K cyber disclosure",
-  "GDPR 72 hours", or any question about an incident-reporting deadline. Not for a
-  simulated exercise: use `tabletop`. Not for a breach at a vendor: use
-  `vendor-breach`. Not for which regulations apply in general: use `regmap`.
+  After a cyber incident, answers "what do we have to report, to whom, and by when?": every
+  regulatory clock as an absolute date-time with trigger, recipient and citation from BitScore's
+  live register (India, US, EU, UK, Australia, New Zealand, Singapore, UAE, Canada), then draft
+  notifications. Works without a Bitsight token. Use for "we've had an incident", "draft our
+  CERT-In report", "are we legally required to report this, yes or no?", "DORA major incident",
+  "8-K cyber disclosure", "GDPR 72 hours", or any question about an incident-reporting deadline or
+  step under a regulator's rules, for a live incident or a runbook. Not for a simulated exercise:
+  use `tabletop`. Not for a breach at a vendor: use `vendor-breach`. Not for which regulations
+  apply in general: use `regmap`.
 metadata:
   version: "1.0.0"
 ---
@@ -170,23 +168,24 @@ Your time zone for the deadlines is the user's unless they name another.
     be sent); then check it. If an `evidence-verifier` agent is available in this session, the pass
     MUST be done by it, in the foreground: give it exactly that text, word for word and whole, the
     tool name and arguments behind each ref, and how you worked out each number you computed, never
-    retyped results or a retyped ledger. After the pass change only three things: apply its listed
-    corrections in its words, delete what it flagged, and fill the integers N and M. No new sentence
-    (no added opening line or summary), no rewording of a sentence it did not flag, no re-ordering;
-    anything else changed means the whole text goes back to it once, as a new foreground call. Never
-    end the turn or send an interim message while a pass is pending: do the pass, then answer once.
-    Inline checking is allowed only when no such agent exists. Put any closing offer or question
-    above the appendix: the appendix comes last, and its last line is exactly one of "Verified
-    against tool results: yes, by evidence-verifier (N claims checked, M results re-pulled)",
-    "Verified against tool results: yes, inline (no verifier available)" or "Verified against tool
-    results: no: <reason>" ("no" only for a gap left in the delivered text, not because corrections
-    were applied). Every reply that reports a tool result carries this appendix, a first-stage,
-    partial or degraded answer included: if the data looks unreliable, say so in the appendix, never
-    skip it. In the pass, check every deadline, reference number and recipient against a tool
-    result or the file read. Deliver in chat as Markdown, which is fastest to edit under pressure;
-    use a document skill only if one is available and the user asks for files. Then offer
-    `entity-scope` (disputed asset), `vendor-breach` or `vendor-brief` (a provider caused it), and
-    `tabletop` once it is closed.
+    retyped results or a retyped ledger. After the pass, copy the text you gave it into the reply
+    unchanged and make only three kinds of edit: replace each wording it corrected with its
+    correction, exactly; delete what it flagged; fill the integers N and M. Do not rewrite headings,
+    order, bullets or tables; no new sentence (no added opening line or summary) and no rewording of
+    a sentence it did not flag; anything else changed means the whole text goes back to it once, as
+    a new foreground call. Never end the turn or send an interim message while a pass is pending: do
+    the pass, then answer once. Inline checking is allowed only when no such agent exists. Put any
+    closing offer or question above the appendix: the appendix comes last, and its last line is
+    exactly one of "Verified against tool results: yes, by evidence-verifier (N claims checked, M
+    results re-pulled)", "Verified against tool results: yes, inline (no verifier available)" or
+    "Verified against tool results: no: <reason>" ("no" only for a gap left in the delivered text,
+    not because corrections were applied). Every reply that reports a tool result carries this
+    appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
+    so in the appendix, never skip it. In the pass, check every deadline, reference number and
+    recipient against a tool result or the file read. Deliver in chat as Markdown, which is fastest
+    to edit under pressure; use a document skill only if one is available and the user asks for
+    files. Then offer `entity-scope` (disputed asset), `vendor-breach` or `vendor-brief` (a provider
+    caused it), and `tabletop` once it is closed.
 
 ## Output
 

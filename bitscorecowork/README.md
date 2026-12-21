@@ -1,7 +1,7 @@
 # BitScoreCoWork
 
 Bitsight Security Ratings inside Claude, by **BitScore Cybertech LLP**
-([bitscore.in](https://www.bitscore.in)), an authorised [Bitsight](https://www.bitsight.com/)
+([bitscore.in](https://www.bitscore.in)), a [Bitsight](https://www.bitsight.com/)
 partner. This plugin holds 27 skills, a reference library and a local MCP server with 34 tools.
 It reads; it never changes anything in Bitsight.
 

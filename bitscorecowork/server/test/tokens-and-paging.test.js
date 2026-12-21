@@ -21,7 +21,7 @@ const { statisticsDelta, shapeStatistics } = require("../lib/tools/portfolio");
 const { normalizeInsights } = require("../lib/vectors");
 const { main } = require("../index");
 
-const G = "a940bb61-33c4-42c9-9231-c8194c305db3";
+const G = "5a3b1e00-0000-4000-8000-000000000010";
 const R = "/ratings";
 const TA = "a".repeat(40);
 const TB = "b".repeat(40);

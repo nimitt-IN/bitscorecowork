@@ -131,7 +131,15 @@ async function call(path, body) {
   throw new ConnectorError(`${path}: no response`);
 }
 
-/** The connector prints one verification date per answer, in its `text`. */
+/**
+ * A row's own date: the register gives each instrument and each clock a `verified_on`. A row
+ * without one takes the date of the answer it came in.
+ */
+function rowDate(row, answerDate) {
+  return typeof row.verified_on === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(row.verified_on) ? row.verified_on : answerDate;
+}
+
+/** The connector also prints one verification date per answer, in its `text`. */
 function verifiedDate(answer, path) {
   const match = String(answer.text || '').match(/verified (\d{4}-\d{2}-\d{2})/);
   if (!match) throw new ConnectorError(`${path}: the answer carries no "verified YYYY-MM-DD" date`);
@@ -196,9 +204,10 @@ async function collect() {
           elsewhere.push({ flag, finding });
           continue;
         }
-        const row = instruments.get(finding.id) || { ...finding, triggers: [], verified };
+        const own = rowDate(finding, verified);
+        const row = instruments.get(finding.id) || { ...finding, triggers: [], verified: own };
         row.triggers.push({ flag, status: finding.status, because: finding.because, caution: finding.caution });
-        if (verified < row.verified) row.verified = verified;
+        if (own < row.verified) row.verified = own;
         instruments.set(finding.id, row);
       }
     }
@@ -216,9 +225,10 @@ async function collect() {
         if (obligation.jurisdiction !== market.code) continue;
         // The same clock can read differently by role (controller, processor), so key on both.
         const key = `${obligation.id}\u0000${obligation.requirement}\u0000${obligation.window}\u0000${obligation.goes_to}`;
-        const row = clocks.get(key) || { ...obligation, triggers: [], verified };
+        const own = rowDate(obligation, verified);
+        const row = clocks.get(key) || { ...obligation, triggers: [], verified: own };
         row.triggers.push(flag);
-        if (verified < row.verified) row.verified = verified;
+        if (own < row.verified) row.verified = own;
         clocks.set(key, row);
       }
     }

@@ -77,7 +77,7 @@ regulator are needed only for step 7: ask once, after the data, if not already k
 
 5. **"What if" for a named provider.** `bitsight_get_service_providers` with `q` set to the name.
    Several plausible rows: show them and ask; never auto-pick. Then drill down with `provider_guid`
-   to the end of the list and report: how many companies and what share of the portfolio, which are
+   to the end of the list and report: how many companies and what share of the third parties, which are
    critical-tier (join as in step 4), each one's `percent_dependent`, and the provider's own
    `provider_rating` with band and date. Check for a live event: `bitsight_get_breach_events` with
    `company_guids` set to the `provider_guid` and `date_gte` one year back (`verified: false` is an
@@ -114,19 +114,20 @@ regulator are needed only for step 7: ask once, after the data, if not already k
    in the request or as a follow-up, and the agent is available, run it in the foreground on the
    delivered text and re-issue the answer: give it exactly that text, word for word and whole, the
    tool name and arguments behind each ref, and how you worked out each number you computed, never
-   retyped results or a retyped ledger. After the pass change only three things: apply its listed
-   corrections in its words, delete what it flagged, and fill the integers N and M. No new sentence
-   (no added opening line or summary), no rewording of a sentence it did not flag, no re-ordering;
-   anything else changed means the whole text goes back to it once, as a new foreground call. Never
-   end the turn or send an interim message while a pass is pending: do the pass, then answer once.
-   Put any closing offer or question above the appendix: the appendix comes last, and its last line
-   is exactly one of "Verified against tool results: yes, inline (independent check not run; say
-   "verify" for one)" (the default), "Verified against tool results: yes, by evidence-verifier (N
-   claims checked, M results re-pulled)" (only when it ran), "Verified against tool results: yes,
-   inline (no verifier available)" (no such agent in the session) or "Verified against tool results:
-   no: <reason>" (only for a gap left in the delivered text). Every reply that reports a tool result
-   carries this appendix, a first-stage, partial or degraded answer included: if the data looks
-   unreliable, say so in the appendix, never skip it.
+   retyped results or a retyped ledger. After the pass, copy the text you gave it into the reply
+   unchanged and make only three kinds of edit: replace each wording it corrected with its
+   correction, exactly; delete what it flagged; fill the integers N and M. Do not rewrite headings,
+   order, bullets or tables; no new sentence (no added opening line or summary) and no rewording of
+   a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
+   new foreground call. Never end the turn or send an interim message while a pass is pending: do
+   the pass, then answer once. Put any closing offer or question above the appendix: the appendix
+   comes last, and its last line is exactly one of "Verified against tool results: yes, inline
+   (independent check not run; say "verify" for one)" (the default), "Verified against tool results:
+   yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran), "Verified
+   against tool results: yes, inline (no verifier available)" (no such agent in the session) or
+   "Verified against tool results: no: <reason>" (only for a gap left in the delivered text). Every
+   reply that reports a tool result carries this appendix, a first-stage, partial or degraded answer
+   included: if the data looks unreliable, say so in the appendix, never skip it.
 
 ## Output
 
@@ -134,7 +135,7 @@ regulator are needed only for step 7: ask once, after the data, if not already k
 Concentration view: <portfolio | tier> · Bitsight dependency data, pulled <today> ·
 providers listed: <returned> of <count>
 
-Top providers by share of the portfolio
+Top providers by share of third parties
 | Provider | Industry | % of companies | Companies | Product types | Provider rating (band, date) | Confidence |
 
 Critical tier (<tier name>, <n> companies)
@@ -145,7 +146,7 @@ Single points of dependence
 - <provider>: used by <p>% of the critical tier; own rating <n>, <band and colour>
 
 What if <provider or product> fails or is breached
-  Affected: <n> companies (<p>% of the portfolio), of which critical tier: <names>
+  Affected: <n> of <base_companies> third parties (<p>%), of which critical tier: <names>
   Depth: <companies with the highest percent_dependent>
   The provider itself: rating <n>, <band>, as of <date>; breach events in 12 months: <…> or none recorded
   First questions: which services of ours run through these vendors; do their contracts name a

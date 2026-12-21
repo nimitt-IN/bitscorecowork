@@ -18,7 +18,7 @@ const { hostOrIp, ipOrCidr } = require("../lib/validate");
 const { buildInstructions, SERVER_INSTRUCTIONS, REFERENCE_INDEX, INSTRUCTIONS_MAX_CHARS, TOOLS } = require("../lib/mcp");
 const { main } = require("../index");
 
-const G = "a940bb61-33c4-42c9-9231-c8194c305db3";
+const G = "5a3b1e00-0000-4000-8000-000000000010";
 const R = "/ratings";
 const TB = "b".repeat(40);
 const TC = "c".repeat(40);

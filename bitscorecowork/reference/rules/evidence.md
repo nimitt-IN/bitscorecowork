@@ -103,20 +103,26 @@ automatic on some skills and on request on the heavier ones, where it adds the m
    the foreground and wait for its report. **Never end the turn while a pass is pending, and
    never send an interim message** such as "I will send it once verified": do the pass, then
    answer once.
-3. **After the pass, change only three things**: apply each correction the verifier listed,
-   in its words; delete a statement it flagged (where it gave no confirmed correction, delete,
-   do not reword from memory); and put the integers for `N` and `M` into the verification
-   line. **No new sentence (an opening line, a summary or a "short answer" included), no
-   rewording of a sentence it did not flag, no re-ordering, no added section.** If the answer
-   needs an opening line, it is in the text before the pass. Work by substitution: take the
-   text you handed over, replace each flagged wording with the correction, and copy every
-   other line unchanged, in the same place and the same form (a paragraph stays a paragraph). A flag on a
+3. **After the pass, the reply is the text you handed over, copied unchanged, with three kinds
+   of edit and no other.** Do not write the answer again. Copy the handed-over text line by
+   line, with the same headings, order, bullets and tables, and:
+   - **replace** each wording the verifier corrected with its correction, exactly as it gave
+     it, changing that span and nothing around it;
+   - **delete** each statement it flagged without a confirmed correction (delete; do not
+     reword from memory);
+   - **fill** the integers for `N` and `M` in the verification line.
+
+   **No new sentence (an opening line, a summary or a "short answer" included), no rewording
+   of a sentence it did not flag, no re-ordering, no added section, no change of form** (a
+   paragraph stays a paragraph, a table stays a table). If the answer needs an opening line,
+   it is in the text before the pass. Before sending, compare the reply with the handed-over
+   text: every line that is not one of the three edits is identical to it. A flag on a
    heading, on a sentence the skill requires or on a fact the user stated is not a defect:
    leave that text as it is.
 4. **If anything else changed, the pass is void.** Give the whole changed text (not the changed
    fragments) to the verifier again as a new foreground call, once. One pass and at most one
    re-check: whatever is still flagged after the re-check is deleted.
-5. **Then deliver, once**, the text the verifier saw with only the step 3 changes.
+5. **Then deliver, once**, the text the verifier saw with only the step 3 edits.
 
 ### The inline pass
 

@@ -163,7 +163,7 @@ module.exports = [
     title: "Company details",
     annotations: READ_ONLY,
     description:
-      "A company's `current_rating`, `rating_band`, `rating_change` (30/90/365 days), monthly `ratings`, `rating_details` (grade per vector; `informational` ones carry no weight), `industry_slug`.",
+      "A company's `current_rating`, `rating_band`, `rating_change` (30/90/365 days), monthly `ratings`, `rating_details` (grade per vector), `industry_slug`.",
     inputSchema: {
       type: "object",
       properties: {
@@ -534,7 +534,7 @@ module.exports = [
     title: "Why an asset is attributed",
     annotations: READ_ONLY,
     description:
-      "Why Bitsight attributes a `domain` or `ip` (one of them) to a company. `attributed: false` is not proof the asset is unrelated.",
+      "Why Bitsight attributes a `domain` or `ip` (one of them) to a company.",
     inputSchema: {
       type: "object",
       properties: {

@@ -1,7 +1,7 @@
 {
  "links": {
   "previous": null,
-  "next": "https://api.bitsighttech.com/ratings/v2/threats/f1f7d8e0-0cfc-456d-8568-813788f83c96/companies?limit=2&offset=2"
+  "next": "https://api.bitsighttech.com/ratings/v2/threats/5a3b1e00-0000-4000-8000-000000000058/companies?limit=2&offset=2"
  },
  "count": 19,
  "summaries": {
@@ -17,10 +17,10 @@
    "exposure_detection": "EXPOSED",
    "first_seen_date": "2026-05-10",
    "last_seen_date": "2026-05-10",
-   "company_guid": "ff841727-20b0-4dbc-9657-9f14a25326f0",
+   "company_guid": "5a3b1e00-0000-4000-8000-000000000004",
    "tier": null,
    "tier_name": null,
-   "logo": "https://portal.i.prd.bsku.be/customer-api/ratings/v1/companies/ff841727-20b0-4dbc-9657-9f14a25326f0/logo-image",
+   "logo": "https://portal.i.prd.bsku.be/customer-api/ratings/v1/companies/5a3b1e00-0000-4000-8000-000000000004/logo-image",
    "detection_types": [
     "standard",
     "early_detection"
@@ -47,10 +47,10 @@
    "exposure_detection": "EXPOSED",
    "first_seen_date": "2026-08-22",
    "last_seen_date": "2026-08-22",
-   "company_guid": "3e58dbb7-4718-47d2-9ca3-8dc650f512ee",
+   "company_guid": "5a3b1e00-0000-4000-8000-000000000059",
    "tier": null,
    "tier_name": null,
-   "logo": "https://portal.i.prd.bsku.be/customer-api/ratings/v1/companies/3e58dbb7-4718-47d2-9ca3-8dc650f512ee/logo-image",
+   "logo": "https://portal.i.prd.bsku.be/customer-api/ratings/v1/companies/5a3b1e00-0000-4000-8000-000000000059/logo-image",
    "detection_types": [
     "early_detection"
    ],

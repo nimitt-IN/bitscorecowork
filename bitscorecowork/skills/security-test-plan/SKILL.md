@@ -3,11 +3,11 @@ name: security-test-plan
 description: >
   Produces a complete engagement pack for a penetration test (VAPT) or a breach and attack
   simulation, seeded by Bitsight's outside-in observations of an authorised, in-scope estate:
-  scoped test plan, phase-by-phase methodology, MITRE ATT&CK-mapped scenario descriptions, a
-  rules of engagement template, and executive summary and findings templates for the testers to
+  scoped test plan, phase-by-phase methodology, MITRE ATT&CK-mapped scenario descriptions, a rules
+  of engagement template, and executive summary and findings templates for the testers to
   complete. Plans and templates only: no exploit code, no scanning, and written authorisation
-  first. Use for "build a security test plan", "pen test engagement pack", "rules of engagement for
-  a penetration test", "scope a BAS exercise", "ATT&CK scenario plan". Not for a vulnerability
+  first. Use for "build a security test plan", "pen test engagement pack", "rules of engagement
+  for a penetration test", "scope a BAS exercise", "pen test this host". Not for a vulnerability
   assessment plan with a prioritised findings report: use `vapt-plan`. Not for a crisis rehearsal:
   use `tabletop`.
 metadata:
@@ -82,19 +82,21 @@ type is not given, assume VAPT and say so.
    in the request or as a follow-up, and the agent is available, run it in the foreground on the
    delivered text and re-issue the answer: give it exactly that text, word for word and whole, the
    tool name and arguments behind each ref, and how you worked out each number you computed, never
-   retyped results or a retyped ledger. After the pass change only three things: apply its listed
-   corrections in its words, delete what it flagged, and fill the integers N and M. No new sentence
-   (no added opening line or summary), no rewording of a sentence it did not flag, no re-ordering;
-   anything else changed means the whole text goes back to it once, as a new foreground call. Never
-   end the turn or send an interim message while a pass is pending: do the pass, then answer once.
-   Put any closing offer or question above the appendix: the appendix comes last, and its last line
-   is exactly one of "Verified against tool results: yes, inline (independent check not run; say
-   "verify" for one)" (the default), "Verified against tool results: yes, by evidence-verifier (N
-   claims checked, M results re-pulled)" (only when it ran), "Verified against tool results: yes,
-   inline (no verifier available)" (no such agent in the session) or "Verified against tool results:
-   no: <reason>" (only for a gap left in the delivered text). Every reply that reports a tool result
-   carries this appendix, a first-stage, partial or degraded answer included: if the data looks
-   unreliable, say so in the appendix, never skip it. The authorisation and the scope are recorded as "supplied by the user".
+   retyped results or a retyped ledger. After the pass, copy the text you gave it into the reply
+   unchanged and make only three kinds of edit: replace each wording it corrected with its
+   correction, exactly; delete what it flagged; fill the integers N and M. Do not rewrite headings,
+   order, bullets or tables; no new sentence (no added opening line or summary) and no rewording of
+   a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
+   new foreground call. Never end the turn or send an interim message while a pass is pending: do
+   the pass, then answer once. Put any closing offer or question above the appendix: the appendix
+   comes last, and its last line is exactly one of "Verified against tool results: yes, inline
+   (independent check not run; say "verify" for one)" (the default), "Verified against tool results:
+   yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran), "Verified
+   against tool results: yes, inline (no verifier available)" (no such agent in the session) or
+   "Verified against tool results: no: <reason>" (only for a gap left in the delivered text). Every
+   reply that reports a tool result carries this appendix, a first-stage, partial or degraded answer
+   included: if the data looks unreliable, say so in the appendix, never skip it. The authorisation
+   and the scope are recorded as "supplied by the user".
 
 7. **Deliver** in chat as Markdown; if a `docx` skill is available and the user asked for a file,
    use it. Offer `vapt-plan` for the prioritised findings report, `tabletop` to rehearse the

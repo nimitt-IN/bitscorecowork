@@ -1,7 +1,7 @@
 [
  {
   "date": "2026-12-13",
-  "guid": "e8cebf58-1247-4e98-baab-d5c485e183ba",
+  "guid": "5a3b1e00-0000-4000-8000-000000000042",
   "start_score": 420,
   "end_score": 430,
   "reasons": [
@@ -50,11 +50,11 @@
    }
   ],
   "type": "rating-change",
-  "entity": "a940bb61-33c4-42c9-9231-c8194c305db3"
+  "entity": "5a3b1e00-0000-4000-8000-000000000010"
  },
  {
   "date": "2026-12-11",
-  "guid": "997ba388-fc7b-43bd-a428-10ef339f3fbb",
+  "guid": "5a3b1e00-0000-4000-8000-000000000043",
   "start_score": 430,
   "end_score": 420,
   "reasons": [
@@ -131,11 +131,11 @@
    }
   ],
   "type": "rating-change",
-  "entity": "a940bb61-33c4-42c9-9231-c8194c305db3"
+  "entity": "5a3b1e00-0000-4000-8000-000000000010"
  },
  {
   "date": "2026-11-22",
-  "guid": "1a740d5e-b680-4942-b552-6f5464a34b04",
+  "guid": "5a3b1e00-0000-4000-8000-000000000044",
   "start_score": 440,
   "end_score": 430,
   "reasons": [
@@ -184,11 +184,11 @@
    }
   ],
   "type": "rating-change",
-  "entity": "a940bb61-33c4-42c9-9231-c8194c305db3"
+  "entity": "5a3b1e00-0000-4000-8000-000000000010"
  },
  {
   "date": "2026-11-02",
-  "guid": "3ba95268-e362-4f6a-9e76-383ef22576ad",
+  "guid": "5a3b1e00-0000-4000-8000-000000000045",
   "start_score": 430,
   "end_score": 440,
   "reasons": [
@@ -208,6 +208,6 @@
    }
   ],
   "type": "rating-change",
-  "entity": "a940bb61-33c4-42c9-9231-c8194c305db3"
+  "entity": "5a3b1e00-0000-4000-8000-000000000010"
  }
 ]

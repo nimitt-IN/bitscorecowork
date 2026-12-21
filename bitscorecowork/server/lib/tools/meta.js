@@ -115,7 +115,7 @@ module.exports = [
     title: "Own organisation",
     annotations: READ_ONLY,
     description:
-      "The token owner's own organisation: `company_guid` (for 'our company'), name, primary domain, subsidiary count.",
+      "The token owner's own organisation: `company_guid`, name, primary domain, subsidiary count.",
     inputSchema: { type: "object", properties: {} },
     outputSchema: out(),
     handler: async (_args, call) => {
@@ -196,7 +196,7 @@ module.exports = [
     ledger: false,
     source: "local",
     description:
-      "Every data call this session by `_evidence.ref`: tool, time, upstream requests, statuses, `rows`, `complete`, `gaps`. For a report's evidence appendix.",
+      "Every data call this session by `_evidence.ref`: tool, time, upstream requests, statuses, `rows`, `complete`, `gaps`.",
     inputSchema: {
       type: "object",
       properties: { since_ref: { type: "string", _maxLen: 12 } },

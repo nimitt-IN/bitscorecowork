@@ -124,6 +124,7 @@ const BREACH_SEVERITIES = ["low", "medium", "high", "critical"];
 const THREAT_SORT = [
   "-first_seen_date", "first_seen_date", "-exposed_count", "-last_seen_date", "-exposure_trend", "exposure_trend", "-severity",
 ];
+const NO_EVIDENCE_NOTE = "Bitsight holds no itemised evidence for this threat and company. That is not proof the company is unaffected.";
 const UNVERIFIED_NOTE = "Unverified: a claim on a ransomware leak site, not confirmed by the company or a public disclosure.";
 
 function compactBreachEvent(e, summaryChars = 400, stats = null) {
@@ -244,7 +245,7 @@ module.exports = [
     title: "Companies exposed to a threat",
     annotations: READ_ONLY,
     description:
-      "Portfolio companies observed for a threat, EXPOSED and MITIGATED together; `summaries` splits the counts. The row count is not the number exposed.",
+      "Portfolio companies observed for a threat, EXPOSED and MITIGATED together; `summaries` splits the counts.",
     inputSchema: {
       type: "object",
       properties: {
@@ -304,7 +305,7 @@ module.exports = [
     title: "Threat evidence",
     annotations: READ_ONLY,
     description:
-      "Evidence for one threat and company: observed identifiers, certainty, dates. `count: 0` is no itemised evidence, not unaffected.",
+      "Evidence for one threat and company: observed identifiers, certainty, dates.",
     inputSchema: {
       type: "object",
       properties: { threat_guid: guid(), company_guid: companyGuid, limit: limit(100, 100), offset },
@@ -318,7 +319,13 @@ module.exports = [
       );
       const rows = data.results;
       const { body, kept } = fitPage(rows, (page) => ({ results: page.map(compactEvidence) }));
-      return { count: data.count, returned: kept, next_offset: pageEnd(call, off, kept, data.count).next_offset, ...body };
+      return {
+        count: data.count,
+        returned: kept,
+        next_offset: pageEnd(call, off, kept, data.count).next_offset,
+        ...(data.count === 0 ? { note: NO_EVIDENCE_NOTE } : {}),
+        ...body,
+      };
     },
   },
   {
@@ -326,7 +333,7 @@ module.exports = [
     title: "Exposed credentials",
     annotations: READ_ONLY,
     description:
-      "Credential leaks tied to portfolio companies: metadata and counts, never values. With `company_guid`: its leaks, newest first. `rows_read_complete: false`: read cap hit.",
+      "Credential leaks tied to portfolio companies: metadata and counts, never values. With `company_guid`: its leaks, newest first.",
     inputSchema: {
       type: "object",
       properties: {
@@ -466,7 +473,7 @@ module.exports = [
     title: "Threat attestations",
     annotations: READ_ONLY,
     description:
-      "Companies' own statements on a threat (UNREVIEWED, UNDER_REVIEW, NOT_VULNERABLE, RISK_ACCEPTED). `scope` tprm shows public ones only. No row is no attestation, not UNREVIEWED.",
+      "Companies' own statements on a threat (UNREVIEWED, UNDER_REVIEW, NOT_VULNERABLE, RISK_ACCEPTED). `scope` tprm shows public ones only.",
     inputSchema: {
       type: "object",
       properties: {
@@ -531,7 +538,7 @@ module.exports = [
     title: "Breach events",
     annotations: READ_ONLY,
     description:
-      "Breach events for the own organisation (`scope` spm) and portfolio (tprm), newest first. `verified: false` is a ransomware leak-site claim. `event_guid`: one event in full.",
+      "Breach events for the own organisation (`scope` spm) and portfolio (tprm), newest first. `event_guid`: one event in full.",
     inputSchema: {
       type: "object",
       properties: {

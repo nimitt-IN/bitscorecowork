@@ -27,10 +27,10 @@
  *   _slug: true          a lower-case register id: letters, digits and hyphens
  *   _topic: true         search words sent to bitscore.in: see topicWords
  *   _enum: [...]         allowed values that are enforced but not advertised; the error lists them
- *   _numbers: [...]      (on an object) like _flags, for optional non-negative numbers
- *   _flags: [...]        (on an object) names of optional boolean arguments. They are
- *                        validated like declared booleans, and published compactly as
- *                        `propertyNames` + `additionalProperties: { type: "boolean" }`
+ *   _flags: [...]        (on a nested object) names of optional boolean arguments. They
+ *                        are validated like declared booleans, and published compactly as
+ *                        `propertyNames` + `additionalProperties: { type: "boolean" }`.
+ *                        A tool's top-level flags are typed properties instead.
  */
 
 const net = require("node:net");
@@ -222,20 +222,16 @@ function topicWords(raw) {
 
 const PRIVATE_KEYS = new Set([
   "_id", "_vector", "_case", "_list", "_free", "_min", "_max", "_maxLen", "_date", "_datetime", "_host", "_cidr", "_slug", "_topic", "_enum", "_flags",
-  "_numbers",
 ]);
 
 /**
  * The schema as a client should see it: private keys removed, nothing else changed.
  *
- * `_flags` and `_numbers` are published in a short form (`propertyNames` +
- * `additionalProperties`), not as one typed property each. What that costs, measured with
- * Claude Code on 20 December 2026: a TOP-LEVEL argument with no declared type of its own
- * reaches the server as a string (a flag arrives as "true"), while a typed one arrives as
- * itself, and so does anything inside a nested object. The validator therefore reads
- * "true"/"false" and plain numeric strings as what they spell (checkValue). Typing all 43
- * top-level flags and figures one by one would be 662 bytes of tools/list, which has a
- * 20,000-byte budget and no room for it.
+ * `_flags` are published in a short form (`propertyNames` + `additionalProperties`), not
+ * as one typed property each. That form is for nested objects only: a client sends a
+ * top-level argument that has no declared type of its own as text, so a tool's top-level
+ * flags and figures are each a typed property. The validator still reads "true"/"false"
+ * and plain numeric strings as what they spell (checkValue).
  */
 function publicSchema(schema) {
   if (Array.isArray(schema)) return schema.map(publicSchema);
@@ -250,10 +246,6 @@ function publicSchema(schema) {
   if (Array.isArray(schema._flags) && schema._flags.length) {
     out.propertyNames = { enum: [...Object.keys(schema.properties ?? {}), ...schema._flags] };
     out.additionalProperties = { type: "boolean" };
-  }
-  if (Array.isArray(schema._numbers) && schema._numbers.length) {
-    out.propertyNames = { enum: [...Object.keys(schema.properties ?? {}), ...schema._numbers] };
-    out.additionalProperties = { type: "number" };
   }
   return out;
 }
@@ -308,9 +300,9 @@ function checkValue(name, spec, value) {
     }
     case "integer":
     case "number": {
-      // A number written as a string ("30", "120000.5") is read as that number: a client
-      // that does not know an argument's type sends it as text (see publicSchema). Nothing
-      // else is: not "30 rows", not "1e3", not "0x10", not " ".
+      // A number written as a string ("30", "120000.5") is read as that number: some
+      // clients send every argument as text. Nothing else is: not "30 rows", not "1e3",
+      // not "0x10", not " ".
       if (typeof value === "string" && /^-?\d{1,15}(\.\d{1,10})?$/.test(value.trim())) value = Number(value.trim());
       if (typeof value === "number" && !Number.isFinite(value)) fail("must be a finite number.");
       if (typeof value !== "number") fail(`must be ${spec.type === "integer" ? "an integer" : "a number"}.`);
@@ -323,7 +315,7 @@ function checkValue(name, spec, value) {
     }
     case "boolean":
       // The exact words "true" and "false", in any case, are read as the booleans they
-      // spell (see publicSchema for why they arrive that way). Nothing else is: not "yes",
+      // spell: some clients send every argument as text. Nothing else is: not "yes",
       // not 1, not "1".
       if (typeof value === "string" && /^(true|false)$/i.test(value.trim())) return value.trim().toLowerCase() === "true";
       if (typeof value !== "boolean") fail("must be true or false.");
@@ -353,7 +345,6 @@ function checkValue(name, spec, value) {
 function validateArgs(schema, args, prefix = "", notes = null) {
   const props = { ...(schema?.properties ?? {}) };
   for (const flag of Array.isArray(schema?._flags) ? schema._flags : []) props[flag] = { type: "boolean" };
-  for (const n of Array.isArray(schema?._numbers) ? schema._numbers : []) props[n] = { type: "number", _min: 0 };
   const required = Array.isArray(schema?.required) ? schema.required : [];
   const input = args === undefined || args === null ? {} : args;
   if (typeof input !== "object" || Array.isArray(input)) {

@@ -1,6 +1,6 @@
 # Security policy
 
-BitScoreCoWork is published by BitScore Cybertech LLP, an authorised Bitsight partner.
+BitScoreCoWork is published by BitScore Cybertech LLP, a Bitsight partner.
 
 ## Reporting a vulnerability
 
