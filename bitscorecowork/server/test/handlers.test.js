@@ -1,7 +1,7 @@
 "use strict";
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
-const { fixture, SENTINEL, response, routes, makeServer } = require("./helpers");
+const { fixture, fakeToken, SENTINEL, response, routes, makeServer } = require("./helpers");
 const { MAX_PAGE_CHARS } = require("../lib/compact");
 
 const G = "a940bb61-33c4-42c9-9231-c8194c305db3";
@@ -38,7 +38,7 @@ test("401 with a plugin-config token tells the user to fix the setting, not to p
 test("401 with a session token asks for a new one", async () => {
   let n = 0;
   const s = makeServer({ env: {}, handler: () => (n++ === 0 ? response(200, page([])) : response(401, {})) });
-  assert.equal((await s.call("bitsight_set_token", { token: "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1" })).data.status, "ok");
+  assert.equal((await s.call("bitsight_set_token", { token: fakeToken("a1") })).data.status, "ok");
   const r = await s.call("bitsight_get_alerts");
   assert.equal(r.isError, true);
   assert.match(r.text, /token set this session is invalid/);
@@ -310,7 +310,7 @@ test("the cache expires after 60 seconds and is dropped when the token changes",
   // A result served from the cache says when its data was really fetched.
   assert.equal(entries[1].oldest_page_fetched_at, "2026-12-20T06:00:00.000Z");
   assert.equal(entries[0].oldest_page_fetched_at, undefined);
-  await s.call("bitsight_set_token", { token: "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2" }); // probe: 1 call
+  await s.call("bitsight_set_token", { token: fakeToken("b2") }); // probe: 1 call
   await s.call("bitsight_get_alerts");
   assert.equal(s.fetch.calls.length, 4, "the new token does not see the old token's cache");
 });
@@ -473,18 +473,18 @@ test("set_token stores only a verified token; clear_token is honest about a conf
   let status = 200;
   const s = makeServer({ env: {}, handler: () => response(status, status === 200 ? page([]) : { detail: "You do not have permission to access this resource" }) });
   status = 401;
-  const rejected = await s.call("bitsight_set_token", { token: "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3" });
+  const rejected = await s.call("bitsight_set_token", { token: fakeToken("c3") });
   assert.equal(rejected.isError, true);
   assert.match(rejected.text, /rejected as invalid or expired \(HTTP 401\) and was NOT stored/);
   status = 500;
-  assert.match((await s.call("bitsight_set_token", { token: "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3" })).text, /check returned HTTP 500\. It was NOT stored/);
+  assert.match((await s.call("bitsight_set_token", { token: fakeToken("c3") })).text, /check returned HTTP 500\. It was NOT stored/);
   assert.equal(s.server.ctx.auth.source(), "none");
   status = 403;
-  assert.equal((await s.call("bitsight_set_token", { token: "d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4" })).data.status, "stored_with_warning");
+  assert.equal((await s.call("bitsight_set_token", { token: fakeToken("d4") })).data.status, "stored_with_warning");
   status = 200;
-  const ok = await s.call("bitsight_set_token", { token: "  e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5  " });
+  const ok = await s.call("bitsight_set_token", { token: `  ${fakeToken("e5")}  ` });
   assert.equal(ok.data.status, "ok");
-  assert.equal(s.server.ctx.auth.current(), "e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5");
+  assert.equal(s.server.ctx.auth.current(), fakeToken("e5"));
   assert.doesNotMatch(ok.text, /e5e5e5e5/);
   assert.match((await s.call("bitsight_set_token", {})).text, /token is required/);
   assert.match((await s.call("bitsight_set_token", { token: 5 })).text, /token must be a string/);
@@ -494,7 +494,7 @@ test("set_token stores only a verified token; clear_token is honest about a conf
   assert.equal((await s.call("bitsight_clear_token")).data.status, "nothing_to_clear");
 
   const withConfig = makeServer({ handler: () => response(200, page([])) });
-  await withConfig.call("bitsight_set_token", { token: "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1" });
+  await withConfig.call("bitsight_set_token", { token: fakeToken("a1") });
   assert.equal(withConfig.server.ctx.auth.source(), "session");
   const c = await withConfig.call("bitsight_clear_token");
   assert.deepEqual([c.data.status, c.data.config_token_active, c.data.source], ["cleared", true, "plugin_config"]);
@@ -571,7 +571,7 @@ test("capabilities probes each family once, maps 403 to not_entitled, and caches
   assert.equal(again.data.cached, true);
   assert.equal(s.fetch.calls.length, calls, "the cached answer makes no request");
   // A new token is a new question.
-  await s.call("bitsight_set_token", { token: "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2" });
+  await s.call("bitsight_set_token", { token: fakeToken("b2") });
   assert.equal((await s.call("bitsight_capabilities")).data.cached, false);
 });
 
