@@ -1,15 +1,12 @@
 ---
 name: threat-attestation
 description: >
-  What companies have stated about the threats Bitsight flags against them
-  (Unreviewed, Under review, Not vulnerable, Risk accepted), set against what
-  Bitsight observes. For your own organisation: the review backlog. For vendors:
-  who has answered a CVE and who has not, as a chase list with draft notes. Use
-  when the user asks "which CVEs haven't we reviewed", "what have our vendors said
-  about CVE-XXXX", "who still needs chasing after the sweep", "our attestation
-  backlog", or follows a `cve-sweep`. Not for who is exposed in the first place:
-  use `cve-sweep`. Not for answering a customer questionnaire: use `assurance-pack`.
-  Not for fixing your own exposure: use `remediation-roadmap`.
+  Compares what companies have stated about threats Bitsight flags against them with
+  what Bitsight observes: your own review backlog, and a chase list of vendors yet to
+  answer on a CVE. Use for "which CVEs haven't we reviewed", "what have our vendors
+  said about CVE-XXXX", "who still needs chasing", "our attestation backlog". Not for
+  who is exposed (`cve-sweep`), a customer questionnaire (`assurance-pack`) or fixing
+  (`remediation-roadmap`).
 metadata:
   version: "1.0.0"
 ---

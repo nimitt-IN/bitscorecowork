@@ -1,15 +1,12 @@
 ---
 name: quantify
 description: >
-  Turns Bitsight posture plus figures the user supplies into an indicative
-  financial exposure estimate: three scenarios, each a range in the user's
-  currency, with every input, assumption and sensitivity shown, and any regulatory
-  cost checked for whether the provision is in force today. Use for "quantify our
-  cyber risk", "what is this worth in money", "financial exposure from our
-  security posture", "business case for security spend". It is a transparent
-  model, not Bitsight Financial Quantification. Not for a cyber insurance proposal
-  form or renewal: use `underwriter-view`. Not for a funded fix plan: use
-  `remediation-roadmap`. Not for board slides: use `boardpack`.
+  Estimates indicative financial exposure from Bitsight posture and figures you
+  supply: three scenarios as ranges in your currency, every assumption shown. A
+  transparent model, not Bitsight Financial Quantification. Use for "quantify our
+  cyber risk", "what is this worth in money", "business case for security spend". Not
+  for an insurance form or renewal (`underwriter-view`), a fix plan
+  (`remediation-roadmap`) or board slides (`boardpack`).
 metadata:
   version: "1.0.0"
 ---

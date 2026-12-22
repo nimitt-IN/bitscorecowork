@@ -1,15 +1,12 @@
 ---
 name: tabletop
 description: >
-  Builds a board-level cyber crisis exercise from the organisation's own observed
-  exposure and the regulatory clocks that would really run in its market: scenario,
-  timed injects, decision points, media and regulator questions, facilitator guide
-  and post-exercise report template, every page stamped as an exercise. Use for
-  "run a tabletop exercise", "board cyber crisis simulation", "war-game a breach
-  with the leadership team", "rehearse our incident response". Works without a
-  Bitsight token on a generic exposure profile, and says so. Not for a real
-  incident: use `incident-notify`. Not for a breach at a vendor: use
-  `vendor-breach`. Not for planning a penetration test: use `security-test-plan`.
+  Builds a board-level cyber crisis exercise from your observed exposure and the
+  regulatory clocks that would really run: scenario, timed injects, decisions,
+  facilitator guide and report template. Works without a Bitsight token. Use for "run
+  a tabletop exercise", "board cyber crisis simulation", "rehearse our incident
+  response". Not for a real incident (`incident-notify`), a vendor's breach
+  (`vendor-breach`) or a penetration test (`security-test-plan`).
 metadata:
   version: "1.0.0"
 ---

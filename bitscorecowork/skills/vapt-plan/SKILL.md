@@ -1,15 +1,13 @@
 ---
 name: vapt-plan
 description: >
-  Turns Bitsight's outside-in observations of an authorised, in-scope estate into a vulnerability
-  assessment plan and a prioritised findings report with remediation guidance. Identification and
-  planning only: it never scans, tests or exploits, and it needs written authorisation and a scope
-  first. Use for "build a VAPT plan", "vulnerability assessment plan from Bitsight", "map our
-  attack surface findings", "prioritised findings report", and for "scan this host", "test this
-  server" or "write an exploit": it explains the gate and plans instead. Not for a full engagement
-  pack (rules of engagement, ATT&CK scenarios, breach and attack simulation): use
-  `security-test-plan`. Not for fixing: use `remediation-roadmap`. Not for one CVE: use
-  `cve-sweep`.
+  Turns Bitsight's view of an authorised estate into a vulnerability assessment plan
+  and prioritised findings report. Planning only: it never scans, tests or exploits,
+  and needs written authorisation first. Use for "build a VAPT plan", "map our attack
+  surface findings", "prioritised findings report", and for "scan this host", "test
+  this server" or "write an exploit", where it explains the gate and plans instead.
+  Not for a full engagement pack (`security-test-plan`), fixing
+  (`remediation-roadmap`) or one CVE (`cve-sweep`).
 metadata:
   version: "1.0.0"
 ---

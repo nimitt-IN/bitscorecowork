@@ -1,15 +1,12 @@
 ---
 name: assurance-pack
 description: >
-  Answers an inbound security questionnaire, customer due-diligence request or RFP
-  security section from the organisation's own Bitsight evidence. Returns each
-  answer in the asker's structure, marked evidenced, partially evidenced, not
-  evidenced or routed to an internal owner, with a posture summary and a covering
-  statement, and no itemised findings. Use for "answer this
-  security questionnaire", "fill in the customer DDQ", "respond to the RFP security
-  section", "a client wants proof of our security posture". Not for an auditor's or
-  regulator's framework map: use `regmap`. Not for clause-level reading: use
-  `examiner-view`. Not for a cyber insurance proposal form: use `underwriter-view`.
+  Answers a security questionnaire, customer due-diligence request or RFP security
+  section from your own Bitsight evidence, marking each answer evidenced, partial, not
+  evidenced or for an internal owner. Use for "answer this security questionnaire",
+  "fill in the customer DDQ", "a client wants proof of our security posture". Not for
+  an auditor's framework map (`regmap`), clauses (`examiner-view`) or an insurance
+  form (`underwriter-view`).
 metadata:
   version: "1.0.0"
 ---

@@ -1,17 +1,12 @@
 ---
 name: vendor-breach
 description: >
-  A vendor has had a breach: what does it start for you? Takes a vendor in
-  Bitsight breach intelligence, or one that has told you of an incident, and
-  lays out what is known and how reliable it is, which of your own reporting
-  clocks could start and when each would fall due, who to notify, what to ask
-  the vendor now, and the vendor's posture since. Use for "our vendor was
-  breached", "a supplier notified us of an incident", "does this vendor breach
-  trigger our reporting", "third-party incident, what are our deadlines", or a
-  request to write a public or customer statement about a vendor's breach. Not
-  for an incident in your own systems: use `incident-notify`. Not for routine
-  due diligence: use `vendor-brief`. Not for who else depends on the vendor:
-  use `concentration-risk`.
+  A vendor has had a breach: what is known, which of your own reporting clocks could
+  start and when they fall due, who to notify and what to ask the vendor. Use for "our
+  vendor was breached", "a supplier notified us of an incident", "does this vendor
+  breach trigger our reporting", or a public or customer statement about a vendor's
+  breach. Not for an incident in your own systems (`incident-notify`), due diligence
+  (`vendor-brief`) or who else depends on the vendor (`concentration-risk`).
 metadata:
   version: "1.0.0"
 ---

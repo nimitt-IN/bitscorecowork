@@ -1,15 +1,12 @@
 ---
 name: myportfolio
 description: >
-  The state of the whole monitored portfolio in one read: how many companies sit
-  in each rating band, the median and mean, how that moved over 30, 90 or 365
-  days, the weakest risk vectors across the estate, and the named companies
-  below a threshold. Use for "pull our portfolio ratings", "which vendors are
-  high risk", "rank our third parties by rating", "how is our vendor estate
-  doing", "portfolio-wide Bitsight ratings". Not for what changed since the
-  last review: use `watchtower`. Not for one vendor's decision brief: use
-  `vendor-brief`. Not for your own organisation: use `mycompany`. Not for shared
-  providers and fourth parties: use `concentration-risk`.
+  The current state of your whole monitored portfolio: companies per rating band,
+  median and trend, weakest risk vectors and who sits below a threshold. Use for "pull
+  our portfolio ratings", "which vendors are high risk", "rank our third parties by
+  rating". Not for what changed since the last review (`watchtower`), one vendor
+  (`vendor-brief`), your own organisation (`mycompany`) or shared providers
+  (`concentration-risk`).
 metadata:
   version: "1.0.0"
 ---

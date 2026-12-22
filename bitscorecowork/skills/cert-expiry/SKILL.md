@@ -1,14 +1,11 @@
 ---
 name: cert-expiry
 description: >
-  TLS certificates across your estate that have expired or are about to, as
-  Bitsight observed them: grouped into expired, within 7 days, within 30 and
-  within 90, each with its hostnames, endpoint, issuer and finding grade. Use when
-  the user asks "which certificates are expiring", "any expired certs", "certificate
-  expiry report", "what TLS certs do we need to renew this month", or wants to
-  avoid an outage from a lapsed certificate. Not for weak protocols or ciphers, or
-  a full fix list: use `remediation-roadmap`. Not for Bitsight's own step-by-step
-  TLS plan: use `remediation-plan`. Not a complete certificate inventory.
+  Lists TLS certificates across your estate that Bitsight saw expired or expiring
+  within 7, 30 or 90 days, with hostnames and issuer. Not a complete inventory. Use
+  for "which certificates are expiring", "any expired certs", "what TLS certs do we
+  need to renew this month". Not for weak protocols, ciphers or a full fix list
+  (`remediation-roadmap`), or Bitsight's own TLS plan (`remediation-plan`).
 metadata:
   version: "1.0.0"
 ---

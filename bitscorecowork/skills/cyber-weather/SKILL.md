@@ -1,15 +1,12 @@
 ---
 name: cyber-weather
 description: >
-  Today's cyber threat weather from BitScore's public feed: the condition and
-  its four instruments, advisories, the week's exploited CVEs, watch list,
-  patch calendar, outages and routing, the last 72 hours of headlines with
-  outlet links, then (with a Bitsight token) a check of the exploited CVEs
-  against your company and portfolio. Works with no token. Use for "today's
-  cyber weather", "morning security stand-up", "what's being exploited this
-  week", "anything new in KEV", "are we exposed to this week's KEV". Not for a
-  full sweep of one CVE: use `cve-sweep`. Not for portfolio rating changes: use
-  `watchtower`. Not for a vendor's breach: use `vendor-breach`.
+  Today's cyber threat weather from BitScore's public feed: condition, advisories,
+  exploited CVEs, patch calendar, outages and headlines, plus a check against your
+  portfolio if a Bitsight token is set. Works with no token. Use for "today's cyber
+  weather", "morning security stand-up", "what's being exploited this week", "anything
+  new in KEV". Not for one CVE in full (`cve-sweep`), rating changes (`watchtower`) or
+  a vendor's breach (`vendor-breach`).
 metadata:
   version: "1.0.0"
 ---

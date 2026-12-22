@@ -1,15 +1,12 @@
 ---
 name: credential-exposure
 description: >
-  Which companies in your Bitsight portfolio, your own organisation included, have
-  accounts in known credential leaks: which leak, when, what data types, how many
-  records, and what is new since the last review, triaged into act now, review and
-  background, with the actions for each. Use when the user asks "are our credentials
-  in any breaches", "which vendors have leaked credentials", "exposed credentials
-  report", "new leaks since last month", or names a breach and asks who is affected.
-  Not for a vendor's own breach event and your reporting duties: use `vendor-breach`.
-  Not for an incident already under way: use `incident-notify`. Not for a CVE: use
-  `cve-sweep`.
+  Finds which companies in your Bitsight portfolio, your own included, have accounts
+  in known credential leaks, what is new and what to do. Use for "are our credentials
+  in any breaches", "which vendors have leaked credentials", "new leaks since last
+  month", or a named leak and who it affects. Not for a vendor's breach and your
+  reporting duties (`vendor-breach`), a live incident (`incident-notify`) or a CVE
+  (`cve-sweep`).
 metadata:
   version: "1.0.0"
 ---

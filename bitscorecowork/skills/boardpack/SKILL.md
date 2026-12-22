@@ -1,14 +1,11 @@
 ---
 name: boardpack
 description: >
-  Builds a board or executive briefing from Bitsight data: your own rating, band and trend,
-  the vendor portfolio's distribution and direction, the few third parties that need a decision,
-  what changed in the period and the actions asked of leadership. Returns a 5-slide core deck (or
-  a 12-slide deep dive) and an optional one-page brief. Use for "create a board pack", "exec
-  briefing on our security rating", "quarterly cyber risk deck", "board deck about our Bitsight
-  score". Not for a working-level review of your own rating: use `mycompany`. Not for peer
-  ranking: use `peer-index`. Not for money at risk: use `quantify`. Not for one vendor: use
-  `vendor-brief`.
+  Builds a board or executive briefing from Bitsight data: a 5-slide core deck or
+  12-slide deep dive, with an optional one-page brief. Use for "create a board pack",
+  "exec briefing on our security rating", "quarterly cyber risk deck". Not for a
+  working-level rating review (`mycompany`), peer ranking (`peer-index`), money at
+  risk (`quantify`) or one vendor (`vendor-brief`).
 metadata:
   version: "1.0.0"
 ---

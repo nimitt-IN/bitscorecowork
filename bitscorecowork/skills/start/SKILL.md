@@ -1,14 +1,12 @@
 ---
 name: start
 description: >
-  The front door to BitScoreCoWork. Checks the Bitsight token, finds your own organisation, probes
-  what your subscription can reach, then shows all 27 skills grouped by job and marked ready,
-  limited or needs input, with three to start with for your role. Use when the user says "get
-  started", "set up BitScoreCoWork", "what can this plugin do", "which skills can I use", "check
-  my Bitsight access", "why did that skill say not entitled", pastes a Bitsight token, asks where
-  to keep it ("here is my token", "save my token to a file"), or has just installed the plugin.
-  Not for the rating itself: use `mycompany`. Not for which regulations bind you: use `regmap`.
-  Not for today's threat read: use `cyber-weather`.
+  The front door to BitScoreCoWork: checks the Bitsight token and what your
+  subscription can reach, then shows all 27 skills as ready, limited or needing input.
+  Use for "get started", "set up BitScoreCoWork", "what can this plugin do", "check my
+  Bitsight access", "why did that skill say not entitled", or when the user pastes a
+  Bitsight token or asks where to keep it. Not for the rating (`mycompany`),
+  regulations (`regmap`) or today's threats (`cyber-weather`).
 metadata:
   version: "1.0.0"
 ---

@@ -1,15 +1,13 @@
 ---
 name: incident-notify
 description: >
-  After a cyber incident, answers "what do we have to report, to whom, and by when?": every
-  regulatory clock as an absolute date-time with trigger, recipient and citation from BitScore's
-  live register (India, US, EU, UK, Australia, New Zealand, Singapore, UAE, Canada), then draft
-  notifications. Works without a Bitsight token. Use for "we've had an incident", "draft our
-  CERT-In report", "are we legally required to report this, yes or no?", "DORA major incident",
-  "8-K cyber disclosure", "GDPR 72 hours", or any question about an incident-reporting deadline or
-  step under a regulator's rules, for a live incident or a runbook. Not for a simulated exercise:
-  use `tabletop`. Not for a breach at a vendor: use `vendor-breach`. Not for which regulations
-  apply in general: use `regmap`.
+  After a cyber incident: what to report, to whom and by when, with every regulatory
+  clock as a date-time and citation (India, US, EU, UK, Australia, New Zealand,
+  Singapore, UAE, Canada), then draft notifications. Works without a Bitsight token.
+  Use for "we've had an incident", "draft our CERT-In report", "are we legally
+  required to report this", "GDPR 72 hours", "DORA major incident", "8-K", or any
+  incident-reporting deadline. Not for an exercise (`tabletop`), a vendor's breach
+  (`vendor-breach`) or which regulations apply (`regmap`).
 metadata:
   version: "1.0.0"
 ---

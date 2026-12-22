@@ -1,13 +1,11 @@
 ---
 name: remediation-plan
 description: >
-  Reads Bitsight's own Risk Remediation Plan for your organisation or a subsidiary: which
-  findings Bitsight ranks first on a risk vector, how many fixes each grade step takes and, for
-  Critical Vulnerability Management, the grade Bitsight projects at 30, 60 and 90 days under each
-  scenario. Use for "what does Bitsight say we should fix first", "how many fixes to get TLS to a
-  B", "show our remediation plan", "fastest way to lift our web app grade". Not for a sequenced
-  30/60/90 plan with owners across all vectors: use `remediation-roadmap`. Not for how fast we
-  are closing findings: use `remediation-velocity`. Not for a vendor: use `vendor-brief`.
+  Reads Bitsight's own Risk Remediation Plan for your organisation or a subsidiary:
+  what Bitsight ranks first and how many fixes each grade step takes. Use for "what
+  does Bitsight say we should fix first", "how many fixes to get TLS to a B", "show
+  our remediation plan". Not for a 30/60/90 plan with owners (`remediation-roadmap`),
+  the pace of fixing (`remediation-velocity`) or a vendor (`vendor-brief`).
 metadata:
   version: "1.0.0"
 ---

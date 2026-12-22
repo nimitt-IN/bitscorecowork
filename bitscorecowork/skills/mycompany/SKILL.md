@@ -1,14 +1,11 @@
 ---
 name: mycompany
 description: >
-  Your own organisation's current Bitsight security rating: the number, its band,
-  the 30, 90 and 365-day change, the weakest risk vectors, open findings by
-  severity and what drove any recent move, with pointers to end-of-life software
-  and expiring certificates. Use when the user asks "check our Bitsight rating",
-  "what's our security score", "how are we rated", "show our rating", "why did our
-  score drop". Not for a vendor: use `vendor-brief`. Not for the whole portfolio:
-  use `myportfolio`. Not for a board deck: use `boardpack`. Not for a comparison
-  with peers: use `peer-index`. Not for a fix list: use `remediation-roadmap`.
+  Your own organisation's Bitsight rating: number, band, trend, weakest risk vectors,
+  open findings and what drove recent moves. Use for "check our Bitsight rating",
+  "what's our security score", "how are we rated", "why did our score drop". Not for a
+  vendor (`vendor-brief`), the portfolio (`myportfolio`), a board deck (`boardpack`),
+  peers (`peer-index`) or a fix list (`remediation-roadmap`).
 metadata:
   version: "1.0.0"
 ---

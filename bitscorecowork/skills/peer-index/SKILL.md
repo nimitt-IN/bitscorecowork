@@ -1,14 +1,12 @@
 ---
 name: peer-index
 description: >
-  Benchmarks one organisation against its sector and against a named peer
-  cohort: rating, percentile, 12-month trend and risk-vector standing, with the
-  sample size and selection basis stated and peers anonymised by default. Use
-  for "where do we sit against our peers", "how do we compare to other banks",
-  "sector benchmarking", "are we above the industry average", "rank us against
-  these named competitors". Not for your own posture in depth: use `mycompany`. Not
-  for the state of the whole portfolio: use `myportfolio`. Not for a board
-  narrative: use `boardpack`. Not for one vendor's decision: use `vendor-brief`.
+  Benchmarks one organisation against its sector and a named peer group: rating,
+  percentile, 12-month trend and risk vectors, with peers anonymised by default. Use
+  for "where do we sit against our peers", "how do we compare to other banks", "are we
+  above the industry average". Not for your own posture in depth (`mycompany`), the
+  portfolio (`myportfolio`), a board narrative (`boardpack`) or one vendor's decision
+  (`vendor-brief`).
 metadata:
   version: "1.0.0"
 ---

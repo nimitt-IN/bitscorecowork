@@ -1,13 +1,12 @@
 ---
 name: remediation-velocity
 description: >
-  Shows the remediation backlog and the pace of fixing: Bitsight's remediation tracking summary
-  by status for your organisation, the month-end trend of findings by grade for each Diligence
-  risk vector, and the rating changes that fixes (or new findings) produced over the same months.
-  Answers "are we fixing faster than new findings arrive", "how big is our backlog", "remediation
-  progress this quarter", "is our fix rate improving". Not for what to fix and in what order: use
-  `remediation-roadmap`. Not for Bitsight's fixes-per-grade plan: use `remediation-plan`. Not for
-  a general rating review: use `mycompany`. Not for a board deck: use `boardpack`.
+  Shows your remediation backlog and pace of fixing: status summary, monthly findings
+  trend by risk vector and the rating changes that followed. Use for "are we fixing
+  faster than new findings arrive", "how big is our backlog", "remediation progress
+  this quarter". Not for what to fix first (`remediation-roadmap`), Bitsight's fixes
+  per grade (`remediation-plan`), a rating review (`mycompany`) or a board deck
+  (`boardpack`).
 metadata:
   version: "1.0.0"
 ---

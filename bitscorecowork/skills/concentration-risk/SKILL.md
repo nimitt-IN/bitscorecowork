@@ -1,15 +1,12 @@
 ---
 name: concentration-risk
 description: >
-  Shows who is exposed if a shared provider or product fails or is breached:
-  the providers most of your portfolio depends on, the view for your critical
-  tier, single points of dependence, each provider's own rating, and a "what
-  if" for a named provider or product, tied to your instrument's third-party
-  provisions. Use for "concentration risk", "fourth-party risk", "which vendors
-  use this provider", "what if this cloud or software supplier goes down", "who
-  depends on this product". Not for one vendor's due diligence: use
-  `vendor-brief`. Not for a breach that has happened: use `vendor-breach`. Not
-  for a named CVE: use `cve-sweep`. Not for portfolio ratings: use `myportfolio`.
+  Shows who is exposed if a shared provider or product fails: the providers most of
+  your portfolio depends on, single points of dependence and a "what if" for a named
+  one. Use for "concentration risk", "fourth-party risk", "which vendors use this
+  provider", "what if this cloud supplier goes down". Not for one vendor's due
+  diligence (`vendor-brief`), an actual breach (`vendor-breach`), a CVE (`cve-sweep`)
+  or portfolio ratings (`myportfolio`).
 metadata:
   version: "1.0.0"
 ---

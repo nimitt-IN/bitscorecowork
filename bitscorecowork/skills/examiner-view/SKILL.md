@@ -1,15 +1,12 @@
 ---
 name: examiner-view
 description: >
-  Shows which clause of the entity's own binding instrument each kind of externally
-  observable weakness could be cited under by a supervisor or auditor. Takes the
-  company's Bitsight findings (your own by default, a vendor on request) and returns
-  finding group, count, worst severity, clause, strength (direct or indicative) and
-  the evidence that closes it, then the three highest-leverage fixes. Mapped: RBI
-  Directions 2026, SEBI CSCRF, DORA, NYDFS Part 500. Use for "what would an examiner
-  cite", "map our findings to DORA articles or RBI paragraphs", "prepare for the inspection". Not
-  for which regulations apply or a framework map: use `regmap`. Not for a customer
-  questionnaire: use `assurance-pack`.
+  Shows which clause of your binding instrument a supervisor or auditor could cite for
+  each Bitsight finding, the evidence that closes it and the top three fixes. Covers
+  RBI Directions 2026, SEBI CSCRF, DORA and NYDFS Part 500. Use for "what would an
+  examiner cite", "map our findings to DORA articles or RBI paragraphs", "prepare for
+  the inspection". Not for which regulations apply (`regmap`) or a customer
+  questionnaire (`assurance-pack`).
 metadata:
   version: "1.0.0"
 ---

@@ -1,16 +1,12 @@
 ---
 name: regmap
 description: >
-  Answers "which cyber and data-protection instruments bind this entity, and what
-  does our Bitsight evidence say against them?" across India, the US, the EU, the
-  UK, Australia, New Zealand, Singapore, the UAE and Canada. Returns the instruments
-  from BitScore's live register, then an evidence map to NIST CSF 2.0, ISO/IEC
-  27001:2022 and each regulator's obligation areas. Use for "which regulations
-  apply to us", "which cyber regulations is this bank under", "map our Bitsight data
-  to NIST", "which CSCRF category are we",
-  "evidence map for our auditor". Not for clause or paragraph-level citations: use
-  `examiner-view`. Not for a customer questionnaire:
-  use `assurance-pack`. Not for an incident or its deadlines: use `incident-notify`.
+  Says which cyber and data-protection instruments bind an entity in India, the US,
+  the EU, the UK, Australia, New Zealand, Singapore, the UAE or Canada, and maps
+  Bitsight evidence to them, NIST CSF 2.0 and ISO 27001. Use for "which regulations
+  apply to us", "which CSCRF category are we", "map our Bitsight data to NIST",
+  "evidence map for our auditor". Not for clause citations (`examiner-view`), a
+  questionnaire (`assurance-pack`) or incident deadlines (`incident-notify`).
 metadata:
   version: "1.0.0"
 ---

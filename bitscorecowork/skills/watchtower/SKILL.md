@@ -1,15 +1,12 @@
 ---
 name: watchtower
 description: >
-  A recurring portfolio change digest: what moved since the last review (rating
-  bands, movers and their drivers, Bitsight alerts, breach events), triaged into
-  act now, watch and ignore, with the reason for each. Use for "what changed
-  since last week", "weekly vendor risk update", "run our portfolio monitoring
-  digest", "any new risks in the portfolio", "set up recurring Bitsight
-  monitoring". Not for the current state of the whole portfolio: use
-  `myportfolio`. Not for one vendor's decision brief: use `vendor-brief`. Not
-  for a vendor breach and your own reporting clocks: use `vendor-breach`. Not
-  for the day's global threat picture: use `cyber-weather`.
+  A recurring digest of what changed in your portfolio since the last review: rating
+  moves, alerts and breach events, sorted into act now, watch and ignore. Use for
+  "what changed since last week", "weekly vendor risk update", "any new risks in the
+  portfolio", "set up recurring Bitsight monitoring". Not for the portfolio's current
+  state (`myportfolio`), one vendor (`vendor-brief`), a vendor's breach
+  (`vendor-breach`) or global threats (`cyber-weather`).
 metadata:
   version: "1.0.0"
 ---

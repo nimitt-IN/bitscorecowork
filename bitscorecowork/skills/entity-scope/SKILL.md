@@ -1,14 +1,12 @@
 ---
 name: entity-scope
 description: >
-  Validate a company's Bitsight digital footprint: why Bitsight attributes a domain
-  or IP to you (its own stated evidence), which assets look mis-attributed, which
-  are shared or duplicated, a dispute submission for the genuine errors and an
-  asset inventory ready for sign-off. Use when the user says "those IPs aren't
-  ours", "this asset doesn't belong to us", "why is this domain attributed to us",
-  "validate our Bitsight footprint", "dispute an asset with Bitsight". Not for
-  analysing or fixing the findings: use `remediation-roadmap`. Not for scoping a
-  test: use `vapt-plan`. Not for a vendor's overall posture: use `vendor-brief`.
+  Validates a company's Bitsight footprint: why a domain or IP is attributed to you,
+  what looks wrong or shared, a dispute submission and an asset inventory. Use for
+  "those IPs aren't ours", "why is this domain attributed to us", "validate our
+  Bitsight footprint", "dispute an asset". Not for fixing findings
+  (`remediation-roadmap`), scoping a test (`vapt-plan`) or a vendor's posture
+  (`vendor-brief`).
 metadata:
   version: "1.0.0"
 ---

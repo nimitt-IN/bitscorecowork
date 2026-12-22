@@ -1,13 +1,12 @@
 ---
 name: remediation-roadmap
 description: >
-  Builds a sequenced 30/60/90-day plan to improve a Bitsight rating: which risk vectors to fix,
-  in what order, on which assets, who owns each item, the effort and the expected direction of
-  impact (never a points forecast). Covers end-of-life software and expiring certificates. Use
-  for "how do we improve our Bitsight score", "we're at 690, how do we get to 740", "what should
-  we fix first", "rating improvement plan". Not for Bitsight's own fix order and fixes-per-grade:
-  use `remediation-plan`. Not for backlog and pace of fixing: use `remediation-velocity`. Not for
-  a certificate calendar alone: use `cert-expiry`. Not for a tester's plan: use `vapt-plan`.
+  Builds a 30/60/90-day plan to improve a Bitsight rating: what to fix, in what order,
+  on which assets, with owners and effort (never a points forecast). Use for "how do
+  we improve our Bitsight score", "we're at 690, how do we get to 740", "what should
+  we fix first". Not for Bitsight's own fix order (`remediation-plan`), backlog and
+  pace (`remediation-velocity`), certificates alone (`cert-expiry`) or a tester's plan
+  (`vapt-plan`).
 metadata:
   version: "1.0.0"
 ---

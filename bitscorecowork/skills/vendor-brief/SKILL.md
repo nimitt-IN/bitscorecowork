@@ -1,15 +1,12 @@
 ---
 name: vendor-brief
 description: >
-  A pre-contract or renewal due-diligence brief on one vendor from Bitsight
-  data: rating in context, material findings, breach history, exposed
-  credentials, how much of your portfolio depends on them, then a go, go with
-  conditions or no-go recommendation, clauses to negotiate and a re-review date.
-  Use for "run due diligence on this vendor", "should we onboard this supplier",
-  "vendor risk brief", "assess this third party before we sign". Not for the
-  whole portfolio: use `myportfolio`. Not for a vendor that has just had a
-  breach: use `vendor-breach`. Not for shared providers across vendors: use
-  `concentration-risk`. Not for clause-by-clause mapping: use `examiner-view`.
+  A due-diligence brief on one vendor before contract or renewal: rating, findings,
+  breach history, dependence, then go, go with conditions or no-go, with clauses to
+  negotiate. Use for "run due diligence on this vendor", "should we onboard this
+  supplier", "assess this third party before we sign". Not for the whole portfolio
+  (`myportfolio`), a vendor just breached (`vendor-breach`), shared providers
+  (`concentration-risk`) or clause mapping (`examiner-view`).
 metadata:
   version: "1.0.0"
 ---

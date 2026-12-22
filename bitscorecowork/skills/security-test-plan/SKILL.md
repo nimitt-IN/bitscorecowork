@@ -1,15 +1,12 @@
 ---
 name: security-test-plan
 description: >
-  Produces a complete engagement pack for a penetration test (VAPT) or a breach and attack
-  simulation, seeded by Bitsight's outside-in observations of an authorised, in-scope estate:
-  scoped test plan, phase-by-phase methodology, MITRE ATT&CK-mapped scenario descriptions, a rules
-  of engagement template, and executive summary and findings templates for the testers to
-  complete. Plans and templates only: no exploit code, no scanning, and written authorisation
-  first. Use for "build a security test plan", "pen test engagement pack", "rules of engagement
-  for a penetration test", "scope a BAS exercise", "pen test this host". Not for a vulnerability
-  assessment plan with a prioritised findings report: use `vapt-plan`. Not for a crisis rehearsal:
-  use `tabletop`.
+  Produces a full engagement pack for an authorised penetration test or breach and
+  attack simulation: scope, methodology, MITRE ATT&CK scenarios, rules of engagement
+  and report templates. Plans only: no exploit code or scanning, and written
+  authorisation first. Use for "pen test engagement pack", "rules of engagement for a
+  penetration test", "scope a BAS exercise", "pen test this host". Not for a
+  vulnerability assessment plan (`vapt-plan`) or a crisis rehearsal (`tabletop`).
 metadata:
   version: "1.0.0"
 ---

@@ -1,14 +1,12 @@
 ---
 name: underwriter-view
 description: >
-  Prepares a pre-renewal cyber insurance readiness brief: sets what is visible from outside
-  (exposed remote services, vulnerability remediation, end-of-life software, SPF, DKIM and DMARC,
-  transport encryption, disclosed incidents, credential exposure, provider concentration) against
-  the themes proposal forms commonly ask, flags draft answers that outside-in evidence appears to
-  contradict, and lists what no outsider can see. Use for "cyber insurance renewal", "what will
-  the underwriter see", "check our proposal form answers", "ransomware supplemental". Not
-  underwriting advice and no premium prediction. Not for financial loss estimates: use
-  `quantify`. Not for regulators: use `examiner-view`.
+  Prepares a cyber insurance readiness brief: sets what is visible from outside
+  against common proposal-form themes and flags draft answers the evidence appears to
+  contradict. No underwriting advice or premium prediction. Use for "cyber insurance
+  renewal", "what will the underwriter see", "check our proposal form answers",
+  "ransomware supplemental". Not for financial loss estimates (`quantify`) or
+  regulators (`examiner-view`).
 metadata:
   version: "1.0.0"
 ---
