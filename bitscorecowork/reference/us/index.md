@@ -41,11 +41,11 @@ fallback and the explanatory layer. The NIST CSF 2.0 and ISO/IEC 27001:2022 colu
 >   quotes a letter or subsection, it was read at source; anything finer must be read off the published
 >   text by the user's compliance team.
 
-**Verified on 25 September 2026; re-verified 16 November 2026.** No instrument in force here changed in
-between. The re-read used the eCFR's version history for 12 CFR 53, 225 and 304, 16 CFR 314, 45 CFR 164
-and 17 CFR 229.106; the Federal Register for anything proposed or final since; the SEC's form files
-(Form 8-K last changed 25 August 2026, Form 6-K 30 September 2025, both before the last reading);
-NYDFS's guidance and industry letters; CISA's CIRCIA page; and occ.gov. Every row is **Primary**: read
+**Verified on 25 September 2026; re-verified 16 November and 23 December 2026.** No clock below changed
+in between. The 23 December re-read used the eCFR text and version history for 12 CFR 53, 225 and 304,
+16 CFR 314, 45 CFR 164 and 17 CFR 229.106; the Federal Register; the SEC's Form 8-K and Form 6-K;
+NYDFS's Part 500 text and cybersecurity page; CISA's CIRCIA page and reginfo.gov. (45 CFR 164 changed
+only in the Privacy Rule, subpart E, published 19 November 2026: the breach subpart did not change.) Every row is **Primary**: read
 from the issuing body's own text on sec.gov, dfs.ny.gov, the eCFR and cisa.gov. One thing is
 deliberately **not** covered, and the skill must say so rather than imply otherwise: **US state
 breach-notification laws** (every state has one, with its own thresholds and windows).
@@ -61,7 +61,7 @@ breach-notification laws** (every state has one, with its own thresholds and win
 | NYDFS, 23 NYCRR 500.17(a) | NYDFS-regulated entities | **72 hours** | **determining** a cybersecurity incident occurred | NYDFS Superintendent |
 | NYDFS, 23 NYCRR 500.17(c) | NYDFS-regulated entities | **24 hours**, then **30 days** | making an **extortion payment** | NYDFS Superintendent |
 | Computer-Security Incident Notification Rule | US banking organisations | **36 hours** | **determining** a notification incident occurred | OCC, Federal Reserve or FDIC |
-| Same rule, service-provider limb | Bank service providers | **as soon as possible** | determining covered services were disrupted ≥ 4 hours | each affected bank's designated contact |
+| Same rule, service-provider limb | Bank service providers | **as soon as possible** | determining covered services were materially disrupted or degraded, or are reasonably likely to be, for ≥ 4 hours | each affected bank's designated contact |
 | HIPAA Breach Notification Rule | Covered entities | **60 calendar days** at the outside | **discovery** | individuals; HHS; media over 500 in a State |
 | HIPAA, business-associate limb | Business associates | **60 calendar days** at the outside | **discovery** | the covered entity |
 | FTC Safeguards Rule, 16 CFR 314.4(j) | Non-bank financial institutions (FTC) | **30 days** | **discovery** | FTC |
@@ -112,6 +112,6 @@ user's compliance and legal team.
 
 <!-- provenance
 mirrors: bitscore.in lib/incident-clocks-us-eu.ts, lib/tools/global-regulation-finder.ts
-verified: 2026-11-16
-next-review: 2027-02-16
+verified: 2026-12-23
+next-review: 2027-03-23
 -->

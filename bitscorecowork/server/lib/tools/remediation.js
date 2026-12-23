@@ -93,7 +93,7 @@ module.exports = [
     title: "Risk remediation plan",
     annotations: READ_ONLY,
     description:
-      "Bitsight's own Risk Remediation Plan (latest completed; own organisation and subsidiaries): `grade_steps` and `items`, or CVM `scenarios`. Omit `risk_vector` to list plans.",
+      "Bitsight's own Risk Remediation Plan (own organisation and subsidiaries): `grade_steps` and `items`, or CVM `scenarios`. Omit `risk_vector` to list plans.",
     inputSchema: {
       type: "object",
       properties: {

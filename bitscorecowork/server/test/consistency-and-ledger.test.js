@@ -586,7 +586,7 @@ test("nothing an upstream sends becomes a top-level key of a result", async () =
     if (url.host === "www.bitscore.in") return response(200, { text: "ok (verified 2026-12-01)", data: { schema_version: "2.0", headlines: [], findings: [], instruments: [], obligations: [] }, ...poison });
     if (/\/v1\/insights$|\/v1\/tiers$|\/infrastructure\/reasons\/$/.test(url.pathname)) return response(200, []);
     return response(200, {
-      ...poison, count: 1, links: { next: null }, results: [{ guid: "plan-1", status: "completed", created_date: "2026-12-01", company_guid: G, leak_guid: "l", record_count: 1, date_added: "2026-01-01" }],
+      ...poison, count: 1, links: { next: null }, results: [{ guid: "plan-1", status: "completed", created_date: "2026-12-01", company_guid: G, leak_guid: "l", record_count: 1, date_added: "2026-01-01", assets: [{ asset: "host.example" }] }],
       guid: G, name: "N", customer: { my_company_guid: G }, company_guid: G, ratings: {}, risk_vector_averages: [], industries: [], statuses: [], findings_risk_vector_counts: [], items: [], plan: [],
     });
   };
@@ -731,7 +731,7 @@ test("instructions: under 3,000 characters, static, and they route every skill",
   // Read from the plugin's own folder in the TEST only: the server never lists it.
   const skillsDir = path.join(__dirname, "..", "..", "skills");
   const skills = fs.readdirSync(skillsDir).filter((d) => fs.existsSync(path.join(skillsDir, d, "SKILL.md")));
-  assert.equal(skills.length, 27);
+  assert.equal(skills.length, 31);
   const routing = SERVER_INSTRUCTIONS.split("\n").find((l) => l.startsWith("Prefer the plugin's skills"));
   for (const skill of skills) assert.match(routing, new RegExp(`(^|[ ,:])${skill}([.,]|$)`), `the routing map does not name ${skill}`);
   for (const rule of [

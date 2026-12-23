@@ -1,16 +1,14 @@
 ---
 name: entity-scope
 description: >
-  Validate a company's Bitsight digital footprint: why Bitsight attributes a domain
-  or IP to you (its own stated evidence), which assets look mis-attributed, which
-  are shared or duplicated, a dispute submission for the genuine errors and an
-  asset inventory ready for sign-off. Use when the user says "those IPs aren't
-  ours", "this asset doesn't belong to us", "why is this domain attributed to us",
-  "validate our Bitsight footprint", "dispute an asset with Bitsight". Not for
-  analysing or fixing the findings: use `remediation-roadmap`. Not for scoping a
-  test: use `vapt-plan`. Not for a vendor's overall posture: use `vendor-brief`.
+  Validates a company's Bitsight footprint: why a domain or IP is attributed to you,
+  what looks wrong or shared, a dispute submission and an asset inventory. Use for
+  "those IPs aren't ours", "why is this domain attributed to us", "validate our
+  Bitsight footprint", "dispute an asset". Not for fixing findings
+  (`remediation-roadmap`), scoping a test (`vapt-plan`) or a vendor's posture
+  (`vendor-brief`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # entity-scope: validating the Bitsight digital footprint
@@ -157,13 +155,13 @@ context questions come after the first results, together, because the data sharp
     a sentence it did not flag; anything else changed means the whole text goes back to it once, as
     a new foreground call. Never end the turn or send an interim message while a pass is pending: do
     the pass, then answer once. Inline checking is allowed only when no such agent exists. Put any
-    closing offer or question above the appendix: the appendix comes last, and its last line is
-    exactly one of "Verified against tool results: yes, by evidence-verifier (N claims checked, M
-    results re-pulled)", "Verified against tool results: yes, inline (no verifier available)" or
-    "Verified against tool results: no: <reason>" ("no" only for a gap left in the delivered text,
-    not because corrections were applied). Every reply that reports a tool result carries this
-    appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
-    so in the appendix, never skip it.
+    closing offer or question above the appendix: the appendix comes last, with only the footer line
+    of `pages.md` after it, and its last line is exactly one of "Verified against tool results: yes,
+    by evidence-verifier (N claims checked, M results re-pulled)", "Verified against tool results:
+    yes, inline (no verifier available)" or "Verified against tool results: no: <reason>" ("no" only
+    for a gap left in the delivered text, not because corrections were applied). Every reply that
+    reports a tool result carries this appendix, a first-stage, partial or degraded answer included:
+    if the data looks unreliable, say so in the appendix, never skip it.
 
 ## Output
 
@@ -197,6 +195,13 @@ a workbook and the submission a document: date each file and do not overwrite an
 the sequence of reviews is the audit trail. Next: `vapt-plan` or `security-test-plan` once scope
 is confirmed, `remediation-roadmap` for findings on the assets that stay, `vendor-brief` where a
 shared-responsibility asset points at a third party.
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`map`: mode `view`: columns "Why Bitsight links it", "Asset", "Our reading" (yours, shared,
+disputed). Up to 60 assets, disputed ones first; the full inventory is a folded table.
 
 ## Guardrails
 

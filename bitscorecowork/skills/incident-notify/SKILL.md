@@ -1,17 +1,15 @@
 ---
 name: incident-notify
 description: >
-  After a cyber incident, answers "what do we have to report, to whom, and by when?": every
-  regulatory clock as an absolute date-time with trigger, recipient and citation from BitScore's
-  live register (India, US, EU, UK, Australia, New Zealand, Singapore, UAE, Canada), then draft
-  notifications. Works without a Bitsight token. Use for "we've had an incident", "draft our
-  CERT-In report", "are we legally required to report this, yes or no?", "DORA major incident",
-  "8-K cyber disclosure", "GDPR 72 hours", or any question about an incident-reporting deadline or
-  step under a regulator's rules, for a live incident or a runbook. Not for a simulated exercise:
-  use `tabletop`. Not for a breach at a vendor: use `vendor-breach`. Not for which regulations
-  apply in general: use `regmap`.
+  After a cyber incident: what to report, to whom and by when, with every regulatory
+  clock as a date-time and citation (India, US, EU, UK, Australia, New Zealand,
+  Singapore, UAE, Canada), then draft notifications. Works without a Bitsight token.
+  Use for "we've had an incident", "draft our CERT-In report", "are we legally
+  required to report this", "GDPR 72 hours", "DORA major incident", "8-K", or any
+  incident-reporting deadline. Not for an exercise (`tabletop`), a vendor's breach
+  (`vendor-breach`) or which regulations apply (`regmap`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # incident-notify: the clocks and the drafts after an incident
@@ -175,17 +173,17 @@ Your time zone for the deadlines is the user's unless they name another.
     a sentence it did not flag; anything else changed means the whole text goes back to it once, as
     a new foreground call. Never end the turn or send an interim message while a pass is pending: do
     the pass, then answer once. Inline checking is allowed only when no such agent exists. Put any
-    closing offer or question above the appendix: the appendix comes last, and its last line is
-    exactly one of "Verified against tool results: yes, by evidence-verifier (N claims checked, M
-    results re-pulled)", "Verified against tool results: yes, inline (no verifier available)" or
-    "Verified against tool results: no: <reason>" ("no" only for a gap left in the delivered text,
-    not because corrections were applied). Every reply that reports a tool result carries this
-    appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
-    so in the appendix, never skip it. In the pass, check every deadline, reference number and
-    recipient against a tool result or the file read. Deliver in chat as Markdown, which is fastest
-    to edit under pressure; use a document skill only if one is available and the user asks for
-    files. Then offer `entity-scope` (disputed asset), `vendor-breach` or `vendor-brief` (a provider
-    caused it), and `tabletop` once it is closed.
+    closing offer or question above the appendix: the appendix comes last, with only the footer line
+    of `pages.md` after it, and its last line is exactly one of "Verified against tool results: yes,
+    by evidence-verifier (N claims checked, M results re-pulled)", "Verified against tool results:
+    yes, inline (no verifier available)" or "Verified against tool results: no: <reason>" ("no" only
+    for a gap left in the delivered text, not because corrections were applied). Every reply that
+    reports a tool result carries this appendix, a first-stage, partial or degraded answer included:
+    if the data looks unreliable, say so in the appendix, never skip it. In the pass, check every
+    deadline, reference number and recipient against a tool result or the file read. Deliver in chat
+    as Markdown, which is fastest to edit under pressure; use a document skill only if one is
+    available and the user asks for files. Then offer `entity-scope` (disputed asset),
+    `vendor-breach` or `vendor-brief` (a provider caused it), and `tabletop` once it is closed.
 
 ## Output
 
@@ -222,6 +220,14 @@ Verified against tool results: <one of the forms in rules/evidence.md>
 A short answer (one question about one clock, or a reply on the no-token path) keeps the first
 block down to the "Determination" line, the clock asked about with its trigger, recipient and
 citation, and section 8 in the same form. It is never delivered without section 8.
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`clock`: one entry per clock, with the due time, trigger, recipient, citation and link as the
+register returned them. The drafts are folded sections. In a live incident send the clocks in chat
+first.
 
 ## Guardrails
 

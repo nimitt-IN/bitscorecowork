@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.1.0
+
+31 skills and 35 server tools. Everything reads; nothing writes to Bitsight.
+
+### Added
+
+- **A page with every answer.** Each skill saves one interactive page on your computer, in one of
+  six designs: dial, map, clock, wall, route and front page. Pages work offline, print, and have no
+  outside connection. Say "chat only" for none.
+- **Four skills.** `attack-paths` (how an attacker could get in, and which fixes close the most paths),
+  `today` (the one thing that needs you), `blast-radius` (what you lose if a provider stops) and
+  `patch-race` (which open flaws attackers already use).
+- **One server tool.** `bitsight_get_exposure_map`: signs of infection and weaknesses on your own
+  estate, grouped by host.
+- **`path-challenger` agent.** Argues against each attack path before you see it.
+- **Sample pages** for an invented company, with no token: ask `start` to "show me a sample".
+- **A footer on every output**: copyright, TLP label, a reminder that a human must verify everything,
+  and a feedback address.
+
+### Changed
+
+- The regulation files were refreshed; each file states when it was last read at source.
+
 ## 1.0.0
 
 27 skills and 34 server tools. Everything reads; nothing writes to Bitsight.

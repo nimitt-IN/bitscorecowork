@@ -1,19 +1,14 @@
 ---
 name: vendor-breach
 description: >
-  A vendor has had a breach: what does it start for you? Takes a vendor in
-  Bitsight breach intelligence, or one that has told you of an incident, and
-  lays out what is known and how reliable it is, which of your own reporting
-  clocks could start and when each would fall due, who to notify, what to ask
-  the vendor now, and the vendor's posture since. Use for "our vendor was
-  breached", "a supplier notified us of an incident", "does this vendor breach
-  trigger our reporting", "third-party incident, what are our deadlines", or a
-  request to write a public or customer statement about a vendor's breach. Not
-  for an incident in your own systems: use `incident-notify`. Not for routine
-  due diligence: use `vendor-brief`. Not for who else depends on the vendor:
-  use `concentration-risk`.
+  A vendor has had a breach: what is known, which of your own reporting clocks could
+  start and when they fall due, who to notify and what to ask the vendor. Use for "our
+  vendor was breached", "a supplier notified us of an incident", "does this vendor
+  breach trigger our reporting", or a public or customer statement about a vendor's
+  breach. Not for an incident in your own systems (`incident-notify`), due diligence
+  (`vendor-brief`) or who else depends on the vendor (`concentration-risk`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # vendor-breach: a vendor's breach, mapped to your own clocks
@@ -128,16 +123,16 @@ whatever is still unknown:
    unchanged and make only three kinds of edit: replace each wording it corrected with its
    correction, exactly; delete what it flagged; fill the integers N and M. Do not rewrite headings,
    order, bullets or tables; no new sentence (no added opening line or summary) and no rewording of
-   a sentence it did not flag; anything else changed means the whole text goes back to it once, as
-   a new foreground call. Never end the turn or send an interim message while a pass is pending: do
+   a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
+   new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Inline checking is allowed only when no such agent exists. Put any
-   closing offer or question above the appendix: the appendix comes last, and its last line is
-   exactly one of "Verified against tool results: yes, by evidence-verifier (N claims checked, M
-   results re-pulled)", "Verified against tool results: yes, inline (no verifier available)" or
-   "Verified against tool results: no: <reason>" ("no" only for a gap left in the delivered text,
-   not because corrections were applied). Every reply that reports a tool result carries this
-   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
-   so in the appendix, never skip it.
+   closing offer or question above the appendix: the appendix comes last, with only the footer line
+   of `pages.md` after it, and its last line is exactly one of "Verified against tool results: yes,
+   by evidence-verifier (N claims checked, M results re-pulled)", "Verified against tool results:
+   yes, inline (no verifier available)" or "Verified against tool results: no: <reason>" ("no" only
+   for a gap left in the delivered text, not because corrections were applied). Every reply that
+   reports a tool result carries this appendix, a first-stage, partial or degraded answer included:
+   if the data looks unreliable, say so in the appendix, never skip it.
 
 ## Output
 
@@ -187,7 +182,14 @@ Evidence and coverage
 (from bitscore_evidence_ledger, as rules/evidence.md sets out; ends with the verification line)
 ```
 
-Deliver in chat as Markdown. Write a file only if the user asks.
+Deliver in chat as Markdown. Apart from the page, write a file only if the user asks.
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`clock`: one entry per clock that could run for the user. Sections: what is known and how reliable
+it is, what to ask the vendor now, the vendor's posture since.
 
 ## Guardrails
 

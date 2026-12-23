@@ -480,7 +480,7 @@ test("an IPv4-mapped IPv6 address is sent in one spelling", () => {
 test("the tool schemas are pinned: tools/list is byte for byte the published one", () => {
   const s = makeServer({ env: {} });
   const body = JSON.stringify({ jsonrpc: "2.0", id: 1, result: { tools: s.server.listed } });
-  assert.equal(Buffer.byteLength(body), 19_995);
+  assert.equal(Buffer.byteLength(body), 19_999);
   assert.equal(crypto.createHash("sha256").update(JSON.stringify(s.server.listed)).digest("hex"), TOOLS_LIST_SHA256);
 });
-const TOOLS_LIST_SHA256 = "d28182ac87a645c8b2ca5361346fa0822e4fb6bdcddb836c8f5a3d9fc7886d0a";
+const TOOLS_LIST_SHA256 = "c436306ee6943401beea877b552d0ebd703a568b18c0e65eea7f1e4c2cd8f076";

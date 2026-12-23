@@ -1,0 +1,182 @@
+{
+ "design": "map",
+ "skill": "blast-radius",
+ "company": "Meridian Foods Ltd",
+ "as_of": "{+0}",
+ "title": "If Kestrel Cloud fails, three of your four services go with it",
+ "subtitle": "Two of its customers are vendors you rely on every day.",
+ "map": {
+  "mode": "fail",
+  "columns": [
+   "Shared provider",
+   "Your vendor",
+   "What you would lose"
+  ],
+  "question": "What if this fails?",
+  "count_label": "services affected",
+  "nodes": [
+   {
+    "id": "k",
+    "label": "Kestrel Cloud",
+    "column": 0,
+    "kind": "entry",
+    "status": "seen",
+    "note": "3 of 5 vendors"
+   },
+   {
+    "id": "s",
+    "label": "Silverline Telecom",
+    "column": 0,
+    "kind": "entry",
+    "status": "seen",
+    "note": "1 of 5 vendors"
+   },
+   {
+    "id": "g",
+    "label": "Granite Hosting",
+    "column": 0,
+    "kind": "entry",
+    "status": "seen",
+    "note": "2 of 5 vendors"
+   },
+   {
+    "id": "n",
+    "label": "Northwind Logistics",
+    "column": 1,
+    "kind": "step",
+    "status": "seen"
+   },
+   {
+    "id": "a",
+    "label": "Acorn Payroll",
+    "column": 1,
+    "kind": "step",
+    "status": "seen"
+   },
+   {
+    "id": "b",
+    "label": "Blue Harbour Bank",
+    "column": 1,
+    "kind": "step",
+    "status": "seen"
+   },
+   {
+    "id": "w",
+    "label": "Willow Health",
+    "column": 1,
+    "kind": "step",
+    "status": "seen"
+   },
+   {
+    "id": "c",
+    "label": "Summit Couriers",
+    "column": 1,
+    "kind": "step",
+    "status": "seen"
+   },
+   {
+    "id": "ord",
+    "label": "Customer orders",
+    "column": 2,
+    "kind": "target",
+    "status": "told"
+   },
+   {
+    "id": "pay",
+    "label": "Staff pay",
+    "column": 2,
+    "kind": "target",
+    "status": "told"
+   },
+   {
+    "id": "del",
+    "label": "Deliveries",
+    "column": 2,
+    "kind": "target",
+    "status": "told"
+   },
+   {
+    "id": "care",
+    "label": "Staff health cover",
+    "column": 2,
+    "kind": "target",
+    "status": "told"
+   }
+  ],
+  "edges": [
+   {
+    "from": "k",
+    "to": "n",
+    "status": "seen"
+   },
+   {
+    "from": "k",
+    "to": "a",
+    "status": "seen"
+   },
+   {
+    "from": "k",
+    "to": "b",
+    "status": "seen"
+   },
+   {
+    "from": "s",
+    "to": "c",
+    "status": "seen"
+   },
+   {
+    "from": "g",
+    "to": "w",
+    "status": "seen"
+   },
+   {
+    "from": "g",
+    "to": "c",
+    "status": "seen"
+   },
+   {
+    "from": "n",
+    "to": "ord",
+    "status": "told"
+   },
+   {
+    "from": "n",
+    "to": "del",
+    "status": "told"
+   },
+   {
+    "from": "a",
+    "to": "pay",
+    "status": "told"
+   },
+   {
+    "from": "b",
+    "to": "pay",
+    "status": "told"
+   },
+   {
+    "from": "c",
+    "to": "del",
+    "status": "told"
+   },
+   {
+    "from": "w",
+    "to": "care",
+    "status": "told"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "text": "Ask Northwind Logistics and Acorn Payroll how they would run without Kestrel Cloud.",
+   "when": "This month",
+   "owner": "Vendor manager"
+  }
+ ],
+ "gaps": [
+  "This company does not exist. Every name, figure and finding on this page was made up to show the design.",
+  "A dependency seen from outside does not prove the vendor has no backup."
+ ],
+ "sample": true,
+ "tlp": "CLEAR"
+}

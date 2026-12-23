@@ -196,7 +196,7 @@ module.exports = [
     ledger: false,
     source: "local",
     description:
-      "Every data call this session by `_evidence.ref`: tool, time, upstream requests, statuses, `rows`, `complete`, `gaps`.",
+      "Every data call this session by `_evidence.ref`: tool, time, statuses, `rows`, `complete`, `gaps`.",
     inputSchema: {
       type: "object",
       properties: { since_ref: { type: "string", _maxLen: 12 } },

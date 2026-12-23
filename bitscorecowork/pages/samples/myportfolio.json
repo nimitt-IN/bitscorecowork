@@ -1,0 +1,231 @@
+{
+ "design": "wall",
+ "skill": "myportfolio",
+ "company": "Meridian Foods Ltd",
+ "as_of": "{+0}",
+ "title": "6 of 25 vendors are in the red",
+ "subtitle": "Northwind Logistics is the one to call: it fell 70 points this month.",
+ "wall": {
+  "tiles": [
+   {
+    "name": "Northwind Logistics",
+    "value": 630,
+    "tone": "bad",
+    "change": -70,
+    "group": "Tier 1",
+    "note": "Basic. Fell a band this month after open ports were found."
+   },
+   {
+    "name": "Blue Harbour Bank",
+    "value": 720,
+    "tone": "warn",
+    "change": -10,
+    "group": "Tier 1",
+    "note": "Intermediate. No new severe findings this month."
+   },
+   {
+    "name": "Kestrel Cloud",
+    "value": 740,
+    "tone": "good",
+    "change": -30,
+    "group": "Tier 2",
+    "note": "Advanced. No new severe findings this month."
+   },
+   {
+    "name": "Acorn Payroll",
+    "value": 760,
+    "tone": "good",
+    "change": -10,
+    "group": "Tier 3",
+    "note": "Advanced. No new severe findings this month."
+   },
+   {
+    "name": "Silverline Telecom",
+    "value": 650,
+    "tone": "warn",
+    "change": -10,
+    "group": "Tier 1",
+    "note": "Intermediate. No new severe findings this month."
+   },
+   {
+    "name": "Oakridge Legal",
+    "value": 720,
+    "tone": "warn",
+    "change": 10,
+    "group": "Tier 1",
+    "note": "Intermediate. No new severe findings this month."
+   },
+   {
+    "name": "Pinnacle Print",
+    "value": 650,
+    "tone": "warn",
+    "change": -30,
+    "group": "Tier 3",
+    "note": "Intermediate. No new severe findings this month."
+   },
+   {
+    "name": "Juniper Freight",
+    "value": 720,
+    "tone": "warn",
+    "change": -10,
+    "group": "Tier 3",
+    "note": "Intermediate. No new severe findings this month."
+   },
+   {
+    "name": "Marigold Foods",
+    "value": 560,
+    "tone": "bad",
+    "change": 0,
+    "group": "Tier 3",
+    "note": "Basic. No new severe findings this month."
+   },
+   {
+    "name": "Copperfield Data",
+    "value": 770,
+    "tone": "good",
+    "change": -10,
+    "group": "Tier 3",
+    "note": "Advanced. No new severe findings this month."
+   },
+   {
+    "name": "Lakeside Energy",
+    "value": 760,
+    "tone": "good",
+    "change": 10,
+    "group": "Tier 1",
+    "note": "Advanced. No new severe findings this month."
+   },
+   {
+    "name": "Fernway Travel",
+    "value": 650,
+    "tone": "warn",
+    "change": -10,
+    "group": "Tier 3",
+    "note": "Intermediate. No new severe findings this month."
+   },
+   {
+    "name": "Granite Hosting",
+    "value": 610,
+    "tone": "bad",
+    "change": 0,
+    "group": "Tier 2",
+    "note": "Basic. No new severe findings this month."
+   },
+   {
+    "name": "Willow Health",
+    "value": 610,
+    "tone": "bad",
+    "change": -30,
+    "group": "Tier 3",
+    "note": "Basic. No new severe findings this month."
+   },
+   {
+    "name": "Harvest Packaging",
+    "value": 680,
+    "tone": "warn",
+    "change": -10,
+    "group": "Tier 1",
+    "note": "Intermediate. No new severe findings this month."
+   },
+   {
+    "name": "Summit Couriers",
+    "value": 760,
+    "tone": "good",
+    "change": 0,
+    "group": "Tier 2",
+    "note": "Advanced. No new severe findings this month."
+   },
+   {
+    "name": "Beacon Insurance",
+    "value": 560,
+    "tone": "bad",
+    "change": -30,
+    "group": "Tier 3",
+    "note": "Basic. No new severe findings this month."
+   },
+   {
+    "name": "Redwood Security",
+    "value": 420,
+    "tone": "bad",
+    "change": 0,
+    "group": "Tier 2",
+    "note": "Basic. No new severe findings this month."
+   },
+   {
+    "name": "Tidewater Ports",
+    "value": 770,
+    "tone": "good",
+    "change": 10,
+    "group": "Tier 2",
+    "note": "Advanced. No new severe findings this month."
+   },
+   {
+    "name": "Crescent Media",
+    "value": 730,
+    "tone": "warn",
+    "change": 20,
+    "group": "Tier 2",
+    "note": "Intermediate. No new severe findings this month."
+   },
+   {
+    "name": "Ironbridge Steel",
+    "value": 680,
+    "tone": "warn",
+    "change": 0,
+    "group": "Tier 1",
+    "note": "Intermediate. No new severe findings this month."
+   },
+   {
+    "name": "Larkspur HR",
+    "value": 790,
+    "tone": "good",
+    "change": 0,
+    "group": "Tier 1",
+    "note": "Advanced. No new severe findings this month."
+   },
+   {
+    "name": "Quarry Mining",
+    "value": 760,
+    "tone": "good",
+    "change": 0,
+    "group": "Tier 3",
+    "note": "Advanced. No new severe findings this month."
+   },
+   {
+    "name": "Riverbend Water",
+    "value": 730,
+    "tone": "warn",
+    "change": 0,
+    "group": "Tier 3",
+    "note": "Intermediate. No new severe findings this month."
+   },
+   {
+    "name": "Sandpiper Studios",
+    "value": "No rating",
+    "tone": "none",
+    "group": "Tier 3",
+    "note": "Bitsight returned no rating. That is not a clean result."
+   }
+  ],
+  "unit": "vendor",
+  "units": "vendors",
+  "legend": {
+   "bad": "Basic",
+   "warn": "Intermediate",
+   "good": "Advanced",
+   "none": "no rating"
+  }
+ },
+ "actions": [
+  {
+   "text": "Ask Northwind Logistics for a fix date on its open ports.",
+   "when": "This week",
+   "owner": "Vendor manager"
+  }
+ ],
+ "gaps": [
+  "This company does not exist. Every name, figure and finding on this page was made up to show the design."
+ ],
+ "sample": true,
+ "tlp": "CLEAR"
+}

@@ -1,0 +1,47 @@
+{
+ "design": "clock",
+ "skill": "incident-notify",
+ "company": "Meridian Foods Ltd",
+ "as_of": "{+0}",
+ "title": "Three clocks are running",
+ "subtitle": "The first report could be due in four hours. Your compliance and legal team decides whether each one applies.",
+ "clock": [
+  {
+   "what": "Report the incident to CERT-In",
+   "due": "{+4h}",
+   "who": "CERT-In",
+   "trigger": "noticing the incident, or being told of it (6 hours)",
+   "cite": "CERT-In Directions of 28 April 2022",
+   "url": "https://www.cert-in.org.in/"
+  },
+  {
+   "what": "Notify the supervisory authority of a personal data breach",
+   "due": "{+70h}",
+   "who": "Lead supervisory authority in the EU",
+   "trigger": "becoming aware of the breach (72 hours, where feasible)",
+   "cite": "GDPR, Article 33",
+   "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  },
+  {
+   "what": "Tell the people affected",
+   "when": "Without undue delay",
+   "who": "Affected people",
+   "trigger": "a breach likely to bring a high risk to people",
+   "cite": "GDPR, Article 34",
+   "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  }
+ ],
+ "actions": [
+  {
+   "text": "Agree who confirms the time the incident was noticed. Every clock depends on it.",
+   "when": "Now",
+   "owner": "Incident lead"
+  }
+ ],
+ "gaps": [
+  "This company does not exist. Every name, figure and finding on this page was made up to show the design.",
+  "This is not legal advice."
+ ],
+ "sample": true,
+ "tlp": "CLEAR"
+}

@@ -1,8 +1,8 @@
 # BitScoreCoWork
 
 BitScoreCoWork is a Claude plugin that reads Bitsight Security Ratings data and turns it into the
-documents a security, third-party-risk or compliance team has to produce. It ships 27 skills and a
-local MCP server with 34 tools, none of which changes anything in Bitsight. It is published by
+documents a security, third-party-risk or compliance team has to produce. It ships 31 skills and a
+local MCP server with 35 tools, none of which changes anything in Bitsight. It is published by
 **BitScore Cybertech LLP** ([bitscore.in](https://www.bitscore.in)), a
 [Bitsight](https://www.bitsight.com/) partner, under the MIT licence.
 
@@ -10,30 +10,36 @@ Plugin page: <https://www.bitscore.in/ai>. Guides: [`bitscorecowork/README.md`](
 (the in-plugin guide) and [`bitscorecowork/HELP_GUIDE.md`](bitscorecowork/HELP_GUIDE.md) (each skill,
 troubleshooting, FAQ).
 
-> **Beta.** This release is a beta: outputs are drafts for a qualified person to review, and nothing in them is legal advice. Send feedback through [GitHub issues](https://github.com/nimitt-IN/bitscorecowork/issues); report a vulnerability to the security contact in [`SECURITY.md`](https://github.com/nimitt-IN/bitscorecowork/blob/main/SECURITY.md).
+> **Beta.** This release is a beta: outputs are drafts for a qualified person to review, and nothing in them is legal advice. Send feedback to <nimitt@bitscore.ai.in>, from the link on any page the plugin makes, or through [GitHub issues](https://github.com/Bitscore-Cybertech/bitscorecowork/issues). Leave out Bitsight data and your token. Report a vulnerability to the security contact in [`SECURITY.md`](https://github.com/Bitscore-Cybertech/bitscorecowork/blob/main/SECURITY.md).
 
 ## What it does
 
-1. **Examiner view.** Maps externally observable findings to the clauses a supervisor or auditor
+1. **A page with every answer.** Beside the reply in chat, each skill saves one interactive page on
+   your computer: a rating dial, an attack-path map with fixes you can switch on, live countdowns,
+   a wall of vendors, a step-by-step route or a one-page brief. It works offline and prints.
+2. **Attack paths.** How an attacker could get from what is visible outside to what matters most,
+   each step marked seen, told or assumed, and which fix closes the most paths.
+3. **`today`.** The one thing that needs you this morning, in a minute.
+4. **Examiner view.** Maps externally observable findings to the clauses a supervisor or auditor
    could cite under the RBI's 2026 Directions, SEBI CSCRF, DORA and NYDFS Part 500. Each crosswalk
    was read at the regulator's own text and marks a mapping as direct or indicative.
-2. **Incident clocks and regulation mapping across nine markets.** India, the US, the EU, the UK,
+5. **Incident clocks and regulation mapping across nine markets.** India, the US, the EU, the UK,
    Australia, New Zealand, Singapore, the UAE and Canada, from BitScore's live register at
    bitscore.in, with bundled references as the offline copy.
-3. **Vendor breach to your clocks.** When a vendor is breached: what is known and how reliable it
+6. **Vendor breach to your clocks.** When a vendor is breached: what is known and how reliable it
    is, which of your own reporting clocks could start, and what to ask the vendor.
-4. **An evidence ledger.** The server records every data call. Each deliverable ends with an
+7. **An evidence ledger.** The server records every data call. Each deliverable ends with an
    "Evidence and coverage" appendix listing the calls it relied on and what was not checked, and
    a line saying how the text was checked against the tool results (see
    [the in-plugin guide](bitscorecowork/README.md#the-evidence-appendix)).
-5. **Underwriter view.** A pre-renewal brief setting outside-in evidence against the themes cyber
+8. **Underwriter view.** A pre-renewal brief setting outside-in evidence against the themes cyber
    insurance proposal forms commonly ask.
-6. **Concentration risk, remediation velocity, certificate expiry.** Fourth parties and product
+9. **Concentration risk, blast radius, remediation velocity, certificate expiry.** Fourth parties and product
    dependencies across the portfolio, the pace of fixing against the backlog, and a certificate
    renewal calendar.
-7. **`start`.** A first-run probe: checks the token, finds your organisation, tests what the
+10. **`start`.** A first-run probe: checks the token, finds your organisation, tests what the
    subscription reaches and marks each skill ready, limited or needs input.
-8. **Cyber Weather with headlines.** BitScore's daily threat reading and the last 72 hours of
+11. **Cyber Weather with headlines.** BitScore's daily threat reading and the last 72 hours of
    headlines, checked against your own estate when a token is present.
 
 ## The skills
@@ -41,7 +47,9 @@ troubleshooting, FAQ).
 | Job | Skill | What it gives you |
 | --- | --- | --- |
 | Begin | `start` | Token check, subscription probe and a map of what is ready for you |
+| Every day | `today` | The one thing that needs you, and what changed since your last visit |
 | Know my posture | `mycompany` | Your rating, band, 30, 90 and 365-day change, weakest risk vectors |
+| | `attack-paths` | An interactive map of how an attacker could get in, and which fixes close the most paths |
 | | `peer-index` | Your standing against your sector and a named peer cohort |
 | | `cyber-weather` | Today's threat reading and headlines, then a check against your estate |
 | | `credential-exposure` | Which companies in the portfolio appear in known credential leaks |
@@ -51,11 +59,13 @@ troubleshooting, FAQ).
 | | `watchtower` | A recurring change digest: act now, watch, ignore |
 | | `vendor-brief` | Due diligence on one vendor, with a go, conditional or no-go recommendation |
 | | `concentration-risk` | Shared providers and products, single points of dependence, "what if" |
+| | `blast-radius` | What you lose if a vendor or a shared provider stops |
 | | `cve-sweep` | A named CVE checked against the whole portfolio |
 | | `threat-attestation` | What companies have stated about flagged threats, as a chase list |
 | Fix | `remediation-roadmap` | A sequenced 30/60/90-day plan with owners |
 | | `remediation-plan` | Bitsight's own fix order and fixes per grade step |
 | | `remediation-velocity` | Backlog and pace of fixing over time |
+| | `patch-race` | Which open flaws attackers already use, and how long yours have been open |
 | | `vapt-plan` | A vulnerability assessment plan and prioritised findings report |
 | | `security-test-plan` | A penetration test or attack simulation engagement pack |
 | Report | `boardpack` | A board or executive briefing deck |
@@ -76,12 +86,12 @@ authorisation and a scope first.
 **Claude Code.** Add the repository as a marketplace, then install:
 
 ```
-/plugin marketplace add nimitt-IN/bitscorecowork
+/plugin marketplace add Bitscore-Cybertech/bitscorecowork
 /plugin install bitscorecowork@bitscorecowork
 ```
 
 **Claude desktop and Cowork.** Download the `.plugin` file from the
-[latest release](https://github.com/nimitt-IN/bitscorecowork/releases/latest) and upload it as a
+[latest release](https://github.com/Bitscore-Cybertech/bitscorecowork/releases/latest) and upload it as a
 plugin.
 
 The server starts by itself. There is nothing to install or build.
@@ -107,6 +117,11 @@ the first time) and recommends three skills for your role. It fetches no ratings
 The server never writes the token to disk and removes it from anything it returns. Cyber Weather,
 incident clocks, regulation mapping and a generic tabletop need no token.
 
+## See it without a token
+
+Ask `start` to "show me a sample". It makes example pages for an invented company, so you can see
+every design before connecting anything.
+
 ## What data goes where
 
 | Destination | What is sent | When |
@@ -115,7 +130,8 @@ incident clocks, regulation mapping and a generic tabletop need no token.
 | `www.bitscore.in` | Register lookups carrying only entity flags, incident times, the CSCRF entity type and figures you supply, and topic words for an instrument search; Cyber Weather requests carry at most a region and a headline type. No company, vendor or domain name is sent, and the server refuses any value that matches a company in your Bitsight data | Regulation, incident and Cyber Weather skills |
 
 Nothing else. Bitsight data and the token are never sent to bitscore.in. There is no telemetry,
-and the server contacts no other host.
+and the server contacts no other host. Pages are saved in `bitscorecowork-reports/` in your working
+folder; they have no outside connection, and nothing uploads them. Say "chat only" to make none.
 
 ## Requirements
 
@@ -134,7 +150,7 @@ call for each tool and the checks to apply by hand.
 
 | Path | What it is |
 | --- | --- |
-| `bitscorecowork/` | The plugin: skills, agents, reference library, server. This folder is the bundle |
+| `bitscorecowork/` | The plugin: skills, agents, page designs, reference library, server. This folder is the bundle |
 | `.claude-plugin/marketplace.json` | Marketplace manifest, so the repository URL installs the plugin |
 | `.claude-plugin/plugin.json` | Root manifest for tools that read only the repository root. `check-version` keeps it equivalent to the inner one |
 | `scripts/` | Checks, the register sync and the bundle build |

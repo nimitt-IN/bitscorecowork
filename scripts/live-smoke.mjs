@@ -178,6 +178,7 @@ try {
   const company = await call('bitsight_get_company_details', { company_guid: G, include_industry_comparison: true });
   await call('bitsight_get_company_details', { company_guid: G, full_history: true }, 'full_history');
   await call('bitsight_get_findings_summary', { company_guid: G });
+  await call('bitsight_get_exposure_map', { company_guid: G, limit: 5 }, 'own estate');
   await call('bitsight_get_findings', { company_guid: G });
   await call('bitsight_get_findings', { company_guid: G, risk_vector: 'critical_vulnerability_management', min_severity: 'material' }, 'cvm material+');
   await call('bitsight_get_findings', { company_guid: G, limit: 5, full_detail: true }, 'full_detail');

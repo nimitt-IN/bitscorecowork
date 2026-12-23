@@ -1,16 +1,13 @@
 ---
 name: cert-expiry
 description: >
-  TLS certificates across your estate that have expired or are about to, as
-  Bitsight observed them: grouped into expired, within 7 days, within 30 and
-  within 90, each with its hostnames, endpoint, issuer and finding grade. Use when
-  the user asks "which certificates are expiring", "any expired certs", "certificate
-  expiry report", "what TLS certs do we need to renew this month", or wants to
-  avoid an outage from a lapsed certificate. Not for weak protocols or ciphers, or
-  a full fix list: use `remediation-roadmap`. Not for Bitsight's own step-by-step
-  TLS plan: use `remediation-plan`. Not a complete certificate inventory.
+  Lists TLS certificates across your estate that Bitsight saw expired or expiring
+  within 7, 30 or 90 days, with hostnames and issuer. Not a complete inventory. Use
+  for "which certificates are expiring", "any expired certs", "what TLS certs do we
+  need to renew this month". Not for weak protocols, ciphers or a full fix list
+  (`remediation-roadmap`), or Bitsight's own TLS plan (`remediation-plan`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # cert-expiry: certificates about to lapse
@@ -104,14 +101,15 @@ already expired; a different window is the user's to state, not a question to as
    a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
    new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Put any closing offer or question above the appendix: the appendix
-   comes last, and its last line is exactly one of "Verified against tool results: yes, inline
-   (independent check not run; say "verify" for one)" (the default), "Verified against tool results:
-   yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran), "Verified
-   against tool results: yes, inline (no verifier available)" (no such agent in the session) or
-   "Verified against tool results: no: <reason>" (only for a gap left in the delivered text). Every
-   reply that reports a tool result carries this appendix, a first-stage, partial or degraded answer
-   included: if the data looks unreliable, say so in the appendix, never skip it. Both pulls will
-   show there as incomplete if a `next_offset` remained: carry that into the coverage line.
+   comes last, with only the footer line of `pages.md` after it, and its last line is exactly one of
+   "Verified against tool results: yes, inline (independent check not run; say "verify" for one)"
+   (the default), "Verified against tool results: yes, by evidence-verifier (N claims checked, M
+   results re-pulled)" (only when it ran), "Verified against tool results: yes, inline (no verifier
+   available)" (no such agent in the session) or "Verified against tool results: no: <reason>" (only
+   for a gap left in the delivered text). Every reply that reports a tool result carries this
+   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
+   so in the appendix, never skip it. Both pulls will show there as incomplete if a `next_offset`
+   remained: carry that into the coverage line.
 
 ## Output
 
@@ -152,6 +150,13 @@ Evidence and coverage
 Where a row has `hostnames_total`, show the hostnames returned and "of <hostnames_total>". Deliver
 in chat as Markdown. If a spreadsheet skill is available and the user wants a tracker, offer one;
 without it, the tables above are the deliverable.
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`clock`: one entry per certificate, `due` being its expiry date and `who` its hostnames, up to 200,
+soonest first. Facts: expired, within 7, 30 and 90 days.
 
 ## Guardrails
 

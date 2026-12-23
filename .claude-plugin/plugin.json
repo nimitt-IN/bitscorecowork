@@ -1,18 +1,19 @@
 {
   "name": "bitscorecowork",
-  "version": "1.0.0",
-  "description": "Bitsight Security Ratings inside Claude: examiner and underwriter views, incident clocks and regulation mapping across nine markets, vendor breach response, concentration risk, board packs and remediation plans, each closed with an evidence appendix. Read-only. By BitScore Cybertech LLP.",
+  "version": "1.1.0",
+  "description": "Bitsight Security Ratings inside Claude, each answer with an interactive page: attack paths, a daily check, incident clocks across nine markets, vendor breach and blast radius, board packs and fix plans, closed with an evidence appendix. Read-only. By BitScore Cybertech LLP.",
   "author": {
     "name": "BitScore Cybertech LLP",
     "url": "https://www.bitscore.in"
   },
   "homepage": "https://www.bitscore.in/ai",
-  "repository": "https://github.com/nimitt-IN/bitscorecowork",
+  "repository": "https://github.com/Bitscore-Cybertech/bitscorecowork",
   "license": "MIT",
   "icon": "./bitscorecowork/.claude-plugin/icon.svg",
   "skills": "./bitscorecowork/skills/",
   "agents": [
-    "./bitscorecowork/agents/evidence-verifier.md"
+    "./bitscorecowork/agents/evidence-verifier.md",
+    "./bitscorecowork/agents/path-challenger.md"
   ],
   "mcpServers": {
     "bitsight": {
@@ -55,8 +56,8 @@
     "nis2",
     "cyber-insurance",
     "concentration-risk",
+    "attack-path",
     "remediation",
-    "cve",
     "board-pack",
     "tabletop-exercise",
     "threat-intelligence",

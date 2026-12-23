@@ -203,4 +203,5 @@ verified: 2026-11-16
 next-review: 2027-02-16
 partial-reread: 2026-12-20, the two SEBI MII circulars of December 2026 read at SEBI (bitscore.in verifiedOn 2026-12-02 and 2026-12-09)
 carried-from-site: sebi-ai-intermediaries-2025, sebi-ai-secc-2025, sebi-ai-depositories-2025 (bitscore.in verifiedOn 2026-11-16)
+partial-reread: 2026-12-23, references and reporting clocks against the register; SEBI circular listing read, no CSCRF amendment found
 -->

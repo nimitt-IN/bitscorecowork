@@ -1,17 +1,14 @@
 ---
 name: threat-attestation
 description: >
-  What companies have stated about the threats Bitsight flags against them
-  (Unreviewed, Under review, Not vulnerable, Risk accepted), set against what
-  Bitsight observes. For your own organisation: the review backlog. For vendors:
-  who has answered a CVE and who has not, as a chase list with draft notes. Use
-  when the user asks "which CVEs haven't we reviewed", "what have our vendors said
-  about CVE-XXXX", "who still needs chasing after the sweep", "our attestation
-  backlog", or follows a `cve-sweep`. Not for who is exposed in the first place:
-  use `cve-sweep`. Not for answering a customer questionnaire: use `assurance-pack`.
-  Not for fixing your own exposure: use `remediation-roadmap`.
+  Compares what companies have stated about threats Bitsight flags against them with
+  what Bitsight observes: your own review backlog, and a chase list of vendors yet to
+  answer on a CVE. Use for "which CVEs haven't we reviewed", "what have our vendors
+  said about CVE-XXXX", "who still needs chasing", "our attestation backlog". Not for
+  who is exposed (`cve-sweep`), a customer questionnaire (`assurance-pack`) or fixing
+  (`remediation-roadmap`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # threat-attestation: who has said what about a threat
@@ -105,16 +102,16 @@ threat name. Nothing else before the first pull.
    unchanged and make only three kinds of edit: replace each wording it corrected with its
    correction, exactly; delete what it flagged; fill the integers N and M. Do not rewrite headings,
    order, bullets or tables; no new sentence (no added opening line or summary) and no rewording of
-   a sentence it did not flag; anything else changed means the whole text goes back to it once, as
-   a new foreground call. Never end the turn or send an interim message while a pass is pending: do
+   a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
+   new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Inline checking is allowed only when no such agent exists. Put any
-   closing offer or question above the appendix: the appendix comes last, and its last line is
-   exactly one of "Verified against tool results: yes, by evidence-verifier (N claims checked, M
-   results re-pulled)", "Verified against tool results: yes, inline (no verifier available)" or
-   "Verified against tool results: no: <reason>" ("no" only for a gap left in the delivered text,
-   not because corrections were applied). Every reply that reports a tool result carries this
-   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
-   so in the appendix, never skip it.
+   closing offer or question above the appendix: the appendix comes last, with only the footer line
+   of `pages.md` after it, and its last line is exactly one of "Verified against tool results: yes,
+   by evidence-verifier (N claims checked, M results re-pulled)", "Verified against tool results:
+   yes, inline (no verifier available)" or "Verified against tool results: no: <reason>" ("no" only
+   for a gap left in the delivered text, not because corrections were applied). Every reply that
+   reports a tool result carries this appendix, a first-stage, partial or degraded answer included:
+   if the data looks unreliable, say so in the appendix, never skip it.
 
 ## Output
 
@@ -169,6 +166,13 @@ for by when. **Draft only: send nothing.** Next steps: `cve-sweep` to refresh th
 asks how vendor responses are tracked, `incident-notify` if a vendor confirms exploitation that
 touches the user's data. Deliver in chat as Markdown; if a spreadsheet skill is present, offer the
 buckets as a chase tracker.
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`wall`: one tile per threat or vendor, `value` the stated status, `tone` by whether anyone still has
+to act. Section: the chase list.
 
 ## Guardrails
 

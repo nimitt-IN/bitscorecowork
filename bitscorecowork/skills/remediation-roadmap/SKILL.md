@@ -1,15 +1,14 @@
 ---
 name: remediation-roadmap
 description: >
-  Builds a sequenced 30/60/90-day plan to improve a Bitsight rating: which risk vectors to fix,
-  in what order, on which assets, who owns each item, the effort and the expected direction of
-  impact (never a points forecast). Covers end-of-life software and expiring certificates. Use
-  for "how do we improve our Bitsight score", "we're at 690, how do we get to 740", "what should
-  we fix first", "rating improvement plan". Not for Bitsight's own fix order and fixes-per-grade:
-  use `remediation-plan`. Not for backlog and pace of fixing: use `remediation-velocity`. Not for
-  a certificate calendar alone: use `cert-expiry`. Not for a tester's plan: use `vapt-plan`.
+  Builds a 30/60/90-day plan to improve a Bitsight rating: what to fix, in what order,
+  on which assets, with owners and effort (never a points forecast). Use for "how do
+  we improve our Bitsight score", "we're at 690, how do we get to 740", "what should
+  we fix first". Not for Bitsight's own fix order (`remediation-plan`), backlog and
+  pace (`remediation-velocity`), certificates alone (`cert-expiry`) or a tester's plan
+  (`vapt-plan`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # remediation-roadmap: a sequenced plan to improve a rating
@@ -151,14 +150,14 @@ change freeze). If they do not answer, plan on "improve, 90 days" and label owne
    a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
    new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Put any closing offer or question above the appendix: the appendix
-   comes last, and its last line is exactly one of "Verified against tool results: yes, inline
-   (independent check not run; say "verify" for one)" (the default), "Verified against tool results:
-   yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran), "Verified
-   against tool results: yes, inline (no verifier available)" (no such agent in the session) or
-   "Verified against tool results: no: <reason>" (only for a gap left in the delivered text). Every
-   reply that reports a tool result carries this appendix, a first-stage, partial or degraded answer
-   included: if the data looks unreliable, say so in the appendix, never skip it. Cite refs on the
-   headline numbers.
+   comes last, with only the footer line of `pages.md` after it, and its last line is exactly one of
+   "Verified against tool results: yes, inline (independent check not run; say "verify" for one)"
+   (the default), "Verified against tool results: yes, by evidence-verifier (N claims checked, M
+   results re-pulled)" (only when it ran), "Verified against tool results: yes, inline (no verifier
+   available)" (no such agent in the session) or "Verified against tool results: no: <reason>" (only
+   for a gap left in the delivered text). Every reply that reports a tool result carries this
+   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
+   so in the appendix, never skip it. Cite refs on the headline numbers.
 
 10. **Deliver.** Markdown in chat by default. If an `xlsx` or `docx` skill is available and the
     user wants a tracked work plan or a sign-off document, use it. Then offer: `remediation-plan`,
@@ -171,7 +170,7 @@ change freeze). If they do not answer, plan on "improve, 90 days" and label owne
 rating line, the goal line and the first 30 days as a table (item, asset, owner, direction of
 impact). Then days 31 to 60 and 61 to 90 as short lists, **each item with its owner**; one line
 for the Compromised Systems vectors when any is graded C or lower (what Bitsight observed, and
-that cleaning the devices is the fix); the coverage line; then "Say 'full' for the complete
+that cleaning the devices is the fix); the coverage line; then, **always**, "Say 'full' for the complete
 roadmap" above the appendix. Aim for 4,500 characters before the appendix: cut examples and
 commentary before cutting an owner or a coverage figure. The full form is below.
 
@@ -194,6 +193,13 @@ Assumptions, caps used (findings read of count, insights window) and what was no
 Evidence and coverage
 (from bitscore_evidence_ledger, as rules/evidence.md sets out; ends with the verification line)
 ```
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`route`: one stop per item in the plan's order, `when` its 30, 60 or 90-day window, `effect` in
+words only.
 
 ## Guardrails
 

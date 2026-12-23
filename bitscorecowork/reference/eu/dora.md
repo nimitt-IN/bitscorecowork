@@ -21,7 +21,8 @@ clock event; scope is the entity's call) apply to this file.
 - **Weekend relief (5(4)–(6)).** A deadline on a weekend or bank holiday in the entity's Member State may
   be met by noon of the next working day — **except** the initial and intermediate reports of credit
   institutions, central counterparties, operators of trading venues and entities identified as essential
-  or important under NIS2, and any entity its competent authority excludes.
+  or important under NIS2, and other significant or systemic entities that the competent authority has
+  told it are excluded (5(6)).
 - **Not covered here: an incident at an ICT third-party provider** (what the financial entity owes
   when the incident is at its provider, and what the provider owes its customers). Do not answer
   that from memory: use the register's answer for the entity's own flags, and send the question
@@ -56,6 +57,6 @@ user's compliance and legal team.
 
 <!-- provenance
 mirrors: bitscore.in lib/incident-clocks-us-eu.ts, lib/tools/global-regulation-finder.ts
-verified: 2026-11-16
-next-review: 2027-02-16
+verified: 2026-12-23
+next-review: 2027-03-23
 -->

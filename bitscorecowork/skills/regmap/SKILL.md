@@ -1,18 +1,14 @@
 ---
 name: regmap
 description: >
-  Answers "which cyber and data-protection instruments bind this entity, and what
-  does our Bitsight evidence say against them?" across India, the US, the EU, the
-  UK, Australia, New Zealand, Singapore, the UAE and Canada. Returns the instruments
-  from BitScore's live register, then an evidence map to NIST CSF 2.0, ISO/IEC
-  27001:2022 and each regulator's obligation areas. Use for "which regulations
-  apply to us", "which cyber regulations is this bank under", "map our Bitsight data
-  to NIST", "which CSCRF category are we",
-  "evidence map for our auditor". Not for clause or paragraph-level citations: use
-  `examiner-view`. Not for a customer questionnaire:
-  use `assurance-pack`. Not for an incident or its deadlines: use `incident-notify`.
+  Says which cyber and data-protection instruments bind an entity in India, the US,
+  the EU, the UK, Australia, New Zealand, Singapore, the UAE or Canada, and maps
+  Bitsight evidence to them, NIST CSF 2.0 and ISO 27001. Use for "which regulations
+  apply to us", "which CSCRF category are we", "map our Bitsight data to NIST",
+  "evidence map for our auditor". Not for clause citations (`examiner-view`), a
+  questionnaire (`assurance-pack`) or incident deadlines (`incident-notify`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # regmap: which instruments bind the entity, and how its Bitsight evidence maps to them
@@ -180,13 +176,14 @@ Ask **one** compact question, and only for what the conversation has not already
    a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
    new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Put any closing offer or question above the appendix: the appendix
-   comes last, and its last line is exactly one of "Verified against tool results: yes, inline
-   (independent check not run; say "verify" for one)" (the default), "Verified against tool results:
-   yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran), "Verified
-   against tool results: yes, inline (no verifier available)" (no such agent in the session) or
-   "Verified against tool results: no: <reason>" (only for a gap left in the delivered text). Every
-   reply that reports a tool result carries this appendix, a first-stage, partial or degraded answer
-   included: if the data looks unreliable, say so in the appendix, never skip it.
+   comes last, with only the footer line of `pages.md` after it, and its last line is exactly one of
+   "Verified against tool results: yes, inline (independent check not run; say "verify" for one)"
+   (the default), "Verified against tool results: yes, by evidence-verifier (N claims checked, M
+   results re-pulled)" (only when it ran), "Verified against tool results: yes, inline (no verifier
+   available)" (no such agent in the session) or "Verified against tool results: no: <reason>" (only
+   for a gap left in the delivered text). Every reply that reports a tool result carries this
+   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
+   so in the appendix, never skip it.
 
 8. **Deliver** in chat as Markdown, dated; a document or spreadsheet skill only if one is
    available and the user wants a file. Then offer `examiner-view` (clause-level reading for RBI,
@@ -226,6 +223,13 @@ Source: Bitsight-observed / supplied by the user / not evidenced.
 **Default: the brief.** Unless the user asked for the full pack, deliver sections 1 and 2, the
 three weakest rows of section 3, one line for section 4 and section 5, aiming for 4,000
 characters before the appendix, **always** with "Say 'full' for the complete map" above it.
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`front`: the instruments in play, each with its link. Section: the evidence map as a table, folded
+when long. Title it by what to check, never by who is bound.
 
 ## Guardrails
 

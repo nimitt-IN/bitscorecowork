@@ -35,11 +35,11 @@ clock event; scope is the entity's call) apply to this file.
 - CISA's factsheet: CIRCIA requires CISA to issue regulations requiring covered entities to report
   covered cyber incidents "within 72 hours from the time the entity reasonably believes the incident
   occurred". CISA's CIRCIA page: "Until the effective date of the final rule, organizations are not
-  required to submit covered cyber incident or ransom payment reports under CIRCIA." Re-read 16 November
-  2026: still no final rule — CISA is reviewing NPRM comments and held four town halls on 15–18 June
-  2026.
-- **Never put a CIRCIA deadline in the matrix as though one were running.** The ransom-payment timing
-  was not confirmed from a primary source and is not stated here.
+  required to submit covered cyber incident or ransom payment reports under CIRCIA." Re-read 23 December
+  2026: still no final rule. The final rule (RIN 1670-AA04) was received for Executive Order review on
+  1 October 2026 and is listed as pending ([reginfo.gov](https://www.reginfo.gov/public/do/eoReviewSearch)).
+- **Never put a CIRCIA deadline in the matrix as though one were running.** CISA's page puts ransom
+  payment reports at 24 hours after the payment is made; that duty is not in force either.
 - **Source.** https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/cyber-incident-reporting-critical-infrastructure-act-2022-circia ·
   **Primary** (status)
 
@@ -52,6 +52,6 @@ user's compliance and legal team.
 
 <!-- provenance
 mirrors: bitscore.in lib/incident-clocks-us-eu.ts
-verified: 2026-11-16
-next-review: 2027-02-16
+verified: 2026-12-23
+next-review: 2027-03-23
 -->

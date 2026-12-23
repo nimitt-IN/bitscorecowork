@@ -68,6 +68,7 @@ function gapLabel(status, retry = {}) {
   if (status === "too_large") return "response larger than the server will read";
   if (status === "timeout") return "timed out, gave up after retries";
   if (status === "network_error") return "network error, gave up after retries";
+  if (typeof status === "string") return status;
   return `HTTP ${status}`;
 }
 

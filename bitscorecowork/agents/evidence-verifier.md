@@ -3,9 +3,9 @@ name: evidence-verifier
 description: >
   Checks the final text of a BitScoreCoWork deliverable against the data itself, by pulling the
   results again with the plugin's read-only tools. Most BitScoreCoWork skills must use it once,
-  just before delivering, whenever this agent is available. The heavier skills (boardpack,
+  just before delivering, whenever this agent is available. The heavier skills (attack-paths, boardpack,
   cert-expiry, concentration-risk, examiner-view, regmap, remediation-plan, remediation-roadmap,
-  security-test-plan, tabletop, underwriter-view, vapt-plan) use it only when the user asks to
+  security-test-plan, tabletop, today, underwriter-view, vapt-plan) use it only when the user asks to
   "verify", "double-check" or for an "independent check" or a verified or board-ready version.
   Pass it the text in its final delivery form, word for word and whole; for each
   ledger ref the text relies on, the ref, the tool name and the exact arguments that were used;

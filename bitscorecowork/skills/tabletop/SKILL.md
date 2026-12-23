@@ -1,17 +1,14 @@
 ---
 name: tabletop
 description: >
-  Builds a board-level cyber crisis exercise from the organisation's own observed
-  exposure and the regulatory clocks that would really run in its market: scenario,
-  timed injects, decision points, media and regulator questions, facilitator guide
-  and post-exercise report template, every page stamped as an exercise. Use for
-  "run a tabletop exercise", "board cyber crisis simulation", "war-game a breach
-  with the leadership team", "rehearse our incident response". Works without a
-  Bitsight token on a generic exposure profile, and says so. Not for a real
-  incident: use `incident-notify`. Not for a breach at a vendor: use
-  `vendor-breach`. Not for planning a penetration test: use `security-test-plan`.
+  Builds a board-level cyber crisis exercise from your observed exposure and the
+  regulatory clocks that would really run: scenario, timed injects, decisions,
+  facilitator guide and report template. Works without a Bitsight token. Use for "run
+  a tabletop exercise", "board cyber crisis simulation", "rehearse our incident
+  response". Not for a real incident (`incident-notify`), a vendor's breach
+  (`vendor-breach`) or a penetration test (`security-test-plan`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # tabletop: a board crisis exercise from the real attack surface and the real clocks
@@ -153,17 +150,18 @@ One question, then start pulling data while they answer anything left open:
     a sentence it did not flag; anything else changed means the whole text goes back to it once, as
     a new foreground call. Never end the turn or send an interim message while a pass is pending: do
     the pass, then answer once. Put any closing offer or question above the appendix: the appendix
-    comes last, and its last line is exactly one of "Verified against tool results: yes, inline
-    (independent check not run; say "verify" for one)" (the default), "Verified against tool
-    results: yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran),
-    "Verified against tool results: yes, inline (no verifier available)" (no such agent in the
-    session) or "Verified against tool results: no: <reason>" (only for a gap left in the delivered
-    text). Every reply that reports a tool result carries this appendix, a first-stage, partial or
-    degraded answer included: if the data looks unreliable, say so in the appendix, never skip it.
-    The appendix goes in the facilitator's copy only. Deliver in chat as Markdown; if document
-    skills are available and wanted, a document for the guide, slides for projected injects and a
-    spreadsheet for the events list. The marker goes on every one. Then offer `incident-notify`
-    (real drafts ready before the day), `remediation-roadmap` (the gaps), `boardpack`.
+    comes last, with only the footer line of `pages.md` after it, and its last line is exactly one
+    of "Verified against tool results: yes, inline (independent check not run; say "verify" for
+    one)" (the default), "Verified against tool results: yes, by evidence-verifier (N claims
+    checked, M results re-pulled)" (only when it ran), "Verified against tool results: yes, inline
+    (no verifier available)" (no such agent in the session) or "Verified against tool results: no:
+    <reason>" (only for a gap left in the delivered text). Every reply that reports a tool result
+    carries this appendix, a first-stage, partial or degraded answer included: if the data looks
+    unreliable, say so in the appendix, never skip it. The appendix goes in the facilitator's copy
+    only. Deliver in chat as Markdown; if document skills are available and wanted, a document for
+    the guide, slides for projected injects and a spreadsheet for the events list. The marker goes
+    on every one. Then offer `incident-notify` (real drafts ready before the day),
+    `remediation-roadmap` (the gaps), `boardpack`.
 
 ## Output
 
@@ -196,11 +194,18 @@ Defaults used: <duration, number of injects, objectives, where the user did not 
 EXERCISE: NOT A REAL INCIDENT
 ```
 
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`clock`: with `exercise: true`: the clocks that would run, in exercise time. Sections: scenario,
+injects, decisions. The facilitator's answers go in a separate page, never in the players' one.
+
 ## Guardrails
 
 - **The marker on every artefact**, header, footer and body, internal material included: internal
   material is what leaks.
-- **Write no file unless the user asks for one.** Deliver in chat; do not call a file-writing
+- **Apart from the page, write no file unless the user asks for one.** Deliver in chat; do not call a file-writing
   tool to save the pack on your own initiative.
 - **Counts in the grounding line are counted from the rows**, one by one (how many vectors are
   graded F, how many findings were read): never from an impression of the table.

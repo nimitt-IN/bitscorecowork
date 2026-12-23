@@ -1,0 +1,153 @@
+{
+ "design": "dial",
+ "skill": "mycompany",
+ "company": "Meridian Foods Ltd",
+ "as_of": "{+0}",
+ "title": "Your rating is 720, and it has slipped since the summer",
+ "subtitle": "Intermediate. Two weak areas explain most of the fall.",
+ "dial": {
+  "rating": 720,
+  "band": "Intermediate",
+  "changes": [
+   {
+    "label": "in 30 days",
+    "change": -20
+   },
+   {
+    "label": "in 90 days",
+    "change": -20
+   },
+   {
+    "label": "in a year",
+    "change": 30
+   }
+  ],
+  "history": [
+   {
+    "date": "{-330}",
+    "rating": 690
+   },
+   {
+    "date": "{-300}",
+    "rating": 700
+   },
+   {
+    "date": "{-270}",
+    "rating": 700
+   },
+   {
+    "date": "{-240}",
+    "rating": 710
+   },
+   {
+    "date": "{-210}",
+    "rating": 730
+   },
+   {
+    "date": "{-180}",
+    "rating": 740
+   },
+   {
+    "date": "{-150}",
+    "rating": 740
+   },
+   {
+    "date": "{-120}",
+    "rating": 730
+   },
+   {
+    "date": "{-90}",
+    "rating": 740
+   },
+   {
+    "date": "{-60}",
+    "rating": 740
+   },
+   {
+    "date": "{-30}",
+    "rating": 740
+   },
+   {
+    "date": "{-14}",
+    "rating": 710
+   },
+   {
+    "date": "{-0}",
+    "rating": 720
+   }
+  ]
+ },
+ "facts": [
+  {
+   "value": 4,
+   "label": "severe findings",
+   "tone": "bad"
+  },
+  {
+   "value": 11,
+   "label": "certificates expiring in 30 days",
+   "tone": "warn"
+  },
+  {
+   "value": 700,
+   "label": "industry average"
+  }
+ ],
+ "actions": [
+  {
+   "text": "Start with the four severe findings on open ports.",
+   "when": "This week"
+  },
+  {
+   "text": "Renew the eleven certificates.",
+   "when": "Within 30 days"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Weakest areas",
+   "table": {
+    "columns": [
+     "Area",
+     "Grade",
+     "Percentile",
+     "Findings"
+    ],
+    "rows": [
+     [
+      "Open Ports",
+      {
+       "text": "F",
+       "tone": "bad"
+      },
+      6,
+      31
+     ],
+     [
+      "Critical Vulnerability Management",
+      {
+       "text": "D",
+       "tone": "bad"
+      },
+      18,
+      9
+     ],
+     [
+      "TLS/SSL Configurations",
+      {
+       "text": "C",
+       "tone": "warn"
+      },
+      41,
+      212
+     ]
+    ]
+   }
+  }
+ ],
+ "gaps": [
+  "This company does not exist. Every name, figure and finding on this page was made up to show the design."
+ ],
+ "sample": true,
+ "tlp": "CLEAR"
+}

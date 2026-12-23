@@ -6,9 +6,10 @@ Part of the India library: [`index.md`](index.md) routes between the files, and 
 (a drafting aid, not legal advice; applicability is the entity's determination) apply to this file.
 
 **Confidence: Primary.** Both gazette notifications read directly on 13 August 2026; the commencement
-provisions and Rule 7 are quoted verbatim below. On 16 November 2026 MeitY's data-protection pages
-rendered empty in a browser, so MeitY's own listing could **not** be walked for an amending notification
-that day — confirm none has issued before relying on the dates below.
+provisions and Rule 7 are quoted verbatim below. Re-read 23 December 2026: MeitY's own listing for the
+Rules shows one later change to their text, the corrigendum **G.S.R. 892(E)** of 10 December 2025
+([PDF](https://www.meity.gov.in/static/uploads/2025/12/3c7ebbae0e5456f493f486e6845df86b.pdf)). It corrects
+wording and cross-references and changes no commencement date and nothing in Rule 7.
 
 | | |
 | --- | --- |
@@ -116,7 +117,7 @@ user's compliance and legal team.
 
 <!-- provenance
 mirrors: bitscore.in lib/incident-clocks.ts, lib/regulations.ts
-verified: 2026-11-16
-next-review: 2027-02-16
+verified: 2026-12-23
+next-review: 2027-03-23
 carried-from-site: dpdp-removal-of-difficulties-order-2026 (bitscore.in verifiedOn 2026-11-16)
 -->

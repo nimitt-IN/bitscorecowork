@@ -1,17 +1,14 @@
 ---
 name: examiner-view
 description: >
-  Shows which clause of the entity's own binding instrument each kind of externally
-  observable weakness could be cited under by a supervisor or auditor. Takes the
-  company's Bitsight findings (your own by default, a vendor on request) and returns
-  finding group, count, worst severity, clause, strength (direct or indicative) and
-  the evidence that closes it, then the three highest-leverage fixes. Mapped: RBI
-  Directions 2026, SEBI CSCRF, DORA, NYDFS Part 500. Use for "what would an examiner
-  cite", "map our findings to DORA articles or RBI paragraphs", "prepare for the inspection". Not
-  for which regulations apply or a framework map: use `regmap`. Not for a customer
-  questionnaire: use `assurance-pack`.
+  Shows which clause of your binding instrument a supervisor or auditor could cite for
+  each Bitsight finding, the evidence that closes it and the top three fixes. Covers
+  RBI Directions 2026, SEBI CSCRF, DORA and NYDFS Part 500. Use for "what would an
+  examiner cite", "map our findings to DORA articles or RBI paragraphs", "prepare for
+  the inspection". Not for which regulations apply (`regmap`) or a customer
+  questionnaire (`assurance-pack`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # examiner-view: the clause an examiner could cite for each finding
@@ -150,17 +147,18 @@ Resolve the company first, then ask **one** question.
    a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
    new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Put any closing offer or question above the appendix: the appendix
-   comes last, and its last line is exactly one of "Verified against tool results: yes, inline
-   (independent check not run; say "verify" for one)" (the default), "Verified against tool results:
-   yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran), "Verified
-   against tool results: yes, inline (no verifier available)" (no such agent in the session) or
-   "Verified against tool results: no: <reason>" (only for a gap left in the delivered text). Every
-   reply that reports a tool result carries this appendix, a first-stage, partial or degraded answer
-   included: if the data looks unreliable, say so in the appendix, never skip it. In the pass, check
-   every clause, paragraph number and strength label against the regime file, character for
-   character. Deliver in chat as Markdown, or as a document or spreadsheet if such a skill is
-   available and the user wants a file. Then offer `remediation-plan` or `remediation-roadmap` (the
-   fixes), `cert-expiry` (certificates), `regmap` (the wider map) or `boardpack`.
+   comes last, with only the footer line of `pages.md` after it, and its last line is exactly one of
+   "Verified against tool results: yes, inline (independent check not run; say "verify" for one)"
+   (the default), "Verified against tool results: yes, by evidence-verifier (N claims checked, M
+   results re-pulled)" (only when it ran), "Verified against tool results: yes, inline (no verifier
+   available)" (no such agent in the session) or "Verified against tool results: no: <reason>" (only
+   for a gap left in the delivered text). Every reply that reports a tool result carries this
+   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
+   so in the appendix, never skip it. In the pass, check every clause, paragraph number and strength
+   label against the regime file, character for character. Deliver in chat as Markdown, or as a
+   document or spreadsheet if such a skill is available and the user wants a file. Then offer
+   `remediation-plan` or `remediation-roadmap` (the fixes), `cert-expiry` (certificates), `regmap`
+   (the wider map) or `boardpack`.
 
 ## Output
 
@@ -193,6 +191,13 @@ advice.
 ## Evidence and coverage
 (from bitscore_evidence_ledger, as rules/evidence.md sets out; ends with the verification line)
 ```
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`front`: the three highest-leverage fixes. Section: finding group, clause, strength and closing
+evidence as a table.
 
 ## Guardrails
 

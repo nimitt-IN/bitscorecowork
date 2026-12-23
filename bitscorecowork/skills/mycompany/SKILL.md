@@ -1,16 +1,13 @@
 ---
 name: mycompany
 description: >
-  Your own organisation's current Bitsight security rating: the number, its band,
-  the 30, 90 and 365-day change, the weakest risk vectors, open findings by
-  severity and what drove any recent move, with pointers to end-of-life software
-  and expiring certificates. Use when the user asks "check our Bitsight rating",
-  "what's our security score", "how are we rated", "show our rating", "why did our
-  score drop". Not for a vendor: use `vendor-brief`. Not for the whole portfolio:
-  use `myportfolio`. Not for a board deck: use `boardpack`. Not for a comparison
-  with peers: use `peer-index`. Not for a fix list: use `remediation-roadmap`.
+  Your own organisation's Bitsight rating: number, band, trend, weakest risk vectors,
+  open findings and what drove recent moves. Use for "check our Bitsight rating",
+  "what's our security score", "how are we rated", "why did our score drop". Not for a
+  vendor (`vendor-brief`), the portfolio (`myportfolio`), a board deck (`boardpack`),
+  peers (`peer-index`) or a fix list (`remediation-roadmap`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # mycompany: your organisation's Bitsight rating
@@ -82,18 +79,18 @@ route to `vendor-brief`.
    unchanged and make only three kinds of edit: replace each wording it corrected with its
    correction, exactly; delete what it flagged; fill the integers N and M. Do not rewrite headings,
    order, bullets or tables; no new sentence (no added opening line or summary) and no rewording of
-   a sentence it did not flag; anything else changed means the whole text goes back to it once, as
-   a new foreground call. Never end the turn or send an interim message while a pass is pending: do
+   a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
+   new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Inline checking is allowed only when no such agent exists. Put any
-   closing offer or question above the appendix: the appendix comes last, and its last line is
-   exactly one of "Verified against tool results: yes, by evidence-verifier (N claims checked, M
-   results re-pulled)", "Verified against tool results: yes, inline (no verifier available)" or
-   "Verified against tool results: no: <reason>" ("no" only for a gap left in the delivered text,
-   not because corrections were applied). Every reply that reports a tool result carries this
-   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
-   so in the appendix, never skip it. For the band colours and how to word a score, the short form
-   in core-rules is enough; read `../../reference/rules/rating-scale.md` only if the user asks how
-   the rating is built.
+   closing offer or question above the appendix: the appendix comes last, with only the footer line
+   of `pages.md` after it, and its last line is exactly one of "Verified against tool results: yes,
+   by evidence-verifier (N claims checked, M results re-pulled)", "Verified against tool results:
+   yes, inline (no verifier available)" or "Verified against tool results: no: <reason>" ("no" only
+   for a gap left in the delivered text, not because corrections were applied). Every reply that
+   reports a tool result carries this appendix, a first-stage, partial or degraded answer included:
+   if the data looks unreliable, say so in the appendix, never skip it. For the band colours and how
+   to word a score, the short form in core-rules is enough; read
+   `../../reference/rules/rating-scale.md` only if the user asks how the rating is built.
 
 ## Output
 
@@ -135,6 +132,13 @@ Evidence and coverage
 Link the company's page with `display_url` if the result carries one. Close with one line offering
 the same data as a short executive paragraph or as the raw fields. Deliver in chat as Markdown; use
 a document skill only if the user asks for a file.
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`dial`: the current rating, the three changes and the monthly history. Facts: severe findings,
+certificates expiring, the industry average. Section: the weakest vectors as a table.
 
 ## Guardrails
 

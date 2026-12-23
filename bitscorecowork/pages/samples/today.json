@@ -1,0 +1,119 @@
+{
+ "design": "dial",
+ "skill": "today",
+ "company": "Meridian Foods Ltd",
+ "as_of": "{+0}",
+ "title": "One thing needs you today",
+ "subtitle": "A certificate customers depend on expires in 3 days.",
+ "dial": {
+  "rating": 720,
+  "band": "Intermediate",
+  "changes": [
+   {
+    "label": "since last week",
+    "change": 10
+   },
+   {
+    "label": "in 30 days",
+    "change": -20
+   }
+  ],
+  "history": [
+   {
+    "date": "{-330}",
+    "rating": 690
+   },
+   {
+    "date": "{-300}",
+    "rating": 700
+   },
+   {
+    "date": "{-270}",
+    "rating": 700
+   },
+   {
+    "date": "{-240}",
+    "rating": 710
+   },
+   {
+    "date": "{-210}",
+    "rating": 730
+   },
+   {
+    "date": "{-180}",
+    "rating": 740
+   },
+   {
+    "date": "{-150}",
+    "rating": 740
+   },
+   {
+    "date": "{-120}",
+    "rating": 730
+   },
+   {
+    "date": "{-90}",
+    "rating": 740
+   },
+   {
+    "date": "{-60}",
+    "rating": 740
+   },
+   {
+    "date": "{-30}",
+    "rating": 740
+   },
+   {
+    "date": "{-14}",
+    "rating": 710
+   },
+   {
+    "date": "{-0}",
+    "rating": 720
+   }
+  ]
+ },
+ "facts": [
+  {
+   "value": "3 days",
+   "label": "until shop.meridian.example loses its certificate",
+   "tone": "bad"
+  },
+  {
+   "value": "1 vendor",
+   "label": "fell a band since your last visit",
+   "tone": "warn"
+  },
+  {
+   "value": "2 fewer",
+   "label": "attack paths than last week",
+   "tone": "good"
+  }
+ ],
+ "actions": [
+  {
+   "text": "Renew the certificate on shop.meridian.example.",
+   "when": "Within 3 days",
+   "owner": "Web team"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "What changed since your last visit",
+   "items": [
+    "Northwind Logistics fell from 700 to 630, into Basic.",
+    "Remote desktop on vpn2.meridian.example is no longer seen from the Internet.",
+    "The rating rose 10 points."
+   ]
+  },
+  {
+   "heading": "Outside your walls",
+   "text": "Two flaws on today's list of exploited software are in products you run. Neither was seen on your hosts."
+  }
+ ],
+ "gaps": [
+  "This company does not exist. Every name, figure and finding on this page was made up to show the design."
+ ],
+ "sample": true,
+ "tlp": "CLEAR"
+}

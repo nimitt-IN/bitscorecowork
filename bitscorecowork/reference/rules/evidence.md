@@ -73,13 +73,13 @@ The `evidence-verifier` agent pulls the data again and checks the text independe
 automatic on some skills and on request on the heavier ones, where it adds the most time.
 
 - **Automatic** (whenever the agent is available in the session): `assurance-pack`,
-  `credential-exposure`, `cve-sweep`, `cyber-weather`, `entity-scope`, `incident-notify`,
-  `mycompany`, `myportfolio`, `peer-index`, `quantify`, `remediation-velocity`,
+  `blast-radius`, `credential-exposure`, `cve-sweep`, `cyber-weather`, `entity-scope`, `incident-notify`,
+  `mycompany`, `myportfolio`, `patch-race`, `peer-index`, `quantify`, `remediation-velocity`,
   `threat-attestation`, `vendor-breach`, `vendor-brief`, `watchtower`.
-- **On request** (the heavier skills): `boardpack`, `cert-expiry`, `concentration-risk`,
+- **On request** (the heavier skills): `attack-paths`, `boardpack`, `cert-expiry`, `concentration-risk`,
   `examiner-view`, `regmap`, `remediation-plan`, `remediation-roadmap`, `security-test-plan`,
-  `tabletop`, `underwriter-view`, `vapt-plan`. The default is the inline pass below. The
-  verifier runs when the user says "verify", "double-check" or "independent check", or asks for
+  `tabletop`, `today`, `underwriter-view`, `vapt-plan`. The default is the inline pass below
+  (`attack-paths` also has its `path-challenger` agent read the records again). The verifier runs when the user says "verify", "double-check" or "independent check", or asks for
   a verified or board-ready version, in the request or as a follow-up. As a follow-up it checks
   the text already delivered, and the answer is re-issued with only the changes allowed below.
 - When no such agent exists in the session, every skill uses the inline pass.
@@ -112,7 +112,8 @@ automatic on some skills and on request on the heavier ones, where it adds the m
      reword from memory);
    - **fill** the integers for `N` and `M` in the verification line.
 
-   **No new sentence (an opening line, a summary or a "short answer" included), no rewording
+   The page link at the top and the footer line at the end ([`pages.md`](pages.md)) are added after
+   the pass; they are not claims and do not void it. **No new sentence (an opening line, a summary or a "short answer" included), no rewording
    of a sentence it did not flag, no re-ordering, no added section, no change of form** (a
    paragraph stays a paragraph, a table stays a table). If the answer needs an opening line,
    it is in the text before the pass. Before sending, compare the reply with the handed-over
@@ -122,7 +123,8 @@ automatic on some skills and on request on the heavier ones, where it adds the m
 4. **If anything else changed, the pass is void.** Give the whole changed text (not the changed
    fragments) to the verifier again as a new foreground call, once. One pass and at most one
    re-check: whatever is still flagged after the re-check is deleted.
-5. **Then deliver, once**, the text the verifier saw with only the step 3 edits.
+5. **Make the page from that text** ([`pages.md`](pages.md)), then deliver, once, the text the
+   verifier saw with only the step 3 edits.
 
 ### The inline pass
 
@@ -151,8 +153,8 @@ Correct in place: the delivered text never shows a correction, a struck-out figu
 
 ### The verification line
 
-It is the last line of the appendix and of the reply, in one of exactly four forms. Any closing
-offer or question goes above the appendix.
+It is the last line of the appendix, in one of exactly four forms. Any closing offer or question
+goes above the appendix; only the footer line of [`pages.md`](pages.md) follows it.
 
 - `Verified against tool results: yes, by evidence-verifier (N claims checked, M results re-pulled)`
 - `Verified against tool results: yes, inline (no verifier available)`

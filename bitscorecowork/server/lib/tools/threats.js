@@ -161,7 +161,7 @@ module.exports = [
     title: "Threat catalogue",
     annotations: READ_ONLY,
     description:
-      "Threat catalogue (CVEs, vulnerability groups), newest first, with portfolio `exposed_count`. `q`: substring search, or up to 30 comma-separated names looked up in one call. GUIDs: `exact_matches`.",
+      "Threat catalogue (CVEs, vulnerability groups), newest first, with portfolio `exposed_count`. `q`: substring, or up to 30 comma-separated names. GUIDs: `exact_matches`.",
     inputSchema: {
       type: "object",
       properties: {
@@ -333,7 +333,7 @@ module.exports = [
     title: "Exposed credentials",
     annotations: READ_ONLY,
     description:
-      "Credential leaks tied to portfolio companies: metadata and counts, never values. With `company_guid`: its leaks, newest first.",
+      "Credential leaks by portfolio company: metadata and counts, never values. With `company_guid`: its leaks.",
     inputSchema: {
       type: "object",
       properties: {
@@ -617,4 +617,4 @@ module.exports = [
   },
 ];
 
-Object.assign(module.exports, { compactThreat, compactThreatCompany, compactBreachEvent, BREACH_SOURCES, BREACH_SEVERITIES });
+Object.assign(module.exports, { compactThreat, compactThreatCompany, compactBreachEvent, BREACH_SOURCES, BREACH_SEVERITIES, notePull });

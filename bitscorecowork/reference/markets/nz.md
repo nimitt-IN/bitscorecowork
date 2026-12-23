@@ -1,7 +1,7 @@
 # New Zealand: instruments and incident clocks
 
 > **Generated from bitscore.in's register. Do not edit by hand: re-run `node scripts/sync-register.mjs`.**
-> Generated: 2026-12-21 (UTC). Each row carries the date bitscore.in last verified it at the issuing body's
+> Generated: 2026-12-23 (UTC). Each row carries the date bitscore.in last verified it at the issuing body's
 > own text. Nothing here was re-read for the plugin, and nothing has been added to what the register
 > returned.
 

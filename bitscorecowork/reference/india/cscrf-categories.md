@@ -66,8 +66,8 @@ that nothing in them should "be regarded as an interpretation of CSCRF nor be tr
 opinion/ decision" of SEBI. It is nonetheless the only SEBI text on proprietary brokers since April
 2025, so the stock-broker entries below follow it and say so.
 
-**Still the complete list on 16 November 2026.** SEBI's circular and master-circular listings were
-walked that day: nothing has amended CSCRF or its categorisation since 28 August 2025. The two
+**Still the complete list on 23 December 2026.** SEBI's latest circular and master-circular listings
+were read that day: nothing there has amended CSCRF or its categorisation since 28 August 2025. The two
 circulars of 24 August 2026 — the FIRE-aligned incident portal and the IT Resilience Index for MIIs —
 add reporting and resilience duties but leave the categories alone; see [`sebi.md`](sebi.md). The
 MII subsidiaries circular of 1 December 2026 (also in `sebi.md`) changes no category either: it
@@ -405,7 +405,7 @@ user's compliance and legal team.
 
 <!-- provenance
 mirrors: bitscore.in lib/cscrf-categories.ts, lib/regulations.ts
-verified: 2026-11-16
-next-review: 2027-02-16
+verified: 2026-12-23
+next-review: 2027-03-23
 partial-reread: 2026-12-20, SEBI CSCRF FAQ of 11 June 2025, paragraph 4 and answers 6, 6.1, 6.2 (proprietary brokers)
 -->

@@ -1,7 +1,7 @@
 # United Kingdom: instruments and incident clocks
 
 > **Generated from bitscore.in's register. Do not edit by hand: re-run `node scripts/sync-register.mjs`.**
-> Generated: 2026-12-21 (UTC). Each row carries the date bitscore.in last verified it at the issuing body's
+> Generated: 2026-12-23 (UTC). Each row carries the date bitscore.in last verified it at the issuing body's
 > own text. Nothing here was re-read for the plugin, and nothing has been added to what the register
 > returned.
 
@@ -42,10 +42,10 @@ that produces it; "status" is the register's own word (`applies`, `check` or `pe
 - **Source:** https://bills.parliament.uk/bills/4035
 - **Verified by bitscore.in:** 2026-12-13
 - **Returned for** `uk_nis: oes` (status: `pending`)
-  - Why: It amends the NIS Regulations 2018. On 10 December 2026 it was at its final stage between the Commons and the Lords, with Royal Assent still to come.
+  - Why: It amends the NIS Regulations 2018. On 21 December 2026 Parliament’s bill page showed it through both Houses and awaiting Royal Assent, so it was not yet law.
   - Caution: Scope and reporting duties change once it is in force and commenced. Read the Act, not the Bill, when it lands.
 - **Returned for** `uk_nis: rdsp` (status: `pending`)
-  - Why: It amends the NIS Regulations 2018. On 10 December 2026 it was at its final stage between the Commons and the Lords, with Royal Assent still to come.
+  - Why: It amends the NIS Regulations 2018. On 21 December 2026 Parliament’s bill page showed it through both Houses and awaiting Royal Assent, so it was not yet law.
   - Caution: Scope and reporting duties change once it is in force and commenced. Read the Act, not the Bill, when it lands.
 
 ### NIS Regulations 2018: relevant digital service provider
@@ -133,8 +133,8 @@ as though it were running.
 
 What the register itself reports as unsettled, pending or absent for this market.
 
-- `pending`: Cyber Security and Resilience (Network and Information Systems) Bill (for `uk_nis: oes`). It amends the NIS Regulations 2018. On 10 December 2026 it was at its final stage between the Commons and the Lords, with Royal Assent still to come. Scope and reporting duties change once it is in force and commenced. Read the Act, not the Bill, when it lands.
-- `pending`: Cyber Security and Resilience (Network and Information Systems) Bill (for `uk_nis: rdsp`). It amends the NIS Regulations 2018. On 10 December 2026 it was at its final stage between the Commons and the Lords, with Royal Assent still to come. Scope and reporting duties change once it is in force and commenced. Read the Act, not the Bill, when it lands.
+- `pending`: Cyber Security and Resilience (Network and Information Systems) Bill (for `uk_nis: oes`). It amends the NIS Regulations 2018. On 21 December 2026 Parliament’s bill page showed it through both Houses and awaiting Royal Assent, so it was not yet law. Scope and reporting duties change once it is in force and commenced. Read the Act, not the Bill, when it lands.
+- `pending`: Cyber Security and Resilience (Network and Information Systems) Bill (for `uk_nis: rdsp`). It amends the NIS Regulations 2018. On 21 December 2026 Parliament’s bill page showed it through both Houses and awaiting Royal Assent, so it was not yet law. Scope and reporting duties change once it is in force and commenced. Read the Act, not the Bill, when it lands.
 - `check`: Operational resilience: PRA SS1/21 and FCA PS21/3 (for `uk_financial: fca`). For FCA solo-regulated firms it reaches enhanced-scope SM&CR firms, recognised investment exchanges, and payment and e-money institutions. Others are outside it.
 - `pending`: Operational incident and third-party reporting (for `uk_financial: pra`). One FCA, PRA and Bank of England regime from 18 March 2027, for every firm with a Part 4A permission, payment service providers and recognised investment exchanges, among others. The PRA expects the initial report within 24 hours of the firm determining an incident meets the threshold, and the final report within 30 working days of resolving it.
 - `pending`: Operational incident and third-party reporting (for `uk_financial: fca`). One FCA, PRA and Bank of England regime from 18 March 2027, for every firm with a Part 4A permission, payment service providers and recognised investment exchanges, among others. The PRA expects the initial report within 24 hours of the firm determining an incident meets the threshold, and the final report within 30 working days of resolving it.

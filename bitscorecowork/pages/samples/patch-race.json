@@ -1,0 +1,75 @@
+{
+ "design": "route",
+ "skill": "patch-race",
+ "company": "Meridian Foods Ltd",
+ "as_of": "{+0}",
+ "title": "Attackers already use one of your open flaws",
+ "subtitle": "It is on the web shop and has been seen for 41 days. Two more are close behind.",
+ "route": [
+  {
+   "title": "CVE-2099-0001 on shop.meridian.example",
+   "when": "Overtaken: seen for 41 days",
+   "why": "Bitsight marks it as exploited in the wild. It comes first.",
+   "owner": "Web team",
+   "where": [
+    "shop.meridian.example"
+   ]
+  },
+  {
+   "title": "CVE-2099-0002 on two mail servers",
+   "when": "Close: seen for 19 days",
+   "why": "Exploit code is public. No use by attackers was reported in the sources read.",
+   "owner": "Messaging"
+  },
+  {
+   "title": "Seven more, with no report of use",
+   "when": "Ahead",
+   "why": "Fix these in the usual monthly round."
+  }
+ ],
+ "sections": [
+  {
+   "heading": "When today's open flaws were first seen",
+   "text": "This is the age of what is still open. Flaws already fixed are not in it.",
+   "bars": {
+    "rows": [
+     {
+      "label": "July 2026",
+      "high": 1,
+      "text": "1",
+      "tone": "bad"
+     },
+     {
+      "label": "September 2026",
+      "high": 1,
+      "text": "1",
+      "tone": "warn"
+     },
+     {
+      "label": "October 2026",
+      "high": 1,
+      "text": "1",
+      "tone": "warn"
+     },
+     {
+      "label": "November 2026",
+      "high": 4,
+      "text": "4",
+      "tone": "none"
+     },
+     {
+      "label": "December 2026",
+      "high": 3,
+      "text": "3",
+      "tone": "none"
+     }
+    ]
+   }
+  }
+ ],
+ "gaps": [
+  "This company does not exist. Every name, figure and finding on this page was made up to show the design."
+ ],
+ "sample": true,
+ "tlp": "CLEAR"
+}

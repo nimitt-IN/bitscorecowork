@@ -1,0 +1,67 @@
+{
+ "design": "route",
+ "skill": "remediation-roadmap",
+ "company": "Meridian Foods Ltd",
+ "as_of": "{+0}",
+ "title": "Six fixes, in this order, over 90 days",
+ "subtitle": "The first two take a day and remove the most serious exposure.",
+ "route": [
+  {
+   "title": "Close remote desktop to the Internet",
+   "when": "Days 1 to 7",
+   "why": "It is the easiest way in, and it is graded severe.",
+   "owner": "Infrastructure",
+   "effort": "Half a day",
+   "effect": "High, on Open Ports",
+   "where": [
+    "vpn2.meridian.example"
+   ]
+  },
+  {
+   "title": "Update the web shop",
+   "when": "Days 1 to 7",
+   "why": "Its version has a flaw that attackers use elsewhere.",
+   "owner": "Web team",
+   "effort": "One day",
+   "effect": "High, on Critical Vulnerability Management",
+   "where": [
+    "shop.meridian.example"
+   ]
+  },
+  {
+   "title": "Renew eleven certificates",
+   "when": "Days 8 to 30",
+   "owner": "Web team",
+   "effort": "Two days",
+   "effect": "Medium"
+  },
+  {
+   "title": "Turn off old encryption",
+   "when": "Days 8 to 30",
+   "why": "212 findings share the same setting, so one change template fixes most of them.",
+   "owner": "Infrastructure",
+   "effort": "One week",
+   "effect": "Medium"
+  },
+  {
+   "title": "Replace two servers past their support date",
+   "when": "Days 31 to 60",
+   "owner": "Infrastructure",
+   "effort": "Three weeks",
+   "effect": "Medium"
+  },
+  {
+   "title": "Set an email protection policy",
+   "when": "Days 61 to 90",
+   "owner": "Messaging",
+   "effort": "Two weeks",
+   "effect": "Small"
+  }
+ ],
+ "gaps": [
+  "This company does not exist. Every name, figure and finding on this page was made up to show the design.",
+  "Effects are direction only. Nobody outside Bitsight can promise a number of points."
+ ],
+ "sample": true,
+ "tlp": "CLEAR"
+}

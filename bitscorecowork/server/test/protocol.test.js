@@ -173,7 +173,7 @@ test("tools/list: every tool has a title, annotations and a schema, inside the s
     const bytes = Buffer.byteLength(JSON.stringify(line));
     assert.ok(bytes < 20_000, `tools/list is ${bytes} bytes; the budget is 20,000`);
     const tools = line.result.tools;
-    assert.equal(tools.length, 34);
+    assert.equal(tools.length, 35);
     assert.equal(new Set(tools.map((t) => t.name)).size, tools.length);
     for (const t of tools) {
       assert.match(t.name, /^(bitsight|bitscore)_[a-z_]+$/);

@@ -1,17 +1,14 @@
 ---
 name: cyber-weather
 description: >
-  Today's cyber threat weather from BitScore's public feed: the condition and
-  its four instruments, advisories, the week's exploited CVEs, watch list,
-  patch calendar, outages and routing, the last 72 hours of headlines with
-  outlet links, then (with a Bitsight token) a check of the exploited CVEs
-  against your company and portfolio. Works with no token. Use for "today's
-  cyber weather", "morning security stand-up", "what's being exploited this
-  week", "anything new in KEV", "are we exposed to this week's KEV". Not for a
-  full sweep of one CVE: use `cve-sweep`. Not for portfolio rating changes: use
-  `watchtower`. Not for a vendor's breach: use `vendor-breach`.
+  Today's cyber threat weather from BitScore's public feed: condition, advisories,
+  exploited CVEs, patch calendar, outages and headlines, plus a check against your
+  portfolio if a Bitsight token is set. Works with no token. Use for "today's cyber
+  weather", "morning security stand-up", "what's being exploited this week", "anything
+  new in KEV". Not for one CVE in full (`cve-sweep`), rating changes (`watchtower`) or
+  a vendor's breach (`vendor-breach`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # cyber-weather: today's threat weather, checked against your estate
@@ -156,14 +153,14 @@ interest is looked for in the returned titles, not sent as a filter.
     a sentence it did not flag; anything else changed means the whole text goes back to it once, as
     a new foreground call. Never end the turn or send an interim message while a pass is pending: do
     the pass, then answer once. Inline checking is allowed only when no such agent exists. Put any
-    closing offer or question above the appendix: the appendix comes last, and its last line is
-    exactly one of "Verified against tool results: yes, by evidence-verifier (N claims checked, M
-    results re-pulled)", "Verified against tool results: yes, inline (no verifier available)" or
-    "Verified against tool results: no: <reason>" ("no" only for a gap left in the delivered text,
-    not because corrections were applied). Every reply that reports a tool result carries this
-    appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
-    so in the appendix, never skip it. The ledger covers the bitscore.in calls as well as
-    Bitsight's.
+    closing offer or question above the appendix: the appendix comes last, with only the footer line
+    of `pages.md` after it, and its last line is exactly one of "Verified against tool results: yes,
+    by evidence-verifier (N claims checked, M results re-pulled)", "Verified against tool results:
+    yes, inline (no verifier available)" or "Verified against tool results: no: <reason>" ("no" only
+    for a gap left in the delivered text, not because corrections were applied). Every reply that
+    reports a tool result carries this appendix, a first-stage, partial or degraded answer included:
+    if the data looks unreliable, say so in the appendix, never skip it. The ledger covers the
+    bitscore.in calls as well as Bitsight's.
 
 ## Output
 
@@ -195,6 +192,13 @@ compliance and legal team to judge).
 Evidence and coverage
 (from bitscore_evidence_ledger, as rules/evidence.md sets out; ends with the verification line)
 ```
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`front`: today's condition is the title; the points are what matters today. Section: headlines, each
+cell linking to its outlet. `CLEAR` when no exposure check ran, `AMBER` when it did.
 
 ## Guardrails
 

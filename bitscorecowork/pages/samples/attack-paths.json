@@ -1,0 +1,299 @@
+{
+ "design": "map",
+ "skill": "attack-paths",
+ "company": "Meridian Foods Ltd",
+ "as_of": "{+0}",
+ "title": "One infected machine and three open doors lead to customer data",
+ "subtitle": "Close remote desktop first. It is the quickest fix with proof behind it.",
+ "map": {
+  "columns": [
+   "Way in",
+   "First foothold",
+   "Inside the network",
+   "What they would reach"
+  ],
+  "question": "What if we fix this?",
+  "count_label": "paths open",
+  "nodes": [
+   {
+    "id": "bot",
+    "label": "Infected machine",
+    "column": 0,
+    "kind": "entry",
+    "status": "seen",
+    "note": "198.51.100.24, last seen 2 days ago",
+    "detail": "Bitsight saw this address contact a known malicious server. Someone may already be inside, so check it before anything else.",
+    "infected": true
+   },
+   {
+    "id": "rdp",
+    "label": "Remote desktop open",
+    "column": 0,
+    "kind": "entry",
+    "status": "seen",
+    "note": "vpn2.meridian.example, port 3389",
+    "detail": "Remote desktop answers from the Internet. It should sit behind the VPN."
+   },
+   {
+    "id": "cve",
+    "label": "Old web shop software",
+    "column": 0,
+    "kind": "entry",
+    "status": "seen",
+    "note": "shop.meridian.example",
+    "detail": "The shop runs a version with a known serious flaw that attackers have used elsewhere."
+   },
+   {
+    "id": "leak",
+    "label": "412 leaked staff logins",
+    "column": 0,
+    "kind": "entry",
+    "status": "seen",
+    "note": "newest leak: 9 days ago",
+    "detail": "Work email addresses and passwords appeared in a leak. Some passwords may still work."
+   },
+   {
+    "id": "pc",
+    "label": "Office computer",
+    "column": 1,
+    "kind": "step",
+    "status": "assumed",
+    "note": "assumed",
+    "detail": "An attacker using a valid login or an infected machine would land on a staff computer."
+   },
+   {
+    "id": "srv",
+    "label": "Web shop server",
+    "column": 1,
+    "kind": "step",
+    "status": "seen",
+    "note": "shop.meridian.example",
+    "detail": "The server that carries the flaw."
+   },
+   {
+    "id": "mail",
+    "label": "Staff mailbox",
+    "column": 1,
+    "kind": "step",
+    "status": "assumed",
+    "note": "assumed",
+    "detail": "A reused password would open a mailbox if there is no second sign-in step."
+   },
+   {
+    "id": "net",
+    "label": "Office network",
+    "column": 2,
+    "kind": "step",
+    "status": "assumed",
+    "note": "assumed flat",
+    "detail": "We do not know how the network is divided. Ask the network team."
+   },
+   {
+    "id": "db",
+    "label": "Shop database",
+    "column": 2,
+    "kind": "step",
+    "status": "told",
+    "note": "confirmed by IT",
+    "detail": "IT told us the shop server connects straight to this database."
+   },
+   {
+    "id": "fin",
+    "label": "Payments and payroll",
+    "column": 3,
+    "kind": "target",
+    "status": "assumed",
+    "detail": "Money can be moved or salaries changed."
+   },
+   {
+    "id": "cust",
+    "label": "Customer records",
+    "column": 3,
+    "kind": "target",
+    "status": "told",
+    "note": "1.2 million people",
+    "detail": "IT told us the shop database holds customer records. A leak would start reporting clocks."
+   }
+  ],
+  "edges": [
+   {
+    "from": "bot",
+    "to": "pc",
+    "status": "seen"
+   },
+   {
+    "from": "rdp",
+    "to": "pc",
+    "status": "assumed"
+   },
+   {
+    "from": "leak",
+    "to": "pc",
+    "status": "assumed"
+   },
+   {
+    "from": "leak",
+    "to": "mail",
+    "status": "assumed"
+   },
+   {
+    "from": "cve",
+    "to": "srv",
+    "status": "seen"
+   },
+   {
+    "from": "pc",
+    "to": "net",
+    "status": "assumed"
+   },
+   {
+    "from": "mail",
+    "to": "net",
+    "status": "assumed"
+   },
+   {
+    "from": "srv",
+    "to": "db",
+    "status": "told"
+   },
+   {
+    "from": "srv",
+    "to": "net",
+    "status": "assumed"
+   },
+   {
+    "from": "net",
+    "to": "fin",
+    "status": "assumed"
+   },
+   {
+    "from": "net",
+    "to": "db",
+    "status": "assumed"
+   },
+   {
+    "from": "db",
+    "to": "cust",
+    "status": "told"
+   }
+  ],
+  "fixes": [
+   {
+    "id": "f1",
+    "label": "Close remote desktop",
+    "removes": [
+     "rdp"
+    ]
+   },
+   {
+    "id": "f2",
+    "label": "Clean the infected machine",
+    "removes": [
+     "bot"
+    ]
+   },
+   {
+    "id": "f3",
+    "label": "Reset leaked logins, add a second step",
+    "removes": [
+     "leak"
+    ]
+   },
+   {
+    "id": "f4",
+    "label": "Update the web shop",
+    "removes": [
+     "cve"
+    ]
+   },
+   {
+    "id": "f5",
+    "label": "Separate the office network",
+    "removes": [
+     "net"
+    ]
+   }
+  ]
+ },
+ "facts": [
+  {
+   "value": 1,
+   "label": "machine showing signs of infection",
+   "tone": "bad"
+  },
+  {
+   "value": 3,
+   "label": "other ways in seen from the Internet",
+   "tone": "warn"
+  },
+  {
+   "value": "9 days",
+   "label": "since the newest login leak"
+  },
+  {
+   "value": "1 fix",
+   "label": "closes most paths: separate the network"
+  }
+ ],
+ "actions": [
+  {
+   "text": "Isolate and check the machine at 198.51.100.24. Treat it as a possible live incident until cleared.",
+   "when": "Today",
+   "owner": "Security operations"
+  },
+  {
+   "text": "Put remote desktop behind the VPN.",
+   "when": "This week",
+   "owner": "Infrastructure"
+  },
+  {
+   "text": "Ask the network team whether the office network is divided. Most paths rest on this one assumption.",
+   "when": "This week",
+   "owner": "Network team"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "How sure are we of each step?",
+   "table": {
+    "columns": [
+     "Step",
+     "How we know",
+     "What would settle it"
+    ],
+    "rows": [
+     [
+      "Infected machine reaches an office computer",
+      {
+       "text": "Seen",
+       "tone": "bad"
+      },
+      "Check the machine itself"
+     ],
+     [
+      "Office computer reaches the network",
+      {
+       "text": "Assumed",
+       "tone": "warn"
+      },
+      "Network diagram, firewall rules"
+     ],
+     [
+      "Shop server reaches the database",
+      {
+       "text": "Told to us",
+       "tone": "none"
+      },
+      "Already confirmed by IT"
+     ]
+    ]
+   }
+  }
+ ],
+ "gaps": [
+  "This company does not exist. Every name, figure and finding on this page was made up to show the design.",
+  "Bitsight looks from outside. It cannot see what is behind the firewall, or whether a control already blocks a step."
+ ],
+ "sample": true,
+ "tlp": "CLEAR"
+}

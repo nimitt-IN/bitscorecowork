@@ -1,0 +1,68 @@
+{
+ "design": "front",
+ "skill": "boardpack",
+ "company": "Meridian Foods Ltd",
+ "as_of": "{+0}",
+ "title": "Our own security improved this quarter. Our vendors' did not",
+ "subtitle": "We need one decision from the board.",
+ "front": [
+  {
+   "title": "Our rating rose 30 points in a year",
+   "text": "720, in the Intermediate band. Our industry averages 700.",
+   "tone": "good"
+  },
+  {
+   "title": "Two key vendors are in the red",
+   "text": "Together they handle deliveries and staff pay.",
+   "tone": "bad"
+  },
+  {
+   "title": "We ask for a second payroll provider",
+   "text": "It removes the one dependency that stops staff pay.",
+   "tone": "warn"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "What a serious incident could cost",
+   "text": "A model with stated assumptions, not a Bitsight figure.",
+   "bars": {
+    "rows": [
+     {
+      "label": "Web shop down for a week",
+      "low": 1.1,
+      "high": 2.4,
+      "text": "₹1.1 to 2.4 crore",
+      "tone": "warn"
+     },
+     {
+      "label": "Customer records leaked",
+      "low": 3,
+      "high": 9.5,
+      "text": "₹3 to 9.5 crore",
+      "tone": "bad"
+     },
+     {
+      "label": "Payroll missed once",
+      "low": 0.2,
+      "high": 0.6,
+      "text": "₹0.2 to 0.6 crore",
+      "tone": "good"
+     }
+    ]
+   }
+  }
+ ],
+ "actions": [
+  {
+   "text": "Approve a second payroll provider.",
+   "when": "At this meeting",
+   "owner": "Board"
+  }
+ ],
+ "gaps": [
+  "This company does not exist. Every name, figure and finding on this page was made up to show the design."
+ ],
+ "sample": true,
+ "tlp": "CLEAR"
+}
