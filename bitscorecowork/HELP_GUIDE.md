@@ -1,7 +1,7 @@
 # BitScoreCoWork: help guide
 
 A practical guide for a CISO, a third-party-risk lead or a compliance lead: when to use each of
-the 27 skills, what to say, what comes back and what it needs. Then troubleshooting and the FAQ.
+the 31 skills, what to say, what comes back and what it needs. Then troubleshooting and the FAQ.
 
 Run `/bitscorecowork:start` first. It tells you which skills are ready on your Bitsight
 subscription. Ask in plain words or call a skill by name (`/bitscorecowork:<skill>`).
@@ -9,9 +9,11 @@ subscription. Ask in plain words or call a skill by name (`/bitscorecowork:<skil
 "Needs" lists the Bitsight capabilities a skill depends on, in the names `start` reports. Where a
 capability is outside your subscription the skill carries on without it and says what is missing.
 "Register" means BitScore's public regulation register at bitscore.in, which needs no token.
-Every deliverable ends with an "Evidence and coverage" appendix.
+Every deliverable ends with an "Evidence and coverage" appendix, and comes with an interactive page
+saved on your computer in `bitscorecowork-reports/`. Say "chat only" to make none, or "show me a
+sample" to see the designs with an invented company.
 
-> **Beta.** This release is a beta: outputs are drafts for a qualified person to review, and nothing in them is legal advice. Send feedback through [GitHub issues](https://github.com/nimitt-IN/bitscorecowork/issues); report a vulnerability to the security contact in [`SECURITY.md`](https://github.com/nimitt-IN/bitscorecowork/blob/main/SECURITY.md).
+> **Beta.** This release is a beta: outputs are drafts for a qualified person to review, and nothing in them is legal advice. Send feedback to <nimitt@bitscore.ai.in>, from the link on any page the plugin makes, or through [GitHub issues](https://github.com/Bitscore-Cybertech/bitscorecowork/issues). Leave out Bitsight data and your token. Report a vulnerability to the security contact in [`SECURITY.md`](https://github.com/Bitscore-Cybertech/bitscorecowork/blob/main/SECURITY.md).
 
 ## Begin
 
@@ -19,7 +21,21 @@ Every deliverable ends with an "Evidence and coverage" appendix.
 "which skills can I use". Returns: token source, your organisation, each skill marked ready,
 limited or needs input, and three to begin with. Needs: nothing; works without a token.
 
+## Every day
+
+**`today`** The one-minute check. Say: "what needs me today", "good morning". Returns: the one thing
+to do first, or "nothing needs you today" with what was checked; your rating, and up to four
+changes since your last visit. It can remember your last visit in a small file on your computer, if
+you agree. Needs: token; alerts, findings, company details. Without one: the day's threat reading.
+
 ## Know my posture
+
+**`attack-paths`** How someone could get in. Say: "uncover our attack paths", "which one fix closes
+the most paths". Returns: signs of infection first, then an interactive map from what is visible
+outside to what matters most, each step marked seen, told or assumed, and what each fix closes. It
+reasons over what Bitsight has already seen and tests nothing. Needs: token; findings, assets. Your
+own organisation and subsidiaries only. Optional: what matters most to you, and how your network is
+divided.
 
 **`mycompany`** Your own rating at working level. Say: "check our Bitsight rating", "why did our
 score drop". Returns: rating, band, 30, 90 and 365-day change, weakest risk vectors, findings by
@@ -68,6 +84,11 @@ supplier goes down". Returns: the providers and products most of the portfolio d
 points of dependence, a "what if" for a named one. Needs: token; service providers; product
 dependencies for the product view.
 
+**`blast-radius`** What stops if they stop. Say: "what happens to us if this vendor fails". Returns: a
+map from shared providers to your vendors to the services you named; switch one off to see what you
+would lose, and the questions to ask. Needs: token; service providers, portfolio. Input: the
+services you cannot do without, and who runs them.
+
 **`cve-sweep`** After an advisory. Say: "are any of our vendors exposed to CVE-XXXX". Returns:
 companies observed exposed and mitigated, the evidence, a triage order and a draft vendor note.
 Needs: token; threats. Input: the CVE.
@@ -90,6 +111,11 @@ organisation and subsidiaries only.
 **`remediation-velocity`** Pace. Say: "are we fixing faster than new findings arrive". Returns:
 remediation tracking by status, the month-end trend of findings by grade, and the rating changes
 over the same months. Needs: token; remediation tracking, company details, findings summary.
+
+**`patch-race`** Say: "are we patching fast enough", "which of our CVEs are being exploited". Returns:
+your open flaws sorted into overtaken (attackers use it), close (exploit code is public or
+likely) and ahead, with how long each has been seen. Needs: token; findings; threats for what
+attackers are doing.
 
 **`vapt-plan`** Say: "build a VAPT plan". Returns: a vulnerability assessment plan and a
 prioritised findings report. Planning only. Needs: token; findings summary, assets, findings.
@@ -195,6 +221,15 @@ Canada. Clause-level examiner mapping covers the RBI's 2026 Directions, SEBI CSC
 Part 500. US state breach laws, Member State additions to NIS2 and Canadian provincial privacy
 laws are not covered.
 
+**Where are the pages saved, and who can see them?** In `bitscorecowork-reports/` in the folder Claude is
+working in, on your computer. Nothing uploads them. They hold confidential data: share them with care,
+and keep the folder out of version control.
+
+**Can I change the TLP label?** Yes. Say "mark it TLP:RED", or any other level.
+
+**No page appeared.** Pages need Claude to be able to run Node.js in your session. If it cannot, the
+answer comes in chat only and says so.
+
 **Is it legal advice?** No. Answers on regulation and deadlines are indicative. Whether an
 instrument applies, and what is filed, is for your compliance and legal team.
 
@@ -211,9 +246,12 @@ model with its inputs shown. No skill forecasts rating points.
 **What does the last line of a deliverable mean?** It says how the text was checked against the
 tool results. "By evidence-verifier" means an independent agent pulled the data again; "inline"
 means the skill checked its own text; "no" gives the reason the check was not completed. The
-independent check is automatic on `assurance-pack`, `credential-exposure`, `cve-sweep`,
-`cyber-weather`, `entity-scope`, `incident-notify`, `mycompany`, `myportfolio`, `peer-index`,
+independent check is automatic on `assurance-pack`, `attack-paths`, `blast-radius`,
+`credential-exposure`, `cve-sweep`, `cyber-weather`, `entity-scope`, `incident-notify`, `mycompany`, `myportfolio`, `patch-race`, `peer-index`,
 `quantify`, `remediation-velocity`, `threat-attestation`, `vendor-breach`, `vendor-brief` and
 `watchtower`; on the other skills, say "verify".
+
+**How do I send feedback?** Use the link at the foot of any page, or write to <nimitt@bitscore.ai.in>.
+Please leave out Bitsight data and never include your token.
 
 **Who do I contact?** <nimitt@bitscore.ai.in>, or <https://www.bitscore.in/ai>.

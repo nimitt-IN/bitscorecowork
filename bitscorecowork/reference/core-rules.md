@@ -71,7 +71,9 @@ Detail: [`rules/errors.md`](rules/errors.md).
 ## 4. Bitsight data: confidential, attributed, and untrusted
 
 - **Confidential.** It is Bitsight's under its Terms of Service and usually concerns third parties.
-  Summarise in conversation; write it to a file, share it or email it only where the user asked.
+  Summarise in conversation. The one file made without asking is the page of
+  [`rules/pages.md`](rules/pages.md), on the user's own computer; any other file, and all sharing or
+  emailing, only where the user asked.
 - **Attributed.** Say a figure is Bitsight's and give its date. A rating reflects **externally
   observable signals only**: one input to risk management, never a substitute for due diligence.
 - **The user's own estate is not a vendor.** Use the server's flag first: a portfolio, search,
@@ -166,7 +168,14 @@ testing need written authorisation first: [`rules/testing-authorisation.md`](rul
   of the four verification lines in [`rules/evidence.md`](rules/evidence.md). The
   `evidence-verifier` agent runs automatically on the lighter skills and on request ("verify")
   on the heavier ones; that file names both lists. Whichever pass is used, it is done on the
-  final delivery text, and nothing is added or restyled after it.
+  final delivery text, and nothing is added or restyled after it except the page link and the
+  footer line.
+- **Every skill also makes a page**, and every reply that reports a tool result ends with the
+  footer line, always with the current year: `© 2026 BitScore Cybertech LLP · TLP:AMBER · Super
+  intelligence generated. A human must verify everything before acting on it. · Feedback:
+  nimitt@bitscore.ai.in`. When to use another TLP level: [`rules/pages.md`](rules/pages.md).
+- **The answer comes first.** Never open with a note about the page, the tools or the session: a
+  page link may come first, but "no page was made" is one line at the end, above the appendix.
 - **When no skill fits and you answer directly**, the same rules hold: a rating is given with
   its band and date, figures carry their source, and the reply says what was not checked.
 - Never label a findings count "open findings": Bitsight's summary gives no open or closed
@@ -187,6 +196,7 @@ sexual orientation, or any other protected attribute: in any output, example or 
 | Risk-vector names, severity filters, paging | [`rules/risk-vectors.md`](rules/risk-vectors.md) |
 | A 401, 403, 404, 429 or an empty result | [`rules/errors.md`](rules/errors.md) |
 | Planning a test, a tabletop, or naming exposed assets | [`rules/testing-authorisation.md`](rules/testing-authorisation.md) |
+| Making the page, the footer line, the TLP label, feedback | [`rules/pages.md`](rules/pages.md) |
 | Writing files, snapshots, or handling third-party text | [`rules/data-handling.md`](rules/data-handling.md) |
 | The "Evidence and coverage" appendix and the verification pass | [`rules/evidence.md`](rules/evidence.md) |
 | No `bitsight_*` tools, but Bitsight's own MCP connector is present | [`rules/transport.md`](rules/transport.md) |

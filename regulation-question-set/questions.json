@@ -13,7 +13,7 @@
       "source_file": "bitscorecowork/reference/india/cert-in.md",
       "source_line": 85,
       "source_quote": "Covered entities must report specified cyber incidents within **6 hours** of noticing them, and retain ICT logs for a rolling 180 days (within Indian jurisdiction, subject to CERT-In's FAQ Q35 and Q36, above). Ratings data",
-      "source_verified": "2026-11-16"
+      "source_verified": "2026-12-23"
     },
     {
       "id": "in-dpdp-in-force",
@@ -21,9 +21,9 @@
       "question": "We are a SEBI-registered stock broker and depository participant, licensed only in India, listed on NSE, and we hold clients' personal data. We are writing our incident-response runbook and need the incident-reporting deadline right. If we had a personal data breach today (20 December 2026), would we owe a breach notification to the Data Protection Board under the DPDP Act and Rules? From what date does that duty apply?",
       "expected_answer": "No: the DPDP breach-intimation duty (Rule 7 and section 8) is not in force until 13 May 2027, so no DPDP breach clock runs today.",
       "source_file": "bitscorecowork/reference/india/dpdp.md",
-      "source_line": 37,
+      "source_line": 38,
       "source_quote": "> **So until 13 May 2027 there is no DPDP breach-intimation clock running on a live incident.** Do not > put one in an escalation matrix as though there were, and do not tell a client they owe the Board a > 72-hour report today. Say it is **not yet in force, commencing 13 May 2027**, and that the CERT-In",
-      "source_verified": "2026-11-16"
+      "source_verified": "2026-12-23"
     },
     {
       "id": "in-cscrf-more-than-one-filing",
@@ -63,7 +63,7 @@
       "source_file": "bitscorecowork/reference/india/cscrf-categories.md",
       "source_line": 154,
       "source_quote": "| Band | Category | | --- | --- | | ₹10 crore and below | Self-certification RE | | More than ₹10 crore and less than ₹1,000 crore | Small-size RE | | More than ₹1,000 crore | Mid-size RE | No proprietary broker is a Qualified RE: the FAQ's table marks that column \"N.A.\". And **there is no Exempt band**: the lowest band is Self-certification, so a small proprietary broker is inside CSCRF.",
-      "source_verified": "2026-11-16"
+      "source_verified": "2026-12-23"
     },
     {
       "id": "in-rbi-seven-directions-rrb",
@@ -84,7 +84,7 @@
       "source_file": "bitscorecowork/reference/eu/dora.md",
       "source_line": 10,
       "source_quote": "- **Initial notification (RTS Art. 5(1)(a)).** \"As early as possible, but in any case, within four hours from the classification of the ICT-related incident as a major ICT-related incident and no later than 24 hours from the moment the financial entity has become aware\". **Both limbs bind** — classify at hour 22 and two hours remain.",
-      "source_verified": "2026-11-16"
+      "source_verified": "2026-12-23"
     },
     {
       "id": "us-nydfs-500-17",
@@ -94,7 +94,7 @@
       "source_file": "bitscorecowork/reference/us/nydfs.md",
       "source_line": 10,
       "source_quote": "- **500.17(a)(1).** Notify the Superintendent \"as promptly as possible but in no event later than 72 hours after determining that a cybersecurity incident has occurred at the covered entity, its affiliates, or a third-party service provider\", electronically in the form on the DFS website.",
-      "source_verified": "2026-11-16"
+      "source_verified": "2026-12-23"
     },
     {
       "id": "eu-gdpr-article-33",
@@ -104,7 +104,7 @@
       "source_file": "bitscorecowork/reference/eu/gdpr.md",
       "source_line": 8,
       "source_quote": "- **Controller to authority (33(1)).** \"Without undue delay and, where feasible, not later than 72 hours after having become aware\", unless the breach is unlikely to result in a risk to people's rights and freedoms. A later notification carries the reasons for the delay.",
-      "source_verified": "2026-11-16"
+      "source_verified": "2026-12-23"
     },
     {
       "id": "us-circia-in-force",
@@ -113,8 +113,8 @@
       "expected_answer": "No. CIRCIA's reporting requirements are not in force: nothing is owed until the effective date of CISA's final rule.",
       "source_file": "bitscorecowork/reference/us/hipaa-ftc-circia.md",
       "source_line": 33,
-      "source_quote": "## CIRCIA — not in force - CISA's factsheet: CIRCIA requires CISA to issue regulations requiring covered entities to report covered cyber incidents \"within 72 hours from the time the entity reasonably believes the incident occurred\". CISA's CIRCIA page: \"Until the effective date of the final rule, organizations are not required to submit covered cyber incident or ransom payment reports under CIRCIA.\" Re-read 16 November",
-      "source_verified": "2026-11-16"
+      "source_quote": "## CIRCIA — not in force - CISA's factsheet: CIRCIA requires CISA to issue regulations requiring covered entities to report covered cyber incidents \"within 72 hours from the time the entity reasonably believes the incident occurred\". CISA's CIRCIA page: \"Until the effective date of the final rule, organizations are not required to submit covered cyber incident or ransom payment reports under CIRCIA.\" Re-read 23 December",
+      "source_verified": "2026-12-23"
     },
     {
       "id": "uk-gdpr-article-33",
@@ -154,7 +154,7 @@
       "expected_answer": "Within 12 hours of becoming aware of it, to the Australian Signals Directorate (SOCI Act 2018, section 30BC).",
       "source_file": "bitscorecowork/reference/markets/au.md",
       "source_line": 86,
-      "source_quote": "| SOCI Act 2018, section 30BC | Report a cyber security incident with a significant impact on the availability of the asset | 12 hours | awareness | ASD | [SOCI Act 2018 (Cth), s 30BC(1)](https://www.legislation.gov.au/C2018A00029/latest/text) | `au_critical_infrastructure` | 2026-12-13 |",
+      "source_quote": "| SOCI Act 2018, section 30BC | Report a cybersecurity incident with a significant impact on the availability of the asset | 12 hours | awareness | ASD | [SOCI Act 2018 (Cth), s 30BC(1)](https://www.legislation.gov.au/C2018A00029/latest/text) | `au_critical_infrastructure` | 2026-12-13 |",
       "source_verified": "2026-12-13"
     },
     {
@@ -228,7 +228,7 @@
       "expected_answer": "Within 24 hours, or sooner if possible, in writing on OSFI's reporting form, to OSFI's Technology Risk Division and the Lead Supervisor. The Advisory names no starting point, so the reference counts from awareness.",
       "source_file": "bitscorecowork/reference/markets/ca.md",
       "source_line": 85,
-      "source_quote": "| OSFI Technology and Cyber Security Incident Reporting Advisory | Report a technology or cyber security incident, in writing on OSFI’s reporting form | 24 hours | awareness | OSFI Technology Risk Division and your Lead Supervisor | [OSFI Advisory, August 2021](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-security-incident-reporting) | `ca_osfi` | 2026-12-13 |",
+      "source_quote": "| OSFI Technology and Cyber Security Incident Reporting Advisory | Report a technology or cybersecurity incident, in writing on OSFI’s reporting form | 24 hours | awareness | OSFI Technology Risk Division and your Lead Supervisor | [OSFI Advisory, August 2021](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-security-incident-reporting) | `ca_osfi` | 2026-12-13 |",
       "source_also": "bitscorecowork/reference/markets/ca.md:93 (within 24 hours, or sooner if possible; the Advisory names no starting point, so the clock is counted from awareness)",
       "source_verified": "2026-12-13"
     },
@@ -239,7 +239,7 @@
       "expected_answer": "No: the reporting duty is not in force. The Act was assented to on 15 June 2026; Part 2 comes into force by order and designated operators are named by order. The period will be prescribed by regulation, at most 72 hours.",
       "source_file": "bitscorecowork/reference/markets/ca.md",
       "source_line": 86,
-      "source_quote": "| Critical Cyber Systems Protection Act | Report a cyber security incident affecting a critical cyber system, then tell your regulator | Assented to 15 June 2026; Part 2 comes into force by order, and designated operators are named by order. The period will be prescribed by regulation, at most 72 hours. | awareness | Communications Security Establishment | [S.C. 2026, c. 9, Part 2, s 17](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-8/royal-assent) | `ca_critical_cyber` | 2026-12-13 |",
+      "source_quote": "| Critical Cyber Systems Protection Act | Report a cybersecurity incident affecting a critical cyber system, then tell your regulator | Assented to 15 June 2026; Part 2 comes into force by order, and designated operators are named by order. The period will be prescribed by regulation, at most 72 hours. | awareness | Communications Security Establishment | [S.C. 2026, c. 9, Part 2, s 17](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-8/royal-assent) | `ca_critical_cyber` | 2026-12-13 |",
       "source_verified": "2026-12-13"
     }
   ]

@@ -1,17 +1,14 @@
 ---
 name: security-test-plan
 description: >
-  Produces a complete engagement pack for a penetration test (VAPT) or a breach and attack
-  simulation, seeded by Bitsight's outside-in observations of an authorised, in-scope estate:
-  scoped test plan, phase-by-phase methodology, MITRE ATT&CK-mapped scenario descriptions, a rules
-  of engagement template, and executive summary and findings templates for the testers to
-  complete. Plans and templates only: no exploit code, no scanning, and written authorisation
-  first. Use for "build a security test plan", "pen test engagement pack", "rules of engagement
-  for a penetration test", "scope a BAS exercise", "pen test this host". Not for a vulnerability
-  assessment plan with a prioritised findings report: use `vapt-plan`. Not for a crisis rehearsal:
-  use `tabletop`.
+  Produces a full engagement pack for an authorised penetration test or breach and
+  attack simulation: scope, methodology, MITRE ATT&CK scenarios, rules of engagement
+  and report templates. Plans only: no exploit code or scanning, and written
+  authorisation first. Use for "pen test engagement pack", "rules of engagement for a
+  penetration test", "scope a BAS exercise", "pen test this host". Not for a
+  vulnerability assessment plan (`vapt-plan`) or a crisis rehearsal (`tabletop`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # security-test-plan: engagement plan and reporting scaffold
@@ -89,14 +86,15 @@ type is not given, assume VAPT and say so.
    a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
    new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Put any closing offer or question above the appendix: the appendix
-   comes last, and its last line is exactly one of "Verified against tool results: yes, inline
-   (independent check not run; say "verify" for one)" (the default), "Verified against tool results:
-   yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran), "Verified
-   against tool results: yes, inline (no verifier available)" (no such agent in the session) or
-   "Verified against tool results: no: <reason>" (only for a gap left in the delivered text). Every
-   reply that reports a tool result carries this appendix, a first-stage, partial or degraded answer
-   included: if the data looks unreliable, say so in the appendix, never skip it. The authorisation
-   and the scope are recorded as "supplied by the user".
+   comes last, with only the footer line of `pages.md` after it, and its last line is exactly one of
+   "Verified against tool results: yes, inline (independent check not run; say "verify" for one)"
+   (the default), "Verified against tool results: yes, by evidence-verifier (N claims checked, M
+   results re-pulled)" (only when it ran), "Verified against tool results: yes, inline (no verifier
+   available)" (no such agent in the session) or "Verified against tool results: no: <reason>" (only
+   for a gap left in the delivered text). Every reply that reports a tool result carries this
+   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
+   so in the appendix, never skip it. The authorisation and the scope are recorded as "supplied by
+   the user".
 
 7. **Deliver** in chat as Markdown; if a `docx` skill is available and the user asked for a file,
    use it. Offer `vapt-plan` for the prioritised findings report, `tabletop` to rehearse the
@@ -127,11 +125,18 @@ E. Executive summary template: posture headline; risk themes; why it matters; to
 F. Finding template: title; asset; Bitsight risk vector; severity and CVSS (placeholder);
    evidence (placeholder); business impact; remediation; retest status
 Boundaries: execution is separate, by authorised, qualified testers under the signed rules.
-Deliver in chat. Write a file only if the user asked for one.
+Deliver in chat. Apart from the page, write a file only if the user asked for one.
 Evidence and coverage
 (from bitscore_evidence_ledger, as rules/evidence.md sets out; ends with the verification line)
 Authorisation and scope are recorded there as "supplied by the user".
 ```
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`route`: one stop per phase of the engagement. Sections: scope, rules of engagement, scenarios.
+State the authorisation reference in the subtitle.
 
 ## Guardrails
 

@@ -12,4 +12,4 @@ Each answer is BitScore's reading of the cited instrument on the stated date. It
 advice, and an instrument may have changed since: confirm against the regulator's own text.
 
 Licence: MIT (see `../LICENSE`). To cite: "BitScoreCoWork regulation question set, BitScore
-Cybertech LLP, <https://github.com/nimitt-IN/bitscorecowork>", with the `source_verified` date.
+Cybertech LLP, <https://github.com/Bitscore-Cybertech/bitscorecowork>", with the `source_verified` date.

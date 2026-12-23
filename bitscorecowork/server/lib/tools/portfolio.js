@@ -469,7 +469,7 @@ module.exports = [
     title: "Portfolio statistics",
     annotations: READ_ONLY,
     description:
-      "Rating statistics and average grade per risk vector for the portfolio, a tier or a folder, up to a year back. `compare_to` returns `then`, `now`, `delta`.",
+      "Rating statistics and average grade per risk vector for the portfolio, a tier or a folder. `compare_to` returns `then`, `now`, `delta`.",
     inputSchema: {
       type: "object",
       properties: {
@@ -526,7 +526,7 @@ module.exports = [
     title: "Service providers",
     annotations: READ_ONLY,
     description:
-      "Fourth-party concentration: providers the portfolio (or a `tier`) depends on, with rating and `percent_dependent_company`. `provider_guid`: dependent companies. `list_tiers`: tiers.",
+      "Providers the portfolio (or a `tier`) depends on, with rating and `percent_dependent_company`. `provider_guid`: dependent companies. `list_tiers`: tiers.",
     inputSchema: {
       type: "object",
       properties: {
@@ -579,7 +579,7 @@ module.exports = [
     title: "Product dependencies",
     annotations: READ_ONLY,
     description:
-      "Products the portfolio (or a `tier`) depends on, with provider and `percent_dependent_company`. `q` searches names; `product_guid` lists the companies using one.",
+      "Products the portfolio (or a `tier`) depends on, with provider. `q` searches names; `product_guid`: companies using one.",
     inputSchema: {
       type: "object",
       properties: {

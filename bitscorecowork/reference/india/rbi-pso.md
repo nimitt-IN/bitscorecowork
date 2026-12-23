@@ -56,4 +56,5 @@ user's compliance and legal team.
 mirrors: bitscore.in lib/incident-clocks.ts, lib/regulations.ts
 verified: 2026-11-16
 next-review: 2027-02-16
+partial-reread: 2026-12-23, para 3 (commencement) and para 22(d) (six hours) at rbi.org.in; reference against the register
 -->

@@ -1,7 +1,7 @@
 # Canada: instruments and incident clocks
 
 > **Generated from bitscore.in's register. Do not edit by hand: re-run `node scripts/sync-register.mjs`.**
-> Generated: 2026-12-21 (UTC). Each row carries the date bitscore.in last verified it at the issuing body's
+> Generated: 2026-12-23 (UTC). Each row carries the date bitscore.in last verified it at the issuing body's
 > own text. Nothing here was re-read for the plugin, and nothing has been added to what the register
 > returned.
 
@@ -32,7 +32,7 @@ that produces it; "status" is the register's own word (`applies`, `check` or `pe
 - **Source:** https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-security-incident-reporting
 - **Verified by bitscore.in:** 2026-12-13
 - **Returned for** `ca_frfi` (status: `applies`)
-  - Why: A federally regulated financial institution reports a technology or cyber security incident to OSFI’s Technology Risk Division and its Lead Supervisor within 24 hours, or sooner if possible.
+  - Why: A federally regulated financial institution reports a technology or cybersecurity incident to OSFI’s Technology Risk Division and its Lead Supervisor within 24 hours, or sooner if possible.
   - Caution: When in doubt, OSFI asks you to report anyway, and to send regular updates until the incident is contained.
 
 ### OSFI Guideline B-13, Technology and Cyber Risk Management
@@ -69,7 +69,7 @@ that produces it; "status" is the register's own word (`applies`, `check` or `pe
 - **Source:** https://www.parl.ca/DocumentViewer/en/45-1/bill/C-8/royal-assent
 - **Verified by bitscore.in:** 2026-12-13
 - **Returned for** `ca_vital_service` (status: `pending`)
-  - Why: Assented to on 15 June 2026. It covers telecommunications, interprovincial pipelines and power lines, nuclear energy, federally regulated transport, banking, and clearing and settlement. A designated operator will report a cyber security incident to the Communications Security Establishment within a prescribed period of no more than 72 hours.
+  - Why: Assented to on 15 June 2026. It covers telecommunications, interprovincial pipelines and power lines, nuclear energy, federally regulated transport, banking, and clearing and settlement. A designated operator will report a cybersecurity incident to the Communications Security Establishment within a prescribed period of no more than 72 hours.
   - Caution: Part 2 comes into force on a day fixed by order, and the classes of designated operators are set by order too. Check both before treating it as binding.
 
 ## Incident clocks
@@ -82,23 +82,23 @@ as though it were running.
 | PIPEDA, section 10.1 | Report a breach of security safeguards that creates a real risk of significant harm | As soon as feasible | determination | Privacy Commissioner of Canada | [PIPEDA, s 10.1(1) and (2)](https://laws-lois.justice.gc.ca/eng/acts/P-8.6/) | `ca_pipeda` | 2026-12-14 |
 | PIPEDA, section 10.1 | Notify each affected individual, directly and conspicuously | As soon as feasible | determination | Affected individuals | [PIPEDA, s 10.1(3) and (6)](https://laws-lois.justice.gc.ca/eng/acts/P-8.6/) | `ca_pipeda` | 2026-12-14 |
 | PIPEDA, section 10.2 | Notify another organisation or government institution of the breach | As soon as feasible | determination | Organisations or government institutions that can reduce the harm | [PIPEDA, s 10.2(1) and (2)](https://laws-lois.justice.gc.ca/eng/acts/P-8.6/) | `ca_pipeda` | 2026-12-14 |
-| OSFI Technology and Cyber Security Incident Reporting Advisory | Report a technology or cyber security incident, in writing on OSFI’s reporting form | 24 hours | awareness | OSFI Technology Risk Division and your Lead Supervisor | [OSFI Advisory, August 2021](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-security-incident-reporting) | `ca_osfi` | 2026-12-13 |
-| Critical Cyber Systems Protection Act | Report a cyber security incident affecting a critical cyber system, then tell your regulator | Assented to 15 June 2026; Part 2 comes into force by order, and designated operators are named by order. The period will be prescribed by regulation, at most 72 hours. | awareness | Communications Security Establishment | [S.C. 2026, c. 9, Part 2, s 17](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-8/royal-assent) | `ca_critical_cyber` | 2026-12-13 |
+| OSFI Technology and Cyber Security Incident Reporting Advisory | Report a technology or cybersecurity incident, in writing on OSFI’s reporting form | 24 hours | awareness | OSFI Technology Risk Division and your Lead Supervisor | [OSFI Advisory, August 2021](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-security-incident-reporting) | `ca_osfi` | 2026-12-13 |
+| Critical Cyber Systems Protection Act | Report a cybersecurity incident affecting a critical cyber system, then tell your regulator | Assented to 15 June 2026; Part 2 comes into force by order, and designated operators are named by order. The period will be prescribed by regulation, at most 72 hours. | awareness | Communications Security Establishment | [S.C. 2026, c. 9, Part 2, s 17](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-8/royal-assent) | `ca_critical_cyber` | 2026-12-13 |
 
 **Notes the register attaches to these clocks**
 
 - PIPEDA, section 10.1, report a breach of security safeguards that creates a real risk of significant harm (As soon as feasible): “As soon as feasible after the organization determines that the breach has occurred.” The Act sets no hour figure. Keep a record of every breach, reportable or not (s 10.3); the Commissioner’s guidance puts the period at two years.
 - PIPEDA, section 10.1, notify each affected individual, directly and conspicuously (As soon as feasible): Runs from determining that the breach has occurred, unless the law prohibits notifying.
 - PIPEDA, section 10.2, notify another organisation or government institution of the breach (As soon as feasible): The register marks this as not owed on the inputs given. Condition: Owed when you notify individuals and believe the other body may be able to reduce or mitigate the risk of harm.
-- OSFI Technology and Cyber Security Incident Reporting Advisory, report a technology or cyber security incident, in writing on osfi’s reporting form (24 hours): “Within 24 hours, or sooner if possible.” The Advisory names no starting point, so the tool counts from awareness, the earliest. Regular updates follow until the incident is contained.
-- Critical Cyber Systems Protection Act, report a cyber security incident affecting a critical cyber system, then tell your regulator (Assented to 15 June 2026; Part 2 comes into force by order, and designated operators are named by order. The period will be prescribed by regulation, at most 72 hours.): **Not in force:** Assented to 15 June 2026; Part 2 comes into force by order, and designated operators are named by order. The period will be prescribed by regulation, at most 72 hours. The register marks this as not owed on the inputs given.
+- OSFI Technology and Cyber Security Incident Reporting Advisory, report a technology or cybersecurity incident, in writing on osfi’s reporting form (24 hours): “Within 24 hours, or sooner if possible.” The Advisory names no starting point, so the tool counts from awareness, the earliest. Regular updates follow until the incident is contained.
+- Critical Cyber Systems Protection Act, report a cybersecurity incident affecting a critical cyber system, then tell your regulator (Assented to 15 June 2026; Part 2 comes into force by order, and designated operators are named by order. The period will be prescribed by regulation, at most 72 hours.): **Not in force:** Assented to 15 June 2026; Part 2 comes into force by order, and designated operators are named by order. The period will be prescribed by regulation, at most 72 hours. The register marks this as not owed on the inputs given.
 
 ## Gaps
 
 What the register itself reports as unsettled, pending or absent for this market.
 
 - `check`: OSFI Guideline B-10, as a third party (for `service_provider_to_ca_frfi`). B-10 binds your customer, and reaches you through your contract: expect terms requiring you to report events to them in a timely manner, and to support their oversight.
-- `pending`: Critical Cyber Systems Protection Act (for `ca_vital_service`). Assented to on 15 June 2026. It covers telecommunications, interprovincial pipelines and power lines, nuclear energy, federally regulated transport, banking, and clearing and settlement. A designated operator will report a cyber security incident to the Communications Security Establishment within a prescribed period of no more than 72 hours. Part 2 comes into force on a day fixed by order, and the classes of designated operators are set by order too. Check both before treating it as binding.
+- `pending`: Critical Cyber Systems Protection Act (for `ca_vital_service`). Assented to on 15 June 2026. It covers telecommunications, interprovincial pipelines and power lines, nuclear energy, federally regulated transport, banking, and clearing and settlement. A designated operator will report a cybersecurity incident to the Communications Security Establishment within a prescribed period of no more than 72 hours. Part 2 comes into force on a day fixed by order, and the classes of designated operators are set by order too. Check both before treating it as binding.
 - The register states no fixed period: PIPEDA, section 10.1, "As soon as feasible". “As soon as feasible after the organization determines that the breach has occurred.” The Act sets no hour figure. Keep a record of every breach, reportable or not (s 10.3); the Commissioner’s guidance puts the period at two years.
 - The register states no fixed period: PIPEDA, section 10.1, "As soon as feasible". Runs from determining that the breach has occurred, unless the law prohibits notifying.
 - The register states no fixed period: PIPEDA, section 10.2, "As soon as feasible".

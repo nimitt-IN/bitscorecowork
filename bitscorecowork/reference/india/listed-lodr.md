@@ -130,4 +130,5 @@ mirrors: bitscore.in lib/incident-clocks.ts, lib/regulations.ts
 verified: 2026-11-16
 next-review: 2027-02-16
 carried-from-site: LODR consolidation last amended 2026-10-15 (bitscore.in verifiedOn 2026-12-21)
+partial-reread: 2026-12-23, reporting clocks and the 15 October 2026 consolidation against the register only
 -->

@@ -1,15 +1,13 @@
 ---
 name: remediation-plan
 description: >
-  Reads Bitsight's own Risk Remediation Plan for your organisation or a subsidiary: which
-  findings Bitsight ranks first on a risk vector, how many fixes each grade step takes and, for
-  Critical Vulnerability Management, the grade Bitsight projects at 30, 60 and 90 days under each
-  scenario. Use for "what does Bitsight say we should fix first", "how many fixes to get TLS to a
-  B", "show our remediation plan", "fastest way to lift our web app grade". Not for a sequenced
-  30/60/90 plan with owners across all vectors: use `remediation-roadmap`. Not for how fast we
-  are closing findings: use `remediation-velocity`. Not for a vendor: use `vendor-brief`.
+  Reads Bitsight's own Risk Remediation Plan for your organisation or a subsidiary:
+  what Bitsight ranks first and how many fixes each grade step takes. Use for "what
+  does Bitsight say we should fix first", "how many fixes to get TLS to a B", "show
+  our remediation plan". Not for a 30/60/90 plan with owners (`remediation-roadmap`),
+  the pace of fixing (`remediation-velocity`) or a vendor (`vendor-brief`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # remediation-plan: Bitsight's own fix order, grade by grade
@@ -105,14 +103,14 @@ only if the user means a subsidiary and its name matches more than one company.
    a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
    new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Put any closing offer or question above the appendix: the appendix
-   comes last, and its last line is exactly one of "Verified against tool results: yes, inline
-   (independent check not run; say "verify" for one)" (the default), "Verified against tool results:
-   yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran), "Verified
-   against tool results: yes, inline (no verifier available)" (no such agent in the session) or
-   "Verified against tool results: no: <reason>" (only for a gap left in the delivered text). Every
-   reply that reports a tool result carries this appendix, a first-stage, partial or degraded answer
-   included: if the data looks unreliable, say so in the appendix, never skip it. Cite refs on the
-   headline counts.
+   comes last, with only the footer line of `pages.md` after it, and its last line is exactly one of
+   "Verified against tool results: yes, inline (independent check not run; say "verify" for one)"
+   (the default), "Verified against tool results: yes, by evidence-verifier (N claims checked, M
+   results re-pulled)" (only when it ran), "Verified against tool results: yes, inline (no verifier
+   available)" (no such agent in the session) or "Verified against tool results: no: <reason>" (only
+   for a gap left in the delivered text). Every reply that reports a tool result carries this
+   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
+   so in the appendix, never skip it. Cite refs on the headline counts.
 
 7. **Deliver and offer next steps.** Markdown in chat; if the list will be worked as a ticket
    queue and an `xlsx` skill is available, offer a workbook. Then: `remediation-roadmap` to
@@ -141,6 +139,13 @@ Note: grades move only after Bitsight re-observes the asset; expect weeks, not d
 Evidence and coverage
 (from bitscore_evidence_ledger, as rules/evidence.md sets out; ends with the verification line)
 ```
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`route`: one stop per step in Bitsight's own order. Section: grade projections as a table, named as
+Bitsight's.
 
 ## Guardrails
 

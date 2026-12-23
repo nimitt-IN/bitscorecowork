@@ -135,4 +135,5 @@ user's compliance and legal team.
 mirrors: bitscore.in lib/regulations.ts
 verified: 2026-11-16
 next-review: 2027-02-16
+partial-reread: 2026-12-23, instrument references against the register only
 -->

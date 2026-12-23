@@ -15,7 +15,7 @@ wish.
 
 ## Supported version
 
-The latest release, at <https://github.com/nimitt-IN/bitscorecowork/releases/latest>. Fixes are
+The latest release, at <https://github.com/Bitscore-Cybertech/bitscorecowork/releases/latest>. Fixes are
 made there; earlier releases are not patched.
 
 ## Security model

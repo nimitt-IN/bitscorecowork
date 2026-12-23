@@ -41,17 +41,17 @@ fallback and the explanatory layer. The NIST CSF 2.0 and ISO/IEC 27001:2022 colu
 >   quotes a letter or subsection, it was read at source; anything finer must be read off the published
 >   text by the user's compliance team.
 
-**Verified on 25 September 2026; re-verified 16 November 2026.** No instrument in force here changed in
-between. The re-read used EUR-Lex's amendment record for GDPR, NIS2, DORA, RTS 2025/301, the CRA and
+**Verified on 25 September 2026; re-verified 16 November and 23 December 2026.** No amendment or repeal
+of an instrument here was found in between. The re-read used the Official Journal's amendment record for GDPR, NIS2, DORA, RTS 2025/301, the CRA and
 2026/881, and Commission Recommendation 2003/361/EC. Every row is **Primary**: read from the issuing
-body's own text on EUR-Lex. One thing is deliberately **not** covered, and the skill must say so rather
+body's own text in the Official Journal (EUR-Lex and the Publications Office). One thing is deliberately **not** covered, and the skill must say so rather
 than imply otherwise: **Member State additions to NIS2** (a directive, so the recipient and channel
 come from national transposing law).
 
 > ## Proposed, not law — do not draft against these
 >
 > Two European Commission proposals would change clocks in these files. **Neither has been adopted**
-> (EUR-Lex, 16 November 2026), so the rows in these files are the law in force.
+> (European Parliament Legislative Observatory, 23 December 2026), so the rows in these files are the law in force.
 >
 > - **Digital omnibus, COM(2025) 837** (19 November 2025, procedure 2025/0360/COD). Would amend GDPR
 >   Art. 33(1) so that a breach is notified to the authority **only where it is likely to result in a
@@ -120,6 +120,6 @@ user's compliance and legal team.
 
 <!-- provenance
 mirrors: bitscore.in lib/incident-clocks-us-eu.ts, lib/tools/global-regulation-finder.ts
-verified: 2026-11-16
-next-review: 2027-02-16
+verified: 2026-12-23
+next-review: 2027-03-23
 -->

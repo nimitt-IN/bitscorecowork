@@ -43,6 +43,6 @@ user's compliance and legal team.
 
 <!-- provenance
 mirrors: bitscore.in lib/incident-clocks-us-eu.ts, lib/tools/global-regulation-finder.ts
-verified: 2026-11-16
-next-review: 2027-02-16
+verified: 2026-12-23
+next-review: 2027-03-23
 -->

@@ -1,7 +1,7 @@
 # Australia: instruments and incident clocks
 
 > **Generated from bitscore.in's register. Do not edit by hand: re-run `node scripts/sync-register.mjs`.**
-> Generated: 2026-12-21 (UTC). Each row carries the date bitscore.in last verified it at the issuing body's
+> Generated: 2026-12-23 (UTC). Each row carries the date bitscore.in last verified it at the issuing body's
 > own text. Nothing here was re-read for the plugin, and nothing has been added to what the register
 > returned.
 
@@ -42,7 +42,7 @@ that produces it; "status" is the register's own word (`applies`, `check` or `pe
 - **Source:** https://www.legislation.gov.au/C2018A00029/latest/text
 - **Verified by bitscore.in:** 2026-12-13
 - **Returned for** `au_critical_infrastructure` (status: `applies`)
-  - Why: A responsible entity for a critical infrastructure asset must report cyber security incidents that affect the asset to ASD, unless the Rules name another body (s 30BF).
+  - Why: A responsible entity for a critical infrastructure asset must report cybersecurity incidents that affect the asset to ASD, unless the Rules name another body (s 30BF).
   - Caution: Within 12 hours of becoming aware of an incident with a significant impact on the asset’s availability, and within 72 hours for one with a relevant impact. An oral report needs a written record within 84 hours.
 
 ### APRA CPS 234 Information Security
@@ -83,8 +83,8 @@ as though it were running.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Privacy Act 1988, Notifiable Data Breaches scheme | Complete the assessment of a suspected eligible data breach | 30 calendar days | awareness | Internal: no filing | [Privacy Act 1988 (Cth), s 26WH(2)](https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme) | `au_privacy` | 2026-12-13 |
 | Privacy Act 1988, Notifiable Data Breaches scheme | Notify the OAIC and the people at risk of serious harm | As soon as practicable | determination | OAIC and affected individuals | [Privacy Act 1988 (Cth), ss 26WK and 26WL](https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme) | `au_privacy` | 2026-12-13 |
-| SOCI Act 2018, section 30BC | Report a cyber security incident with a significant impact on the availability of the asset | 12 hours | awareness | ASD | [SOCI Act 2018 (Cth), s 30BC(1)](https://www.legislation.gov.au/C2018A00029/latest/text) | `au_critical_infrastructure` | 2026-12-13 |
-| SOCI Act 2018, section 30BD | Report a cyber security incident with a relevant impact on the asset | 72 hours | awareness | ASD | [SOCI Act 2018 (Cth), s 30BD(1)](https://www.legislation.gov.au/C2018A00029/latest/text) | `au_critical_infrastructure` | 2026-12-13 |
+| SOCI Act 2018, section 30BC | Report a cybersecurity incident with a significant impact on the availability of the asset | 12 hours | awareness | ASD | [SOCI Act 2018 (Cth), s 30BC(1)](https://www.legislation.gov.au/C2018A00029/latest/text) | `au_critical_infrastructure` | 2026-12-13 |
+| SOCI Act 2018, section 30BD | Report a cybersecurity incident with a relevant impact on the asset | 72 hours | awareness | ASD | [SOCI Act 2018 (Cth), s 30BD(1)](https://www.legislation.gov.au/C2018A00029/latest/text) | `au_critical_infrastructure` | 2026-12-13 |
 | Cyber Security Act 2024, section 27 | Ransomware payment report | 72 hours | payment | Department of Home Affairs (reported on cyber.gov.au) | [Cyber Security Act 2024 (Cth), s 27(1)](https://www.legislation.gov.au/C2024A00098/latest/text) | `au_critical_infrastructure`, `au_ransomware` | 2026-12-13 |
 | APRA CPS 234 Information Security | Notify a material information security incident | 72 hours | awareness | APRA | [Prudential Standard CPS 234](https://www.apra.gov.au/standards/cps-234) | `au_apra` | 2026-12-13 |
 | APRA CPS 230 Operational Risk Management | Notify an operational risk incident likely to have a material financial impact or affect critical operations | 72 hours | awareness | APRA | [Prudential Standard CPS 230](https://www.apra.gov.au/standards/cps-230) | `au_apra` | 2026-12-13 |
@@ -94,8 +94,8 @@ as though it were running.
 
 - Privacy Act 1988, Notifiable Data Breaches scheme, complete the assessment of a suspected eligible data breach (30 calendar days): The register marks this as not owed on the inputs given. Runs from becoming aware of grounds to suspect an eligible breach. The OAIC treats 30 days as a maximum and expects most assessments to finish sooner.
 - Privacy Act 1988, Notifiable Data Breaches scheme, notify the oaic and the people at risk of serious harm (As soon as practicable): The register marks this as not owed on the inputs given. Condition: Owed once the breach is assessed as likely to result in serious harm.
-- SOCI Act 2018, section 30BC, report a cyber security incident with a significant impact on the availability of the asset (12 hours): An oral report must be followed by a written record within 84 hours.
-- SOCI Act 2018, section 30BD, report a cyber security incident with a relevant impact on the asset (72 hours): Covers incidents that have occurred, are occurring or are imminent.
+- SOCI Act 2018, section 30BC, report a cybersecurity incident with a significant impact on the availability of the asset (12 hours): An oral report must be followed by a written record within 84 hours.
+- SOCI Act 2018, section 30BD, report a cybersecurity incident with a relevant impact on the asset (72 hours): Covers incidents that have occurred, are occurring or are imminent.
 - Cyber Security Act 2024, section 27, ransomware payment report (72 hours): The register marks this as not owed on the inputs given. Condition: Owed only if a ransomware or cyber extortion payment is made, or you learn one was made for you.
 - APRA CPS 234 Information Security, notify a material information security incident (72 hours): Also owed for an incident you have notified to another regulator, in Australia or elsewhere.
 - APRA CPS 230 Operational Risk Management, notify an operational risk incident likely to have a material financial impact or affect critical operations (72 hours): An incident already notified under CPS 234 need not be notified again.

@@ -241,4 +241,5 @@ mirrors: bitscore.in lib/incident-clocks.ts, lib/regulations.ts
 verified: 2026-11-16
 next-review: 2027-02-16
 carried-from-site: RBI AI and model-risk Guidance, December 2026 (bitscore.in readOn 2026-12-11; not in its register)
+partial-reread: 2026-12-23, the seven 2026 Directions at rbi.org.in: each cybersecurity reporting paragraph; 410, 419 and 428 still updated as on 1 October 2026; references and dates against the register
 -->

@@ -1,17 +1,15 @@
 ---
 name: vapt-plan
 description: >
-  Turns Bitsight's outside-in observations of an authorised, in-scope estate into a vulnerability
-  assessment plan and a prioritised findings report with remediation guidance. Identification and
-  planning only: it never scans, tests or exploits, and it needs written authorisation and a scope
-  first. Use for "build a VAPT plan", "vulnerability assessment plan from Bitsight", "map our
-  attack surface findings", "prioritised findings report", and for "scan this host", "test this
-  server" or "write an exploit": it explains the gate and plans instead. Not for a full engagement
-  pack (rules of engagement, ATT&CK scenarios, breach and attack simulation): use
-  `security-test-plan`. Not for fixing: use `remediation-roadmap`. Not for one CVE: use
-  `cve-sweep`.
+  Turns Bitsight's view of an authorised estate into a vulnerability assessment plan
+  and prioritised findings report. Planning only: it never scans, tests or exploits,
+  and needs written authorisation first. Use for "build a VAPT plan", "map our attack
+  surface findings", "prioritised findings report", and for "scan this host", "test
+  this server" or "write an exploit", where it explains the gate and plans instead.
+  Not for a full engagement pack (`security-test-plan`), fixing
+  (`remediation-roadmap`) or one CVE (`cve-sweep`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # vapt-plan: vulnerability assessment plan and prioritised findings
@@ -83,16 +81,17 @@ handling) and the market or markets involved. Nothing else. The company is resol
    a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
    new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Put any closing offer or question above the appendix: the appendix
-   comes last, and its last line is exactly one of "Verified against tool results: yes, inline
-   (independent check not run; say "verify" for one)" (the default), "Verified against tool results:
-   yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran), "Verified
-   against tool results: yes, inline (no verifier available)" (no such agent in the session) or
-   "Verified against tool results: no: <reason>" (only for a gap left in the delivered text). Every
-   reply that reports a tool result carries this appendix, a first-stage, partial or degraded answer
-   included: if the data looks unreliable, say so in the appendix, never skip it. The authorisation
-   and the scope are recorded as "supplied by the user".
+   comes last, with only the footer line of `pages.md` after it, and its last line is exactly one of
+   "Verified against tool results: yes, inline (independent check not run; say "verify" for one)"
+   (the default), "Verified against tool results: yes, by evidence-verifier (N claims checked, M
+   results re-pulled)" (only when it ran), "Verified against tool results: yes, inline (no verifier
+   available)" (no such agent in the session) or "Verified against tool results: no: <reason>" (only
+   for a gap left in the delivered text). Every reply that reports a tool result carries this
+   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
+   so in the appendix, never skip it. The authorisation and the scope are recorded as "supplied by
+   the user".
 
-8. **Deliver** in chat as Markdown. Write no file unless the user asked for one; if they did and
+8. **Deliver** in chat as Markdown. Apart from the page, write no file unless the user asked for one; if they did and
    a `docx` or `xlsx` skill is available, use it. Offer `security-test-plan` for the full engagement pack,
    `remediation-roadmap` to sequence the fixes, `cve-sweep` for a named vulnerability.
 
@@ -122,6 +121,13 @@ Evidence and coverage
 (from bitscore_evidence_ledger, as rules/evidence.md sets out; ends with the verification line)
 Authorisation and scope are recorded there as "supplied by the user".
 ```
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`route`: one stop per phase of the plan. Section: the prioritised findings. State the authorisation
+reference in the subtitle.
 
 ## Guardrails
 

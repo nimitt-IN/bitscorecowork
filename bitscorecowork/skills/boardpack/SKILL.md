@@ -1,16 +1,13 @@
 ---
 name: boardpack
 description: >
-  Builds a board or executive briefing from Bitsight data: your own rating, band and trend,
-  the vendor portfolio's distribution and direction, the few third parties that need a decision,
-  what changed in the period and the actions asked of leadership. Returns a 5-slide core deck (or
-  a 12-slide deep dive) and an optional one-page brief. Use for "create a board pack", "exec
-  briefing on our security rating", "quarterly cyber risk deck", "board deck about our Bitsight
-  score". Not for a working-level review of your own rating: use `mycompany`. Not for peer
-  ranking: use `peer-index`. Not for money at risk: use `quantify`. Not for one vendor: use
-  `vendor-brief`.
+  Builds a board or executive briefing from Bitsight data: a 5-slide core deck or
+  12-slide deep dive, with an optional one-page brief. Use for "create a board pack",
+  "exec briefing on our security rating", "quarterly cyber risk deck". Not for a
+  working-level rating review (`mycompany`), peer ranking (`peer-index`), money at
+  risk (`quantify`) or one vendor (`vendor-brief`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # boardpack: an executive briefing from Bitsight data
@@ -112,14 +109,14 @@ Our own organisation comes from `bitsight_whoami`: never ask for a GUID.
    a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
    new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Put any closing offer or question above the appendix: the appendix
-   comes last, and its last line is exactly one of "Verified against tool results: yes, inline
-   (independent check not run; say "verify" for one)" (the default), "Verified against tool results:
-   yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran), "Verified
-   against tool results: yes, inline (no verifier available)" (no such agent in the session) or
-   "Verified against tool results: no: <reason>" (only for a gap left in the delivered text). Every
-   reply that reports a tool result carries this appendix, a first-stage, partial or degraded answer
-   included: if the data looks unreliable, say so in the appendix, never skip it. Cite refs on the
-   headline numbers.
+   comes last, with only the footer line of `pages.md` after it, and its last line is exactly one of
+   "Verified against tool results: yes, inline (independent check not run; say "verify" for one)"
+   (the default), "Verified against tool results: yes, by evidence-verifier (N claims checked, M
+   results re-pulled)" (only when it ran), "Verified against tool results: yes, inline (no verifier
+   available)" (no such agent in the session) or "Verified against tool results: no: <reason>" (only
+   for a gap left in the delivered text). Every reply that reports a tool result carries this
+   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
+   so in the appendix, never skip it. Cite refs on the headline numbers.
 
 9. **Deliver.** Markdown slides in chat by default (`---` between slides, each numbered). If the
    user asked for a file and a `pptx` or `docx` skill is available, use it; never hand-assemble an
@@ -160,6 +157,13 @@ vendor, and the portfolio list. The one-page brief is slides 2, 5 and 7 as prose
 
 Footer on every pack: "Bitsight ratings reflect externally observable signals on the dates shown.
 They are one input to risk management, not a complete assessment. Confidential."
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`front`: the three to five messages for the board. Actions: the decisions asked for. Sections:
+rating trend as `lines`, the vendors that need a decision.
 
 ## Guardrails
 

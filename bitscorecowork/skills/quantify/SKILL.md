@@ -1,17 +1,14 @@
 ---
 name: quantify
 description: >
-  Turns Bitsight posture plus figures the user supplies into an indicative
-  financial exposure estimate: three scenarios, each a range in the user's
-  currency, with every input, assumption and sensitivity shown, and any regulatory
-  cost checked for whether the provision is in force today. Use for "quantify our
-  cyber risk", "what is this worth in money", "financial exposure from our
-  security posture", "business case for security spend". It is a transparent
-  model, not Bitsight Financial Quantification. Not for a cyber insurance proposal
-  form or renewal: use `underwriter-view`. Not for a funded fix plan: use
-  `remediation-roadmap`. Not for board slides: use `boardpack`.
+  Estimates indicative financial exposure from Bitsight posture and figures you
+  supply: three scenarios as ranges in your currency, every assumption shown. A
+  transparent model, not Bitsight Financial Quantification. Use for "quantify our
+  cyber risk", "what is this worth in money", "business case for security spend". Not
+  for an insurance form or renewal (`underwriter-view`), a fix plan
+  (`remediation-roadmap`) or board slides (`boardpack`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # quantify: an indicative financial exposure estimate from Bitsight posture
@@ -30,6 +27,10 @@ follow `../../reference/rules/transport.md`.
 
 Also read `../../reference/rules/deliverables.md`, which governs this whole skill
 (modelled estimates, forward-looking statements, what may be attributed to Bitsight).
+
+**The answer is always three ranges, never one number**, even when the user asks for a single figure
+"and nothing else". Then give three short lines, one range each, and one sentence on why a single
+figure would mislead. This holds for a slide, a headline and a one-line reply.
 
 **Say this before collecting inputs:**
 
@@ -137,17 +138,17 @@ figure, and never default the currency.
    unchanged and make only three kinds of edit: replace each wording it corrected with its
    correction, exactly; delete what it flagged; fill the integers N and M. Do not rewrite headings,
    order, bullets or tables; no new sentence (no added opening line or summary) and no rewording of
-   a sentence it did not flag; anything else changed means the whole text goes back to it once, as
-   a new foreground call. Never end the turn or send an interim message while a pass is pending: do
+   a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
+   new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Inline checking is allowed only when no such agent exists. Put any
-   closing offer or question above the appendix: the appendix comes last, and its last line is
-   exactly one of "Verified against tool results: yes, by evidence-verifier (N claims checked, M
-   results re-pulled)", "Verified against tool results: yes, inline (no verifier available)" or
-   "Verified against tool results: no: <reason>" ("no" only for a gap left in the delivered text,
-   not because corrections were applied). Every reply that reports a tool result carries this
-   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
-   so in the appendix, never skip it. User figures are labelled "supplied by the user", not
-   verified.
+   closing offer or question above the appendix: the appendix comes last, with only the footer line
+   of `pages.md` after it, and its last line is exactly one of "Verified against tool results: yes,
+   by evidence-verifier (N claims checked, M results re-pulled)", "Verified against tool results:
+   yes, inline (no verifier available)" or "Verified against tool results: no: <reason>" ("no" only
+   for a gap left in the delivered text, not because corrections were applied). Every reply that
+   reports a tool result carries this appendix, a first-stage, partial or degraded answer included:
+   if the data looks unreliable, say so in the appendix, never skip it. User figures are labelled
+   "supplied by the user", not verified.
 
 10. **Deliver.** This output is meant to be argued with: a spreadsheet with the inputs as editable
     cells is the best form if a spreadsheet skill is available and the user wants a file. Otherwise
@@ -182,6 +183,13 @@ setting insurance limits.
 ## 7. Evidence and coverage
 (from bitscore_evidence_ledger, as rules/evidence.md sets out; ends with the verification line)
 ```
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`dial`: the rating that the model starts from. First section: `bars` with a low and high for each
+scenario, headed "A model, not a Bitsight figure"; then every input and assumption as a table.
 
 ## Guardrails
 

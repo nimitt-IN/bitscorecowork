@@ -37,8 +37,10 @@ waste management · chemicals · food · manufacturing · digital providers · r
 
 **Essential or important (Art. 3).** An **Annex I** entity **above** the medium-sized ceilings is
 **essential** (3(1)(a)), as are qualified trust service providers, TLD registries and DNS providers
-regardless of size, and entities a Member State identifies. Every other in-scope entity is **important**
-(3(2)). Member States keep the list; ask the user which one they are on.
+regardless of size (3(1)(b)), medium-sized providers of public electronic communications networks or
+services (3(1)(c)), central government public administration (3(1)(d)), entities identified as critical
+under Directive (EU) 2022/2557 (3(1)(f)), and entities a Member State identifies (3(1)(e) and (g)).
+Every other in-scope entity is **important** (3(2)). Member States keep the list; ask the user which one they are on.
 
 **Size (Recommendation 2003/361/EC, Annex Art. 2).** Medium: fewer than 250 staff, and turnover up to
 €50m and/or balance sheet up to €43m. Small: fewer than 50 staff, and turnover and/or balance sheet up to
@@ -76,6 +78,6 @@ user's compliance and legal team.
 
 <!-- provenance
 mirrors: bitscore.in lib/incident-clocks-us-eu.ts, lib/tools/global-regulation-finder.ts
-verified: 2026-11-16
-next-review: 2027-02-16
+verified: 2026-12-23
+next-review: 2027-03-23
 -->

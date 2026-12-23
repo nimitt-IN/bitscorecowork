@@ -13,7 +13,7 @@ module.exports = [
     title: "Rating-change insights",
     annotations: READ_ONLY,
     description:
-      "Why a company's rating changed, newest first. Use each reason's `risk_vector_slug`, not the internal `risk_vector` id. Default `changes`: all, rises included.",
+      "Why a company's rating changed, newest first. Use each reason's `risk_vector_slug`. Default `changes`: all.",
     inputSchema: {
       type: "object",
       properties: {

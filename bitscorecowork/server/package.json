@@ -1,6 +1,6 @@
 {
   "name": "bitscorecowork-bitsight-mcp-server",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "MCP server for the BitScoreCoWork plugin: read-only tools over the Bitsight Security Ratings REST API and BitScore's public regulation register. Zero runtime dependencies. An asset by BitScore Cybertech LLP.",
   "main": "index.js",

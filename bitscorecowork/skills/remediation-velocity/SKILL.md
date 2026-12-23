@@ -1,15 +1,14 @@
 ---
 name: remediation-velocity
 description: >
-  Shows the remediation backlog and the pace of fixing: Bitsight's remediation tracking summary
-  by status for your organisation, the month-end trend of findings by grade for each Diligence
-  risk vector, and the rating changes that fixes (or new findings) produced over the same months.
-  Answers "are we fixing faster than new findings arrive", "how big is our backlog", "remediation
-  progress this quarter", "is our fix rate improving". Not for what to fix and in what order: use
-  `remediation-roadmap`. Not for Bitsight's fixes-per-grade plan: use `remediation-plan`. Not for
-  a general rating review: use `mycompany`. Not for a board deck: use `boardpack`.
+  Shows your remediation backlog and pace of fixing: status summary, monthly findings
+  trend by risk vector and the rating changes that followed. Use for "are we fixing
+  faster than new findings arrive", "how big is our backlog", "remediation progress
+  this quarter". Not for what to fix first (`remediation-roadmap`), Bitsight's fixes
+  per grade (`remediation-plan`), a rating review (`mycompany`) or a board deck
+  (`boardpack`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # remediation-velocity: backlog and pace of fixing
@@ -103,16 +102,17 @@ the trend returns. If the user names a subsidiary, resolve it; if they name a ve
    unchanged and make only three kinds of edit: replace each wording it corrected with its
    correction, exactly; delete what it flagged; fill the integers N and M. Do not rewrite headings,
    order, bullets or tables; no new sentence (no added opening line or summary) and no rewording of
-   a sentence it did not flag; anything else changed means the whole text goes back to it once, as
-   a new foreground call. Never end the turn or send an interim message while a pass is pending: do
+   a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
+   new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Inline checking is allowed only when no such agent exists. Put any
-   closing offer or question above the appendix: the appendix comes last, and its last line is
-   exactly one of "Verified against tool results: yes, by evidence-verifier (N claims checked, M
-   results re-pulled)", "Verified against tool results: yes, inline (no verifier available)" or
-   "Verified against tool results: no: <reason>" ("no" only for a gap left in the delivered text,
-   not because corrections were applied). Every reply that reports a tool result carries this
-   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
-   so in the appendix, never skip it. Cite refs on the headline numbers.
+   closing offer or question above the appendix: the appendix comes last, with only the footer line
+   of `pages.md` after it, and its last line is exactly one of "Verified against tool results: yes,
+   by evidence-verifier (N claims checked, M results re-pulled)", "Verified against tool results:
+   yes, inline (no verifier available)" or "Verified against tool results: no: <reason>" ("no" only
+   for a gap left in the delivered text, not because corrections were applied). Every reply that
+   reports a tool result carries this appendix, a first-stage, partial or degraded answer included:
+   if the data looks unreliable, say so in the appendix, never skip it. Cite refs on the headline
+   numbers.
 
 8. **Deliver** in chat as Markdown (a workbook if an `xlsx` skill is available and the user asks).
    Offer `remediation-roadmap` where a vector is falling behind, `remediation-plan` for
@@ -143,6 +143,13 @@ All Diligence findings: <same columns, no grade>
 Evidence and coverage
 (from bitscore_evidence_ledger, as rules/evidence.md sets out; ends with the verification line)
 ```
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`route`: the areas falling behind come first, then flat, then improving, with `when` naming which.
+First section: `lines` of the month-end counts.
 
 ## Guardrails
 

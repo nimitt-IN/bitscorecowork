@@ -1,17 +1,14 @@
 ---
 name: assurance-pack
 description: >
-  Answers an inbound security questionnaire, customer due-diligence request or RFP
-  security section from the organisation's own Bitsight evidence. Returns each
-  answer in the asker's structure, marked evidenced, partially evidenced, not
-  evidenced or routed to an internal owner, with a posture summary and a covering
-  statement, and no itemised findings. Use for "answer this
-  security questionnaire", "fill in the customer DDQ", "respond to the RFP security
-  section", "a client wants proof of our security posture". Not for an auditor's or
-  regulator's framework map: use `regmap`. Not for clause-level reading: use
-  `examiner-view`. Not for a cyber insurance proposal form: use `underwriter-view`.
+  Answers a security questionnaire, customer due-diligence request or RFP security
+  section from your own Bitsight evidence, marking each answer evidenced, partial, not
+  evidenced or for an internal owner. Use for "answer this security questionnaire",
+  "fill in the customer DDQ", "a client wants proof of our security posture". Not for
+  an auditor's framework map (`regmap`), clauses (`examiner-view`) or an insurance
+  form (`underwriter-view`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # assurance-pack: answering an inbound security questionnaire
@@ -115,21 +112,21 @@ the data pull while they fetch it.
    unchanged and make only three kinds of edit: replace each wording it corrected with its
    correction, exactly; delete what it flagged; fill the integers N and M. Do not rewrite headings,
    order, bullets or tables; no new sentence (no added opening line or summary) and no rewording of
-   a sentence it did not flag; anything else changed means the whole text goes back to it once, as
-   a new foreground call. Never end the turn or send an interim message while a pass is pending: do
+   a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
+   new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Inline checking is allowed only when no such agent exists. Put any
-   closing offer or question above the appendix: the appendix comes last, and its last line is
-   exactly one of "Verified against tool results: yes, by evidence-verifier (N claims checked, M
-   results re-pulled)", "Verified against tool results: yes, inline (no verifier available)" or
-   "Verified against tool results: no: <reason>" ("no" only for a gap left in the delivered text,
-   not because corrections were applied). Every reply that reports a tool result carries this
-   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
-   so in the appendix, never skip it. The appendix and the open-items list go in the **internal
-   copy**; the outbound copy carries the rating date and the covering statement instead. If the
-   questionnaire came as a workbook and a spreadsheet skill is available, return it in that shape;
-   a document skill for a bid file; otherwise deliver in chat as Markdown. Recommend an internal
-   review and a named sign-off before anything leaves. Then offer `remediation-roadmap`, `regmap`
-   or `mycompany`.
+   closing offer or question above the appendix: the appendix comes last, with only the footer line
+   of `pages.md` after it, and its last line is exactly one of "Verified against tool results: yes,
+   by evidence-verifier (N claims checked, M results re-pulled)", "Verified against tool results:
+   yes, inline (no verifier available)" or "Verified against tool results: no: <reason>" ("no" only
+   for a gap left in the delivered text, not because corrections were applied). Every reply that
+   reports a tool result carries this appendix, a first-stage, partial or degraded answer included:
+   if the data looks unreliable, say so in the appendix, never skip it. The appendix and the
+   open-items list go in the **internal copy**; the outbound copy carries the rating date and the
+   covering statement instead. If the questionnaire came as a workbook and a spreadsheet skill is
+   available, return it in that shape; a document skill for a bid file; otherwise deliver in chat as
+   Markdown. Recommend an internal review and a named sign-off before anything leaves. Then offer
+   `remediation-roadmap`, `regmap` or `mycompany`.
 
 ## Output
 
@@ -145,11 +142,19 @@ the data pull while they fetch it.
 
 ## Internal copy only
 5. Open items: question, owner (role), needed by
-6. What a competent reader will infer from this pack (and the findings sample behind it: one
-   page of 30 per vector, material and above, read of count)
+6. What a competent reader will infer from this pack (and the findings behind it, by type and
+   count only, never a host or address: one page of 30 per vector, material and above, read of
+   count)
 7. Evidence and coverage
    (from bitscore_evidence_ledger, as rules/evidence.md sets out; ends with the verification line)
 ```
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`front`: what the pack can show, what it cannot and what needs an owner. Section: each question with
+its answer and its evidence.
 
 ## Guardrails
 
@@ -159,7 +164,9 @@ the data pull while they fetch it.
   and unwinds in the security review, the contract or after an incident. If the honest answer is
   weak, say so plainly and let the user decide how to handle it.
 - **Never include itemised findings, asset lists, hostnames or IP addresses.** Posture and grades
-  only. Specifics are a conversation between security teams under NDA, not an attachment to a bid.
+  only, in both copies and in anything written above them: the reply is easily forwarded whole. A
+  finding the user must act on is named by type in the internal copy, with the skill that lists the
+  hosts (`remediation-roadmap`, `cert-expiry`). The outbound copy comes first. Specifics are a conversation between security teams under NDA, not an attachment to a bid.
 - **Never answer a question the data cannot support.** "Requires internal input", with an owner, is
   a complete and professional answer. An invented one is not.
 - **Never claim an audit, a certification or Bitsight's endorsement.** Bitsight rates; it does not

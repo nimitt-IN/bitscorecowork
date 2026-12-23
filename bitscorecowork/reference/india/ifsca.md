@@ -292,4 +292,5 @@ mirrors: bitscore.in lib/incident-clocks.ts, lib/regulations.ts
 verified: 2026-11-16
 next-review: 2027-02-16
 partial-reread: 2026-12-20, IFSCA-CSD/MSC/05/2026-DCS read at IFSCA (that section only; bitscore.in verifiedOn 2026-12-02)
+partial-reread: 2026-12-23, references, reporting clocks and the CERT-In circular against the register; IFSCA circular listing read
 -->

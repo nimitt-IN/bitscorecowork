@@ -1,17 +1,14 @@
 ---
 name: watchtower
 description: >
-  A recurring portfolio change digest: what moved since the last review (rating
-  bands, movers and their drivers, Bitsight alerts, breach events), triaged into
-  act now, watch and ignore, with the reason for each. Use for "what changed
-  since last week", "weekly vendor risk update", "run our portfolio monitoring
-  digest", "any new risks in the portfolio", "set up recurring Bitsight
-  monitoring". Not for the current state of the whole portfolio: use
-  `myportfolio`. Not for one vendor's decision brief: use `vendor-brief`. Not
-  for a vendor breach and your own reporting clocks: use `vendor-breach`. Not
-  for the day's global threat picture: use `cyber-weather`.
+  A recurring digest of what changed in your portfolio since the last review: rating
+  moves, alerts and breach events, sorted into act now, watch and ignore. Use for
+  "what changed since last week", "weekly vendor risk update", "any new risks in the
+  portfolio", "set up recurring Bitsight monitoring". Not for the portfolio's current
+  state (`myportfolio`), one vendor (`vendor-brief`), a vendor's breach
+  (`vendor-breach`) or global threats (`cyber-weather`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # watchtower: what changed in the portfolio since last time
@@ -100,17 +97,17 @@ Nothing before the first pull. Defaults, stated in the digest:
    unchanged and make only three kinds of edit: replace each wording it corrected with its
    correction, exactly; delete what it flagged; fill the integers N and M. Do not rewrite headings,
    order, bullets or tables; no new sentence (no added opening line or summary) and no rewording of
-   a sentence it did not flag; anything else changed means the whole text goes back to it once, as
-   a new foreground call. Never end the turn or send an interim message while a pass is pending: do
+   a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
+   new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Inline checking is allowed only when no such agent exists. Put any
-   closing offer or question above the appendix: the appendix comes last, and its last line is
-   exactly one of "Verified against tool results: yes, by evidence-verifier (N claims checked, M
-   results re-pulled)", "Verified against tool results: yes, inline (no verifier available)" or
-   "Verified against tool results: no: <reason>" ("no" only for a gap left in the delivered text,
-   not because corrections were applied). Every reply that reports a tool result carries this
-   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
-   so in the appendix, never skip it. Any ledger entry with `complete: false` goes into "Not
-   measured".
+   closing offer or question above the appendix: the appendix comes last, with only the footer line
+   of `pages.md` after it, and its last line is exactly one of "Verified against tool results: yes,
+   by evidence-verifier (N claims checked, M results re-pulled)", "Verified against tool results:
+   yes, inline (no verifier available)" or "Verified against tool results: no: <reason>" ("no" only
+   for a gap left in the delivered text, not because corrections were applied). Every reply that
+   reports a tool result carries this appendix, a first-stage, partial or degraded answer included:
+   if the data looks unreliable, say so in the appendix, never skip it. Any ledger entry with
+   `complete: false` goes into "Not measured".
 
 9. **Snapshot and re-run.** In snapshot mode write the new snapshot (below). Then say how to repeat:
    if a scheduler tool is available, offer once to schedule this digest (weekly is usual; do not set
@@ -179,6 +176,13 @@ Evidence and coverage
 
 Keep it short enough to read on a phone. Markdown in chat by default; a workbook of the full delta
 only if the user asks and a spreadsheet skill is available.
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`wall`: one tile per company that moved or raised an alert, coloured by the triage: act now `bad`,
+watch `warn`, ignore `none`; say so in `legend`. The reason is the tile's `note`.
 
 ## Guardrails
 

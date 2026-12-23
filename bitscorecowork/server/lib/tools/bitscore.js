@@ -124,7 +124,7 @@ module.exports = [
     annotations: ANNOTATIONS,
     source: "bitscore.in",
     description:
-      "Last 72 hours of cyber security headlines from BitScore's Cyber Weather wire, plus confirmed breaches (`stormReports`).",
+      "Last 72 hours of cybersecurity headlines from BitScore's Cyber Weather, plus confirmed breaches (`stormReports`).",
     inputSchema: {
       type: "object",
       properties: {

@@ -108,4 +108,5 @@ user's compliance and legal team.
 mirrors: the files under india/ (an index; no source of its own)
 verified: 2026-11-16
 next-review: 2027-02-16
+partial-reread: 2026-12-23, routing clocks and references against the register
 -->

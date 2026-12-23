@@ -1,17 +1,14 @@
 ---
 name: concentration-risk
 description: >
-  Shows who is exposed if a shared provider or product fails or is breached:
-  the providers most of your portfolio depends on, the view for your critical
-  tier, single points of dependence, each provider's own rating, and a "what
-  if" for a named provider or product, tied to your instrument's third-party
-  provisions. Use for "concentration risk", "fourth-party risk", "which vendors
-  use this provider", "what if this cloud or software supplier goes down", "who
-  depends on this product". Not for one vendor's due diligence: use
-  `vendor-brief`. Not for a breach that has happened: use `vendor-breach`. Not
-  for a named CVE: use `cve-sweep`. Not for portfolio ratings: use `myportfolio`.
+  Shows who is exposed if a shared provider or product fails: the providers most of
+  your portfolio depends on, single points of dependence and a "what if" for a named
+  one. Use for "concentration risk", "fourth-party risk", "which vendors use this
+  provider", "what if this cloud supplier goes down". Not for one vendor's due
+  diligence (`vendor-brief`), an actual breach (`vendor-breach`), a CVE (`cve-sweep`)
+  or portfolio ratings (`myportfolio`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # concentration-risk: shared providers, products and fourth parties
@@ -121,13 +118,14 @@ regulator are needed only for step 7: ask once, after the data, if not already k
    a sentence it did not flag; anything else changed means the whole text goes back to it once, as a
    new foreground call. Never end the turn or send an interim message while a pass is pending: do
    the pass, then answer once. Put any closing offer or question above the appendix: the appendix
-   comes last, and its last line is exactly one of "Verified against tool results: yes, inline
-   (independent check not run; say "verify" for one)" (the default), "Verified against tool results:
-   yes, by evidence-verifier (N claims checked, M results re-pulled)" (only when it ran), "Verified
-   against tool results: yes, inline (no verifier available)" (no such agent in the session) or
-   "Verified against tool results: no: <reason>" (only for a gap left in the delivered text). Every
-   reply that reports a tool result carries this appendix, a first-stage, partial or degraded answer
-   included: if the data looks unreliable, say so in the appendix, never skip it.
+   comes last, with only the footer line of `pages.md` after it, and its last line is exactly one of
+   "Verified against tool results: yes, inline (independent check not run; say "verify" for one)"
+   (the default), "Verified against tool results: yes, by evidence-verifier (N claims checked, M
+   results re-pulled)" (only when it ran), "Verified against tool results: yes, inline (no verifier
+   available)" (no such agent in the session) or "Verified against tool results: no: <reason>" (only
+   for a gap left in the delivered text). Every reply that reports a tool result carries this
+   appendix, a first-stage, partial or degraded answer included: if the data looks unreliable, say
+   so in the appendix, never skip it.
 
 ## Output
 
@@ -166,6 +164,14 @@ Evidence and coverage
 ```
 
 Markdown in chat by default; a workbook only if the user asks and a spreadsheet skill is available.
+
+## The page
+
+After the verification pass, follow `../../reference/rules/pages.md`: make the page from the
+verified text, unless the user asked for chat only, and add its link and the footer line. Design
+`map`: mode `fail`: shared provider (`entry`), vendor (`step`), then what the user says each vendor
+does for them (`target`, `told`), or the vendors as targets when that is not known. Set `question`
+to "What if this provider fails?".
 
 ## Guardrails
 

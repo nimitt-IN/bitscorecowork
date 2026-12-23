@@ -1,16 +1,14 @@
 ---
 name: start
 description: >
-  The front door to BitScoreCoWork. Checks the Bitsight token, finds your own organisation, probes
-  what your subscription can reach, then shows all 27 skills grouped by job and marked ready,
-  limited or needs input, with three to start with for your role. Use when the user says "get
-  started", "set up BitScoreCoWork", "what can this plugin do", "which skills can I use", "check
-  my Bitsight access", "why did that skill say not entitled", pastes a Bitsight token, asks where
-  to keep it ("here is my token", "save my token to a file"), or has just installed the plugin.
-  Not for the rating itself: use `mycompany`. Not for which regulations bind you: use `regmap`.
-  Not for today's threat read: use `cyber-weather`.
+  The front door to BitScoreCoWork: checks the Bitsight token and what your
+  subscription can reach, then shows all 31 skills as ready, limited or needing input.
+  Use for "get started", "set up BitScoreCoWork", "what can this plugin do", "check my
+  Bitsight access", "why did that skill say not entitled", or when the user pastes a
+  Bitsight token or asks where to keep it. Not for the rating (`mycompany`),
+  regulations (`regmap`) or today's threats (`cyber-weather`).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # start: what works for you, and where to begin
@@ -100,7 +98,9 @@ Nothing before the probe. After it, exactly one question (step 5). Never ask for
 
    | Job | Skill | Needs | Also uses (a section is lost without it) | No token | Input it needs |
    | --- | --- | --- | --- | --- | --- |
+   | Every day | `today` | company_details, alerts, findings | breach_intelligence, threats, portfolio | partly: the condition and this week's exploited flaws | none |
    | Know my posture | `mycompany` | company_details, findings_summary | insights, assets, findings | no | none |
+   | | `attack-paths` | findings, assets | exposed_credentials, threats | no | none; what matters most to you makes it sharper |
    | | `peer-index` | company_details, industries | portfolio, portfolio_statistics, findings_summary (cohort) | no | none; peers' names for a named cohort |
    | | `cyber-weather` | none | threats (the exposure check) | yes: the weather and headlines | none |
    | | `credential-exposure` | exposed_credentials | portfolio (a named vendor) | no | none |
@@ -110,11 +110,13 @@ Nothing before the probe. After it, exactly one question (step 5). Never ask for
    | | `watchtower` | portfolio_statistics, alerts, portfolio, insights | breach_intelligence, findings_summary | no | none |
    | | `vendor-brief` | portfolio, company_details, findings_summary, findings | alerts, breach_intelligence, exposed_credentials, service_providers, industries, insights, assets; register | no | the vendor's name |
    | | `concentration-risk` | service_providers | product_dependencies, portfolio, breach_intelligence; register | no | none; a provider or product for a "what if" |
+   | | `blast-radius` | service_providers, portfolio | breach_intelligence | no | the services you cannot do without, and who runs them |
    | | `cve-sweep` | threats | findings, findings_summary (fallback only) | no | the CVE or threat name |
    | | `threat-attestation` | attestations, threats | | no | none for the own backlog; the CVE for the vendor view |
    | Fix | `remediation-roadmap` | company_details, findings_summary, findings | insights, industries, assets | no | none |
    | | `remediation-plan` | remediation_plans, company_details | | no | none |
    | | `remediation-velocity` | remediation_tracking, company_details, findings_summary | insights (the month-end trend is not probed) | no | none |
+   | | `patch-race` | findings | threats, insights | no | none |
    | | `vapt-plan` | findings_summary, assets, findings | register | no | written authorisation and a scope |
    | | `security-test-plan` | findings_summary, assets, findings | register | no | written authorisation and a scope |
    | Report | `boardpack` | company_details, findings_summary, portfolio_statistics, portfolio | insights, alerts, findings | no | none |
@@ -127,7 +129,7 @@ Nothing before the probe. After it, exactly one question (step 5). Never ask for
    | | `vendor-breach` | portfolio, breach_intelligence | company_details, insights, findings_summary, alerts; register | partly: the clocks and the vendor questions | the vendor; your entity and when you became aware |
    | | `tabletop` | register; company_details, findings_summary, findings | assets, service_providers, threats | yes: on a generic profile, labelled | none (defaults are stated) |
 
-   With `start` itself (no capability, no token) that is the 27. Certificates are read through
+   With `start` itself (no capability, no token) that is the 31. Certificates are read through
    the findings capability. If a skill reports a different gap when it runs, the skill is right.
 
 7. **Recommend three**, chosen for the role, only from rows that are ready, and only skills that
@@ -135,12 +137,12 @@ Nothing before the probe. After it, exactly one question (step 5). Never ask for
 
    | Role | Start with | Then, once you have the input |
    | --- | --- | --- |
-   | CISO or head of security | `mycompany`, `remediation-roadmap`, `boardpack` | `quantify` (your figures) |
-   | Third-party or vendor risk | `myportfolio`, `watchtower`, `concentration-risk` | `vendor-brief` (a vendor's name) |
+   | CISO or head of security | `today`, `attack-paths`, `mycompany` | `quantify` (your figures) |
+   | Third-party or vendor risk | `myportfolio`, `watchtower`, `concentration-risk` | `blast-radius` (your services), `vendor-brief` (a vendor's name) |
    | Compliance, audit or regulatory | `regmap`, `examiner-view`, `assurance-pack` (standing pack) | `incident-notify` (an incident) |
-   | SOC, vulnerability or incident response | `cyber-weather`, `credential-exposure`, `cert-expiry` | `cve-sweep` (a CVE), `incident-notify` (an incident) |
+   | SOC, vulnerability or incident response | `today`, `attack-paths`, `patch-race` | `cve-sweep` (a CVE), `incident-notify` (an incident) |
    | Board, CFO, risk or insurance | `boardpack`, `peer-index`, `underwriter-view` | `quantify` (your figures) |
-   | No role given | `mycompany`, `myportfolio`, `cyber-weather` | |
+   | No role given | `today`, `attack-paths`, `myportfolio` | |
 
    `regmap` and `examiner-view` use the market and entity class given in step 5; if the user
    declined that question, or the instrument is not one of the four `examiner-view` maps, swap in
@@ -170,7 +172,16 @@ Probed: bitsight_auth_status, bitsight_whoami, bitsight_capabilities (18 capabil
 <checked_at>, <fresh | cached>). No ratings or findings were fetched.
 ```
 
-No "Evidence and coverage" appendix: the last line is the whole record.
+No "Evidence and coverage" appendix: "Probed" is the whole record. Put the footer line of
+`../../reference/rules/pages.md` after it, and before it one line: "Each skill also saves a page on
+your computer, in `bitscorecowork-reports/`; say 'chat only' to turn that off, or 'show me a sample'."
+
+## The page
+
+Follow `../../reference/rules/pages.md`: make the page unless the user asked for chat only, and add its
+link and the footer line. Design `front`: the title says what works, the points are the three
+recommended skills, and the table is the first section. "Show me a sample", or no token: run the
+renderer with `--sample all` and list the files. They show an invented company and need no token.
 
 ## Guardrails
 

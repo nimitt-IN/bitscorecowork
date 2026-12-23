@@ -292,7 +292,7 @@ module.exports = [
     title: "Findings",
     annotations: READ_ONLY,
     description:
-      "A company's findings, compact, with `remediation_messages` (texts in `remediation_guide`). `asset`: one host or IP. `full_detail`: untrimmed, 5 a page.",
+      "A company's findings, compact, with `remediation_messages`. `asset`: one host or IP. `full_detail`: untrimmed, 5 a page.",
     inputSchema: {
       type: "object",
       properties: {
@@ -393,7 +393,7 @@ module.exports = [
     title: "Assets",
     annotations: READ_ONLY,
     description:
-      "A company's internet-facing assets: importance, hosting, attributing subsidiary, services, products with support status. An asset repeats per attributing subsidiary: rows are not hosts.",
+      "A company's Internet-facing assets: importance, hosting, services, products with support status. An asset repeats per attributing subsidiary: rows are not hosts.",
     inputSchema: {
       type: "object",
       properties: {
@@ -455,7 +455,7 @@ module.exports = [
     title: "TLS certificates",
     annotations: READ_ONLY,
     description:
-      "A company's TLS certificates, soonest expiry first, with `days_to_expiry`. Default: unexpired, seen in the last 30 days. `expired_only`: latest expired first.",
+      "A company's TLS certificates, soonest expiry first. Default: unexpired, seen in the last 30 days. `expired_only`: latest expired first.",
     inputSchema: {
       type: "object",
       properties: {

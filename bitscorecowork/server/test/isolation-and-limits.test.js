@@ -271,6 +271,7 @@ const DATA_CALLS = [
   ["bitsight_get_findings_summary", { company_guid: G }],
   ["bitsight_get_findings", { company_guid: G, min_severity: "material" }],
   ["bitsight_get_assets", { company_guid: G }],
+  ["bitsight_get_exposure_map", { company_guid: G }],
   ["bitsight_get_certificates", { company_guid: G }],
   ["bitsight_get_attribution_reasons", { company_guid: G, domain: "example.com" }],
   ["bitsight_get_rating_change_insights", { company_guid: G }],
@@ -774,6 +775,7 @@ function happyHandler(url) {
 }
 const HAPPY_ARGS = {
   bitsight_set_token: { token: fakeToken("9e") },
+  bitsight_get_exposure_map: { company_guid: MARK.guid }, // the user's own organisation only
   bitsight_get_attribution_reasons: { company_guid: G, domain: "example.com" },
   bitscore_incident_deadlines: { india: { sector: "none" }, global: { nis2: true } },
   bitscore_cscrf_category: { entity_type: "mii" },

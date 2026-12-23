@@ -108,7 +108,7 @@ module.exports = [
     annotations: { readOnlyHint: true },
     ledger: false,
     description:
-      "Whether a working Bitsight API token is available and its `source` (plugin_config, session, none). Never returns the token.",
+      "Whether a working Bitsight token is available, and its `source`. Never returns the token.",
     inputSchema: { type: "object", properties: {} },
     handler: async (args, call) => {
       // The answer describes the token that is active when it is GIVEN. Verifying a
@@ -205,7 +205,7 @@ module.exports = [
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     ledger: false,
     description:
-      "Forget the session token. A token in the plugin's settings stays active (`config_token_active`).",
+      "Forget the session token. One in the plugin's settings stays active.",
     inputSchema: { type: "object", properties: {} },
     handler: async (_args, call) => {
       const { auth } = call.ctx;
