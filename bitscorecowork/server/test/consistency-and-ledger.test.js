@@ -548,7 +548,7 @@ test("a token split by markup is scrubbed after the tags are stripped and before
   const auth = createAuth({ env: { CLAUDE_PLUGIN_OPTION_BITSIGHT_API_TOKEN: SENTINEL } });
   const mixed = SENTINEL.replace(/[a-f]/g, (c, i) => (i % 2 ? c.toUpperCase() : c));
   const percent = [...SENTINEL].map((c) => `%${c.charCodeAt(0).toString(16)}`).join("");
-  for (const form of [...formsOf(SENTINEL), mixed, percent, percent.toUpperCase().replace(/%/g, "%")]) assert.equal(auth.scrub(`a ${form} b`), "a [redacted] b", form.slice(0, 12));
+  for (const form of [...formsOf(SENTINEL), mixed, percent, percent.toUpperCase()]) assert.equal(auth.scrub(`a ${form} b`), "a [redacted] b", form.slice(0, 12));
   const reversed = [...SENTINEL].reverse().join("");
   assert.equal(auth.scrub(`a ${reversed} b`), `a ${reversed} b`, "not claimed, and not done");
   const root = path.join(__dirname, "..");
