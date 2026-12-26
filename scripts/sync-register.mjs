@@ -167,7 +167,7 @@ function flagsFor(schema, market) {
 const cell = (value) =>
   value === null || value === undefined || value === ''
     ? ''
-    : String(value).replace(/\s+/g, ' ').replace(/\|/g, '\\|').trim();
+    : String(value).replace(/\s+/g, ' ').replace(/[\\|]/g, '\\$&').trim();
 
 const addDays = (iso, days) => new Date(Date.parse(`${iso}T00:00:00Z`) + days * 86_400_000).toISOString().slice(0, 10);
 const oldest = (dates) => [...dates].sort()[0];
